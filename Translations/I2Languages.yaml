@@ -21383,24 +21383,6 @@ MonoBehaviour:
       - '#N/A'
       Flags: 00000000000000000000000000
       Languages_Touch: []
-    - Term: lang/musicpanel_lockSelected
-      TermType: 0
-      Languages:
-      - Lock Selected
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      - '#N/A'
-      Flags: 00000000000000000000000000
-      Languages_Touch: []
     - Term: lang/musicpanel_modifier
       TermType: 0
       Languages:
@@ -37280,19 +37262,19 @@ MonoBehaviour:
     - Term: weaponLang/{WS_40K_STORM_EAGLE_ROCKET}description
       TermType: 0
       Languages:
-      - Potent weapon of mass destruction.
-      - Arme puissante de destruction massive.
-      - Potente arma di distruzione di massa.
-      - Wirksame Massenvernichtungswaffe.
-      - Potente arma de destrucción masiva.
-      - 強力無比な大量破壊兵器。
-      - 강력한 대량 살상 무기입니다.
-      - Potężna broń masowego rażenia.
-      - Arma poderosa de destruição em massa.
-      - Мощное оружие массового уничтожения.
-      - 威力强大的广域歼灭武器
-      - Güçlü bir kitle imha silahı.
-      - Потужна зброя масового знищення.
+      - Potent weapon of mass destruction. Instantly kills weaker enemies but may also destroy items.
+      - Une puissante arme de destruction massive. Tue immédiatement les ennemis plus faibles, mais détruit aussi les objets ?
+      - Potente arma di distruzione di massa. Uccide istantaneamente i nemici più deboli, ma a volte distrugge anche gli oggetti.
+      - Wirksame Massenvernichtungswaffe. Tötet schwächere Gegner sofort, kann dabei aber auch Gegenstände zerstören.
+      - Potente arma de destrucción masiva. Mata al instante a los enemigos más débiles pero también puede destruir objetos.
+      - 強力無比な大量破壊兵器。弱い敵を即死させるが、アイテムまで破壊する場合がある。
+      - 강력한 대량 살상 무기. 약한 적을 즉시 처치하지만 아이템도 파괴할 수 있습니다.
+      - Potężna broń masowego rażenia. Od razu zabijaja słabszych wrogów, ale może też zniszczyć przedmioty.
+      - Arma poderosa de destruição em massa. Elimina instantaneamente inimigos mais fracos, mas também pode destruir itens.
+      - Мощное оружие массового уничтожения. Мгновенно убивает более слабых врагов, но также может уничтожать предметы.
+      - 威力强大的广域歼灭武器。会在顷刻间消灭弱小的敌人，但也可能摧毁物资。
+      - Son derece güçlü bir kitle imha silahı. Zayıf düşmanları anında öldürür ancak eşyaları da yok edebilir.
+      - Потужна зброя масового знищення. Миттєво вбиває слабших ворогів, але також може знищувати предмети.
       Flags: 00000000000000000000000000
       Languages_Touch: []
     - Term: weaponLang/{WS_40K_STORM_EAGLE_ROCKET}name
@@ -47499,6 +47481,618 @@ MonoBehaviour:
       - 关闭动态背景
       - Hareketli Arka Planı Devre Dışı Bırak
       - Вимкнути рухомий фон
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_full_equipment_evolvedWeapons
+      TermType: 0
+      Languages:
+      - Evolved Weapons
+      - Armes améliorées
+      - Armi evolute
+      - Weiterentwickelte Waffen
+      - Armas evolucionadas
+      - 進化済みの武器
+      - 진화한 무기
+      - Ulepszone bronie
+      - Armas Evoluídas
+      - Усовершенствованное оружие
+      - 进阶版武器
+      - Gelişmiş Silahlar
+      - Удосконалена зброя
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: paintPotLang/ItemDescriptionGeneric
+      TermType: 0
+      Languages:
+      - Collecting the required Warhammer Paint Pots can unlock additional characters.
+      - Récupérer les pots de peinture Warhammer nécessaires permet de débloquer des personnages supplémentaires.
+      - Colleziona i Tubetti di Vernice Warhammer necessari per sbloccare personaggi aggiuntivi.
+      - Das Sammeln der erforderlichen Warhammer-Farbtöpfe kann zusätzliche Charaktere freischalten.
+      - Recoger los botes de pintura Warhammer necesarios puede desbloquear personajes adicionales.
+      - 必要な数のウォーハンマー塗料の小瓶を集めると、追加のキャラクターをアンロックできる。
+      - 필요한 Warhammer 페인트 통을 수집하면 추가 캐릭터를 해금할 수 있습니다.
+      - Zebranie wymaganych pojemników z farbą Warhammer pozwala odblokować dodatkowe postacie.
+      - Ao coletar os Potes de Tinta Warhammer necessários, é possível desbloquear personagens adicionais.
+      - Собрав необходимые баночки с краской Warhammer, можно разблокировать дополнительных персонажей.
+      - 集齐指定战锤颜料罐，即可解锁更多角色。
+      - Gerekli Warhammer Boya Kutularını toplamak ek karakterlerin kilidini açabilir.
+      - Зібравши потрібні баночки з фарбою Warhammer, можна розблокувати додаткових персонажів.
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/stageSelection_anomalies
+      TermType: 0
+      Languages:
+      - 'Anomalies:'
+      - 'Anomalies:'
+      - 'Anomalie:'
+      - 'Anomalien:'
+      - 'Anomalías:'
+      - 異常現象：
+      - '이상 현상 :'
+      - 'Anomalie:'
+      - 'Anomalias:'
+      - 'Аномалии:'
+      - 异常：
+      - 'Anomaliler:'
+      - 'Аномалії:'
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_collection_info
+      TermType: 0
+      Languages:
+      - Information
+      - Informations
+      - Informazioni
+      - Informationen
+      - Información
+      - 情報
+      - 정보
+      - Informacje
+      - Informação
+      - Информация
+      - 信息
+      - Bilgi
+      - Інформація
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: damageLang/{SONIC}name
+      TermType: 0
+      Languages:
+      - Sonic
+      - Sonique
+      - Sonic
+      - Schall
+      - Sónico
+      - 音波
+      - 음파
+      - Dźwiękowe
+      - Sônico
+      - Звуковой урон
+      - 音波
+      - Sonik
+      - Звукова
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: damageLang/{HEALING}name
+      TermType: 0
+      Languages:
+      - Healing
+      - Guérison
+      - Guarigione
+      - Heilung
+      - Curación
+      - 回復
+      - 회복
+      - Leczenie
+      - Cura
+      - Исцеление
+      - 治疗
+      - İyileştirme
+      - Зцілення
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: statusLang/{TAGGED}name
+      TermType: 0
+      Languages:
+      - Tagged
+      - Étiqueté
+      - Contrassegnato
+      - Markiert
+      - Marcado
+      - 属性付き
+      - 표식
+      - Oznaczenie
+      - Marcado
+      - Метка
+      - 被标记
+      - Etiketlendi
+      - Помічено
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: achievementLang/{WS_40K_HaveUniqueFollowers_Med}unlockName
+      TermType: 0
+      Languages:
+      - Have 5 unique Followers.
+      - Ayez 5 disciples uniques.
+      - Ottieni 5 seguaci unici.
+      - Besorge dir 5 einzigartige Gefolgsleute.
+      - Consigue 5 seguidores únicos.
+      - 異なる従者を5人持つ。
+      - 서로 다른 추종자 5명을 두세요.
+      - Posiadaj 5 unikalnych towarzyszy.
+      - Tenha 5 Seguidores únicos.
+      - Привлеките 5 уникальных последователей.
+      - 拥有5名特殊随从。
+      - 5 özgün takipçiye sahip ol.
+      - Знайдіть 5 унікальних послідовників.
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: weaponLang/{WS_AOS_BLADE_OF_THE_HIGH_HEAVENS}customDescValue2
+      TermType: 0
+      Languages:
+      - Critical hits scored with the blade tip cause enemies to be Battle-Shocked.
+      - Les coups critiques effectués avec la pointe de la lame infligent aux ennemis le statut Sous le choc.
+      - I colpi critici inflitti con la punta della lama causano Shock da Combattimento nei nemici.
+      - Kritische Treffer mit der Klingenspitze versetzen Gegner in Kampfschock.
+      - Los golpes críticos asestados con la punta de la hoja provocan acobardamiento en los enemigos.
+      - 刃先でクリティカルヒットを決めると、敵をバトルショック状態にする。
+      - 칼날 끝으로 치명타를 적중시키면 적이 전투 충격 상태가 됩니다.
+      - Trafienia krytyczne końcówką ostrza wywołują u wrogów Szok Bitewny.
+      - Acertos críticos com a ponta da lâmina deixam os inimigos em estado de Choque de Batalha.
+      - Критические удары остриём клинка вызывают у противников состояние боевого шока.
+      - 剑尖部位打出的暴击会使敌人陷入战斗休克状态。
+      - Kılıcın ucuyla gerçekleştirilen kritik vuruşlar, düşmanların savaş şoku yaşamasına neden olur.
+      - Критичні удари, завдані вістрям леза, спричиняють стан бойового шоку.
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/weaponLevelUp_critChance
+      TermType: 0
+      Languages:
+      - Critical chance increases by +%0%
+      - Chance de coup critique augmentée de %0%.
+      - La probabilità di critico aumenta del +%0%
+      - Kritische Trefferchance steigt um +%0 %.
+      - Probabilidad de crítico aumentada en +%0%.
+      - クリティカル率+%0%
+      - 치명타 확률이 +%0% 증가합니다.
+      - Szansa na trafienie krytyczne wzrasta o %0%.
+      - A chance de acerto crítico aumenta em %0%.
+      - 'Шанс критического удара: +%0%'
+      - 暴击几率提升+%0%。
+      - Kritik vuruş şansı +%0% artar.
+      - Крит. шанс збільшено +%0%
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/secrets_popup_incantationFailed
+      TermType: 0
+      Languages:
+      - Incantation Failed
+      - Incantation échouée
+      - Incantesimo non riuscito
+      - Anrufung fehlgeschlagen
+      - Conjuro fallido
+      - 詠唱失敗
+      - 주문 실패
+      - Nieudana inkantacja
+      - Encantamento falhou
+      - Не удалось применить заклинание
+      - 咒文未能生效
+      - Tılsımlı Sözler Başarısız Oldu
+      - Не вдалося виконати замовляння
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/secrets_popup_incantationAlreadyCompleted
+      TermType: 0
+      Languages:
+      - This incantation has already been revealed!
+      - Cette incantation a déjà été révélée !
+      - Questo incantesimo è stato già rivelato!
+      - Diese Anrufung wurde bereits enthüllt!
+      - ¡Este conjuro ya ha sido revelado!
+      - この詠唱はすでに解読済みです！
+      - 이 주문은 이미 밝혀졌습니다!
+      - Ta inkantacja została już odkryta!
+      - Esse encantamento já foi revelado!
+      - Это заклинание уже открыто!
+      - 此咒文已被揭示！
+      - Bu tılsımlı sözler zaten açığa çıkarıldı!
+      - Це замовляння вже використане!
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/secrets_popup_incantationIncorrect
+      TermType: 0
+      Languages:
+      - Your incantation was not accepted.
+      - Votre incantation n'a pas été acceptée.
+      - Il tuo incantesimo non è stato accettato.
+      - Deine Anrufung wurde nicht angenommen.
+      - Tu conjuro no ha sido aceptado.
+      - 詠唱が受け付けられませんでした。
+      - 주문이 받아들여지지 않았습니다.
+      - Twoja inkantacja nie została przyjęta.
+      - Seu encantamento não foi aceito.
+      - Ваше заклинание не принято.
+      - 你的咒文未获回应。
+      - Tılsımlı sözlerin kabul edilmedi.
+      - Ваше замовляння не прийняте.
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_splash_start_mobile
+      TermType: 0
+      Languages:
+      - Touch to start
+      - Appuyez pour démarrer
+      - Tocca per iniziare
+      - Zum Starten tippen
+      - Toca para empezar
+      - タッチして開始
+      - 터치하여 시작
+      - Dotknij, aby rozpocząć
+      - Toque para começar
+      - Коснитесь, чтобы начать
+      - 轻触屏幕开始
+      - Başlamak için dokun
+      - Натисніть, щоб розпочати
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_weaponInformation
+      TermType: 0
+      Languages:
+      - Weapon Information
+      - Informations sur l'arme
+      - Informazioni sull'arma
+      - Waffeninformationen
+      - Información del arma
+      - 武器情報
+      - 무기 정보
+      - Informacje o broni
+      - Informações sobre a arma
+      - Информация об оружии
+      - 武器信息
+      - Silah Bilgisi
+      - Інформація про зброю
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_furtherInformation
+      TermType: 0
+      Languages:
+      - Further Information
+      - Informations détaillées
+      - Ulteriori informazioni
+      - Weitere Informationen
+      - Información adicional
+      - 詳細情報
+      - 추가 정보
+      - Więcej informacji
+      - Mais informações
+      - Дополнительная информация
+      - 更多信息
+      - Ek Bilgiler
+      - Подальша інформація
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_damageType
+      TermType: 0
+      Languages:
+      - Damage Type
+      - Type de dégâts
+      - Tipo di danno
+      - Schadensart
+      - Tipo de daño
+      - ダメージタイプ
+      - 피해 유형
+      - Typ obrażeń
+      - Tipo de dano
+      - Тип урона
+      - 伤害类型
+      - Hasar Tipi
+      - Тип шкоди
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_statusEffects
+      TermType: 0
+      Languages:
+      - Status Effects
+      - Effets de statut
+      - Effetti di stato
+      - Statuseffekte
+      - Efectos de estado
+      - 状態異常
+      - 상태 효과
+      - Efekty statusu
+      - Efeitos de estado
+      - Статусные эффекты
+      - 状态效果
+      - Durum Etkileri
+      - Ефекти станів
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_canEquip
+      TermType: 0
+      Languages:
+      - 'Can Equip:'
+      - 'Peut équiper :'
+      - 'Può equipaggiare:'
+      - 'Geeignet für:'
+      - 'Puede equipar:'
+      - 装備可能：
+      - '장착 가능:'
+      - 'Może używać:'
+      - 'Pode equipar:'
+      - 'Доступная экипировка:'
+      - 可装备：
+      - 'Kuşanabilir:'
+      - 'Можуть спорядити:'
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_weaponInfoPrompt
+      TermType: 0
+      Languages:
+      - Weapon Info
+      - Informations sur l'arme
+      - Info sull'arma
+      - Waffeninfos
+      - Información del arma
+      - 武器情報
+      - 무기 정보
+      - Informacje o broni
+      - Informações sobre a arma
+      - Сведения об оружии
+      - 武器信息
+      - Silah Bilgisi
+      - Дані про зброю
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_moreInfoPrompt
+      TermType: 0
+      Languages:
+      - More Info
+      - Plus d'informations
+      - Altre info
+      - Weitere Infos
+      - Más información
+      - 詳細
+      - 추가 정보
+      - Więcej informacji
+      - Mais informações
+      - Подробнее
+      - 更多信息
+      - Daha Fazla Bilgi
+      - Більше інформації
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_infoModal_equippableBy
+      TermType: 0
+      Languages:
+      - 'Equippable By:'
+      - 'Peut être équipée par :'
+      - 'Equipaggiabile da:'
+      - 'Kann verwendet werden von:'
+      - 'Equipable por:'
+      - 装備可能：
+      - '장착 가능 캐릭터:'
+      - 'Dostępne dla:'
+      - 'Pode ser equipado por:'
+      - 'Доступно для:'
+      - 适用角色：
+      - 'Kuşanabilenler:'
+      - 'Можуть спорядити:'
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_senior_game_designer
+      TermType: 0
+      Languages:
+      - Senior Game Designer
+      - Designer du jeu senior
+      - Senior Game Designer
+      - Senior Game Designer
+      - Diseño sénior del juego
+      - Senior Game Designer
+      - 시니어 게임 디자이너
+      - Starszy projektant gier
+      - Designer de Jogo Sênior
+      - Старший геймдизайнер
+      - 高级游戏策划师
+      - Kıdemli Oyun Tasarımcısı
+      - Старший ігровий дизайнер
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_senior_technical_designer
+      TermType: 0
+      Languages:
+      - Senior Technical Designer
+      - Designer technique senior
+      - Senior Technical Designer
+      - Senior Technical Designer
+      - Diseño técnico sénior
+      - Senior Technical Designer
+      - 시니어 테크니컬 디자이너
+      - Starszy projektant techniczny
+      - Designer Técnico Sênior
+      - Старший технический директор
+      - 高级技术策划师
+      - Kıdemli Teknik Tasarımcı
+      - Старший технічний дизайнер
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_backup_producer
+      TermType: 0
+      Languages:
+      - Backup Producer
+      - Producteur suppléant
+      - Backup Producer
+      - Stellvertretende Produktionsleitung
+      - Producción backup
+      - Backup Producer
+      - 백업 프로듀서
+      - Producent wspierający
+      - Produtor Substituto
+      - Резервный продюсер
+      - 后备制作人
+      - Yardımcı Yapımcı
+      - Помічник продюсера
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_special_thanks_generic
+      TermType: 0
+      Languages:
+      - Special Thanks
+      - Remerciements particuliers
+      - Ringraziamenti speciali
+      - Besonderer Dank
+      - Agradecimientos especiales
+      - Special Thanks
+      - 특별 감사
+      - Szczególne podziękowania
+      - Agradecimentos Especiais
+      - Особая благодарность
+      - 特别鸣谢
+      - Özel Teşekkürler
+      - Особлива подяка
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa
+      TermType: 0
+      Languages:
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      - DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_partners
+      TermType: 0
+      Languages:
+      - DAQA Partners
+      - Partenaires DAQA
+      - Partner DAQA
+      - DAQA-Partner
+      - Socios DAQA
+      - DAQA Partners
+      - DAQA 파트너
+      - Partnerzy DAQA
+      - Parceiros DAQA
+      - Партнёры DAQA
+      - DAQA合作伙伴
+      - DAQA Ortaklar
+      - Партнери DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_senior_program_managers
+      TermType: 0
+      Languages:
+      - 'DAQA Senior Program Managers '
+      - 'Responsables programmation seniors DAQA '
+      - 'Senior Program Manager DAQA '
+      - 'DAQA – Leitendes Programm-Management '
+      - 'Dirección sénior de programas DAQA '
+      - 'DAQA Senior Program Managers '
+      - 'DAQA 시니어 프로그램 매니저 '
+      - 'Starsi kierownicy programowi DAQA '
+      - 'Gerentes Sêniores de Programa DAQA '
+      - 'Старшие программные менеджеры DAQA '
+      - 'DAQA高级项目经理 '
+      - 'DAQA Kıdemli Program Yöneticileri '
+      - 'Старші програмні менеджери DAQA '
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_program_managers
+      TermType: 0
+      Languages:
+      - DAQA Program Managers
+      - Responsables programmation DAQA
+      - Program Manager DAQA
+      - DAQA – Programm-Management
+      - Dirección de programa DAQA
+      - DAQA Program Managers
+      - DAQA 프로그램 매니저
+      - Kierownicy programowi DAQA
+      - Gerentes de Programa DAQA
+      - Программные менеджеры DAQA
+      - DAQA项目经理
+      - DAQA Program Yöneticileri
+      - Програмні менеджери DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_associate_program_managers
+      TermType: 0
+      Languages:
+      - DAQA Associate Program Managers
+      - Responsables programmation associés DAQA
+      - Associate Program Managers DAQA
+      - DAQA – Assistenz im Programm-Management
+      - Dirección asociada de programa DAQA
+      - DAQA Associate Program Managers
+      - DAQA 어소시에이트 프로그램 매니저
+      - Młodsi kierownicy programowi DAQA
+      - Gerentes Associados de Programa DAQA
+      - Младшие программные менеджеры DAQA
+      - DAQA助理项目经理
+      - DAQA Yardımcı Program Yöneticileri
+      - Молодші програмні менеджери DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_development_manager
+      TermType: 0
+      Languages:
+      - DAQA Development Manager
+      - Responsable du développement DAQA
+      - Development Manager DAQA
+      - DAQA – Entwicklungsleitung
+      - Dirección de desarrollo DAQA
+      - DAQA Development Manager
+      - DAQA 개발 매니저
+      - Kierownik ds. rozwoju DAQA
+      - Gerente de Desenvolvimento DAQA
+      - Менеджер по разработке DAQA
+      - DAQA开发经理
+      - DAQA Geliştirme Müdürü
+      - Менеджер з питань розробки DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_Daqa_core_team
+      TermType: 0
+      Languages:
+      - DAQA Core Team
+      - Équipe principale DAQA
+      - Team di sviluppo DAQA
+      - DAQA-Kernteam
+      - Equipo central de programación DAQA
+      - DAQA Core Team
+      - DAQA 코어 팀
+      - Główny zespół DAQA
+      - Equipe Principal DAQA
+      - Основная команда DAQA
+      - DAQA核心团队
+      - DAQA Ana Ekip
+      - Основна команда DAQA
+      Flags: 00000000000000000000000000
+      Languages_Touch: []
+    - Term: lang/ws_credit_qa_support
+      TermType: 0
+      Languages:
+      - QA Support
+      - Assistance assurance qualité
+      - QA Support
+      - QA-Unterstützung
+      - Apoyo de QA
+      - QA Support
+      - QA 지원
+      - Wsparcie QA
+      - Suporte de QA
+      - Поддержка QA
+      - QA支持
+      - QA Destek
+      - Підтримка команди з забезпечення якості
       Flags: 00000000000000000000000000
       Languages_Touch: []
     CaseInsensitiveTerms: 0

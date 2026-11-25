@@ -2669,19 +2669,19 @@
     },
     "description": {
       "_value": [
-        "Potent weapon of mass destruction.",
-        "Arme puissante de destruction massive.",
-        "Potente arma di distruzione di massa.",
-        "Wirksame Massenvernichtungswaffe.",
-        "Potente arma de destrucción masiva.",
-        "強力無比な大量破壊兵器。",
-        "강력한 대량 살상 무기입니다.",
-        "Potężna broń masowego rażenia.",
-        "Arma poderosa de destruição em massa.",
-        "Мощное оружие массового уничтожения.",
-        "威力强大的广域歼灭武器",
-        "Güçlü bir kitle imha silahı.",
-        "Потужна зброя масового знищення."
+        "Potent weapon of mass destruction. Instantly kills weaker enemies but may also destroy items.",
+        "Une puissante arme de destruction massive. Tue immédiatement les ennemis plus faibles, mais détruit aussi les objets ?",
+        "Potente arma di distruzione di massa. Uccide istantaneamente i nemici più deboli, ma a volte distrugge anche gli oggetti.",
+        "Wirksame Massenvernichtungswaffe. Tötet schwächere Gegner sofort, kann dabei aber auch Gegenstände zerstören.",
+        "Potente arma de destrucción masiva. Mata al instante a los enemigos más débiles pero también puede destruir objetos.",
+        "強力無比な大量破壊兵器。弱い敵を即死させるが、アイテムまで破壊する場合がある。",
+        "강력한 대량 살상 무기. 약한 적을 즉시 처치하지만 아이템도 파괴할 수 있습니다.",
+        "Potężna broń masowego rażenia. Od razu zabijaja słabszych wrogów, ale może też zniszczyć przedmioty.",
+        "Arma poderosa de destruição em massa. Elimina instantaneamente inimigos mais fracos, mas também pode destruir itens.",
+        "Мощное оружие массового уничтожения. Мгновенно убивает более слабых врагов, но также может уничтожать предметы.",
+        "威力强大的广域歼灭武器。会在顷刻间消灭弱小的敌人，但也可能摧毁物资。",
+        "Son derece güçlü bir kitle imha silahı. Zayıf düşmanları anında öldürür ancak eşyaları da yok edebilir.",
+        "Потужна зброя масового знищення. Миттєво вбиває слабших ворогів, але також може знищувати предмети."
       ]
     },
     "name": {
@@ -4730,6 +4730,23 @@
         "向前后两个方向发动强力斩击。击败大量敌人后可获得赐福效果。",
         "Öne ve arkaya doğru güçlü savurmalar gerçekleştirir. Çok sayıda düşman yenildiğinde Kutsanmış verir.",
         "Могутні змахи клинка спереду і позаду. Дарує благословення, якщо здолати багато ворогів."
+      ]
+    },
+    "customDescValue2": {
+      "_value": [
+        "Critical hits scored with the blade tip cause enemies to be Battle-Shocked.",
+        "Les coups critiques effectués avec la pointe de la lame infligent aux ennemis le statut Sous le choc.",
+        "I colpi critici inflitti con la punta della lama causano Shock da Combattimento nei nemici.",
+        "Kritische Treffer mit der Klingenspitze versetzen Gegner in Kampfschock.",
+        "Los golpes críticos asestados con la punta de la hoja provocan acobardamiento en los enemigos.",
+        "刃先でクリティカルヒットを決めると、敵をバトルショック状態にする。",
+        "칼날 끝으로 치명타를 적중시키면 적이 전투 충격 상태가 됩니다.",
+        "Trafienia krytyczne końcówką ostrza wywołują u wrogów Szok Bitewny.",
+        "Acertos críticos com a ponta da lâmina deixam os inimigos em estado de Choque de Batalha.",
+        "Критические удары остриём клинка вызывают у противников состояние боевого шока.",
+        "剑尖部位打出的暴击会使敌人陷入战斗休克状态。",
+        "Kılıcın ucuyla gerçekleştirilen kritik vuruşlar, düşmanların savaş şoku yaşamasına neden olur.",
+        "Критичні удари, завдані вістрям леза, спричиняють стан бойового шоку."
       ]
     }
   },

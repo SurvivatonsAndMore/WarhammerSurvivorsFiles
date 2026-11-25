@@ -321,5 +321,24 @@
         "uk": "Оберіг"
       }
     }
+  },
+  "TAGGED": {
+    "name": {
+      "_value": {
+        "en": "Tagged",
+        "fr": "Étiqueté",
+        "it": "Contrassegnato",
+        "de": "Markiert",
+        "es": "Marcado",
+        "ja": "属性付き",
+        "ko": "표식",
+        "pl": "Oznaczenie",
+        "pt-BR": "Marcado",
+        "ru": "Метка",
+        "zh-CN": "被标记",
+        "tr": "Etiketlendi",
+        "uk": "Помічено"
+      }
+    }
   }
 }

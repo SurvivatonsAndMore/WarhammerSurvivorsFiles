@@ -49,6 +49,16 @@
       "name": {
         "_value": "Holy"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sonic"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Healing"
+      }
     }
   },
   "fr": {
@@ -100,6 +110,16 @@
     "HOLY": {
       "name": {
         "_value": "Sacré"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sonique"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Guérison"
       }
     }
   },
@@ -153,6 +173,16 @@
       "name": {
         "_value": "Sacro"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sonic"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Guarigione"
+      }
     }
   },
   "de": {
@@ -204,6 +234,16 @@
     "HOLY": {
       "name": {
         "_value": "Heilig"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Schall"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Heilung"
       }
     }
   },
@@ -257,6 +297,16 @@
       "name": {
         "_value": "Sagrado"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sónico"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Curación"
+      }
     }
   },
   "ja": {
@@ -308,6 +358,16 @@
     "HOLY": {
       "name": {
         "_value": "聖"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "音波"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "回復"
       }
     }
   },
@@ -361,6 +421,16 @@
       "name": {
         "_value": "신성"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "음파"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "회복"
+      }
     }
   },
   "pl": {
@@ -412,6 +482,16 @@
     "HOLY": {
       "name": {
         "_value": "Świętość"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Dźwiękowe"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Leczenie"
       }
     }
   },
@@ -465,6 +545,16 @@
       "name": {
         "_value": "Sagrado"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sônico"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Cura"
+      }
     }
   },
   "ru": {
@@ -516,6 +606,16 @@
     "HOLY": {
       "name": {
         "_value": "Святость"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Звуковой урон"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Исцеление"
       }
     }
   },
@@ -569,6 +669,16 @@
       "name": {
         "_value": "神圣"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "音波"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "治疗"
+      }
     }
   },
   "tr": {
@@ -621,6 +731,16 @@
       "name": {
         "_value": "Kutsal"
       }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Sonik"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "İyileştirme"
+      }
     }
   },
   "uk": {
@@ -672,6 +792,16 @@
     "HOLY": {
       "name": {
         "_value": "Свята сила"
+      }
+    },
+    "SONIC": {
+      "name": {
+        "_value": "Звукова"
+      }
+    },
+    "HEALING": {
+      "name": {
+        "_value": "Зцілення"
       }
     }
   }

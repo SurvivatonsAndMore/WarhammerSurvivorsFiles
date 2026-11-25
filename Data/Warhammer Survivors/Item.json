@@ -1,6 +1,7 @@
 {
   "COIN": {
     "name": "Gold Coin",
+    "sortOrderInMenu": 0,
     "description": "Adds 1 to your Gold coins total.",
     "tips": "",
     "frameName": "CoinGold.png",
@@ -27,6 +28,7 @@
   },
   "COINBAG1": {
     "name": "Coin Bag",
+    "sortOrderInMenu": 1,
     "description": "Adds 10 to your Gold coins total.",
     "tips": "",
     "texture": "items",
@@ -52,6 +54,7 @@
   },
   "COINBAG2": {
     "name": "Big Coin Bag",
+    "sortOrderInMenu": 2,
     "description": "Adds 25 to your Gold coins total.",
     "tips": "",
     "texture": "items",
@@ -76,6 +79,7 @@
   },
   "COINBAGMAX": {
     "name": "Rich Coin Bag",
+    "sortOrderInMenu": 3,
     "description": "Adds 100 to your Gold coins total.",
     "tips": "Drop rate affected by Luck.",
     "texture": "items",
@@ -101,6 +105,7 @@
   },
   "TREASURE": {
     "name": "Treasure Chest",
+    "sortOrderInMenu": 4,
     "description": "Awards coins and Power ups. Dropped by strong enemies.",
     "tips": "Quality affected by Luck.",
     "texture": "items",
@@ -126,6 +131,7 @@
 
   "VACUUM": {
     "name": "Vacuum",
+    "sortOrderInMenu": 5,
     "description": "Gathers all Experience gems left on the ground.",
     "tips": "Drop rate affected by Luck.",
     "texture": "items",
@@ -150,6 +156,7 @@
   },
   "ROAST": {
     "name": "Floor Chicken",
+    "sortOrderInMenu": 6,
     "description": "Restores 30 Health points.",
     "tips": "Drop rate affected by Luck.",
     "texture": "items",
@@ -167,6 +174,7 @@
   },
   "LITTLEHEART": {
     "name": "Little Heart",
+    "sortOrderInMenu": 7,
     "description": "Pick up to recover 1 HP.",
     "tips": "",
     "texture": "items",
@@ -191,6 +199,7 @@
   },
   "GILDED": {
     "name": "Gilded Clover",
+    "sortOrderInMenu": 8,
     "description": "Gathers all Gold left on the ground and starts a Gold Fever.",
     "tips": "",
     "texture": "items",
@@ -216,6 +225,7 @@
 
   "CLOVER": {
     "name": "Little Clover",
+    "sortOrderInMenu": 9,
     "description": "Pick up to get 10% luckier.",
     "tips": "",
     "texture": "items",
@@ -240,6 +250,7 @@
   },
   "BONUS_FROZENSOUL": {
     "name": "Crystallized Soul",
+    "sortOrderInMenu": 10,
     "description": "Pick up to get a minor bonus to MaxHealth, Recovery, and Growth.",
     "tips": "",
     "texture": "items",
@@ -255,6 +266,7 @@
 
   "WEAPON": {
     "name": "Weapon",
+    "sortOrderInMenu": 11,
     "description": "NA",
     "tips": "",
     "texture": "items",
@@ -270,6 +282,7 @@
   },
   "STATS_TREASURE_1": {
     "name": "",
+    "sortOrderInMenu": 12,
     "description": "1",
     "tips": "",
     "texture": "items",
@@ -294,6 +307,7 @@
   },
   "STATS_TREASURE_2": {
     "name": "",
+    "sortOrderInMenu": 13,
     "description": "2",
     "tips": "",
     "texture": "items",
@@ -318,6 +332,7 @@
   },
   "STATS_TREASURE_3": {
     "name": "",
+    "sortOrderInMenu": 14,
     "description": "3",
     "tips": "",
     "texture": "items",
@@ -342,6 +357,7 @@
   },
   "STATS_TREASURE_4": {
     "name": "",
+    "sortOrderInMenu": 15,
     "description": "4",
     "tips": "",
     "texture": "items",
@@ -366,6 +382,7 @@
   },
   "STATS_TREASURE_5": {
     "name": "",
+    "sortOrderInMenu": 16,
     "description": "5",
     "tips": "",
     "texture": "items",
@@ -390,6 +407,7 @@
   },
   "ALWAYS_COINBAG2": {
     "name": "[Always] Big Coin Bag",
+    "sortOrderInMenu": 17,
     "description": "Adds 25 to your gold coins total.",
     "tips": "Always picked, for the rest of the run.",
     "texture": "items",
@@ -413,6 +431,7 @@
   },
   "ALWAYS_ROAST": {
     "name": "[Always] Floor Chicken",
+    "sortOrderInMenu": 18,
     "description": "Restores 30 Health points.",
     "tips": "Always picked over coins if missing health, for the rest of the run.",
     "texture": "items",
@@ -437,6 +456,7 @@
 
   "DUMMY_REVIVAL": {
     "name": "Revival",
+    "sortOrderInMenu": 19,
     "description": "Gives +1 Revival for this run.",
     "tips": "",
     "texture": "items",
@@ -460,6 +480,7 @@
   },
   "DUMMY_BANISH": {
     "name": "Banish",
+    "sortOrderInMenu": 20,
     "description": "Gives +1 Banish for this run.",
     "tips": "",
     "texture": "items",
@@ -483,6 +504,7 @@
   },
   "DUMMY_SKIP": {
     "name": "Skip",
+    "sortOrderInMenu": 21,
     "description": "Gives +1 Skip for this run.",
     "tips": "",
     "texture": "items",
@@ -506,6 +528,7 @@
   },
   "DUMMY_REROLL": {
     "name": "Reroll",
+    "sortOrderInMenu": 22,
     "description": "Gives +1 Reroll for this run.",
     "tips": "",
     "texture": "items",
@@ -529,6 +552,7 @@
   },
   "DUMMY_ARC": {
     "name": "Pick a Card",
+    "sortOrderInMenu": 23,
     "description": "Gives an extra Arcana for this run.",
     "tips": "",
     "texture": "items",
@@ -552,6 +576,7 @@
   },
   "RELIC": {
     "name": "",
+    "sortOrderInMenu": 24,
     "description": "",
     "tips": "",
     "texture": "items",
@@ -567,6 +592,7 @@
   },
   "RELIC_GOLDENEGG": {
     "name": "Golden Egg",
+    "sortOrderInMenu": 25,
     "description": "Permanently improves a random stat for the current character, by a tiny amount.",
     "tips": "",
     "texture": "items",
@@ -593,6 +619,7 @@
   },
   "MERCHANT": {
     "name": "",
+    "sortOrderInMenu": 26,
     "description": "",
     "tips": "",
     "achievementTips": "",
@@ -608,6 +635,7 @@
   },
   "TELEPORTER": {
     "name": "",
+    "sortOrderInMenu": 27,
     "description": "",
     "tips": "",
     "achievementTips": "",
@@ -623,6 +651,7 @@
 
   "WS_SKULLGEM": {
     "name": "Experience Gem",
+    "sortOrderInMenu": 28,
     "description": "Increases experience.",
     "tips": "",
     "texture": "WS_Items",
@@ -641,6 +670,7 @@
   },
   "WS_PAINTPOT": {
     "name": "Warhammer Paint Pot",
+    "sortOrderInMenu": 29,
     "description": "Used for painting Warhammer miniatures.",
     "tips": "",
     "texture": "WS_Items",
@@ -660,6 +690,7 @@
   },
   "WS_MERCHANT": {
     "name": "Merchant",
+    "sortOrderInMenu": 30,
     "description": "Purchase items here.",
     "tips": "",
     "achievementTips": "",
@@ -679,6 +710,7 @@
   },
   "WS_RESCUE": {
     "name": "Character Rescue",
+    "sortOrderInMenu": 31,
     "description": "This character needs your help!",
     "tips": "",
     "achievementTips": "",
@@ -699,6 +731,7 @@
   "WS_MAGNET": {
     "isOverrideData": true,
     "name": "Magnet",
+    "sortOrderInMenu": 32,
     "description": "Gathers all Experience Gems left on the ground.",
     "tips": "Drop rate affected by Blessing.",
     "texture": "WS_Items",
@@ -719,6 +752,7 @@
   "WS_LUCKY_DIE": {
     "isOverrideData": true,
     "name": "Lucky Die",
+    "sortOrderInMenu": 33,
     "description": "+10% Chance.",
     "tips": "",
     "texture": "WS_Items",
@@ -738,6 +772,7 @@
   "WS_COLLECTATHON": {
     "isOverrideData": true,
     "name": "Collectathon",
+    "sortOrderInMenu": 34,
     "description": "",
     "tips": "",
     "texture": "WS_Items",
@@ -759,6 +794,7 @@
   "WS_CURRENCY": {
     "isOverrideData": true,
     "name": "Bronze Coin",
+    "sortOrderInMenu": 35,
     "description": "Adds 1 to your Collectable Coins total.",
     "tips": "",
     "texture": "WS_Items",
@@ -779,6 +815,7 @@
   "WS_CURRENCY_SMALL": {
     "isOverrideData": true,
     "name": "Silver Coin",
+    "sortOrderInMenu": 36,
     "description": "Adds 10 to your Collectable Coins total.",
     "tips": "Drop rate affected by Chance.",
     "texture": "WS_Items",
@@ -798,6 +835,7 @@
   "WS_CURRENCY_MEDIUM": {
     "isOverrideData": true,
     "name": "Gold Coin",
+    "sortOrderInMenu": 37,
     "description": "Adds 25 to your Collectable Coins total.",
     "tips": "",
     "texture": "WS_Items",
@@ -816,6 +854,7 @@
   "WS_CURRENCY_LARGE": {
     "isOverrideData": true,
     "name": "Ingot",
+    "sortOrderInMenu": 38,
     "description": "Adds 100 to your Collectable Coins total.",
     "tips": "Drop rate affected by Chance.",
     "texture": "WS_Items",
@@ -835,6 +874,7 @@
   "WS_ALWAYS_CURRENCY": {
     "isOverrideData": true,
     "name": "[Always] Gold Coin",
+    "sortOrderInMenu": 39,
     "description": "Adds 25 to your Collectable Coins total.",
     "tips": "Always picked, for the rest of the run.",
     "texture": "WS_Items",
@@ -854,6 +894,7 @@
   "WS_BLOOD_DROP": {
     "isOverrideData": true,
     "name": "Blood Drop",
+    "sortOrderInMenu": 40,
     "description": "Restores 1 health point.",
     "tips": "",
     "texture": "WS_Items",
@@ -873,6 +914,7 @@
   "WS_DUMMY_REROLL": {
     "isOverrideData": true,
     "name": "",
+    "sortOrderInMenu": 41,
     "description": "",
     "tips": "",
     "texture": "WS_Items",
@@ -892,6 +934,7 @@
   "WS_DUMMY_SKIP": {
     "isOverrideData": true,
     "name": "",
+    "sortOrderInMenu": 42,
     "description": "",
     "tips": "",
     "texture": "WS_Items",
@@ -911,6 +954,7 @@
   "WS_DUMMY_BANISH": {
     "isOverrideData": true,
     "name": "",
+    "sortOrderInMenu": 43,
     "description": "",
     "tips": "",
     "texture": "WS_Items",
@@ -929,6 +973,7 @@
   },
   "WS_RELIC_BROKEN_SWORD": {
     "name": "Broken Sword",
+    "sortOrderInMenu": 44,
     "description": "Unlocks the Retribution stat in the Enhancements menu for Warhammer 40,000 and Warhammer Age of Sigmar universes.",
     "tips": "Might Disarm enemies.",
     "texture": "WS_Items",
@@ -948,6 +993,7 @@
   },
   "WS_RELIC_HUNTING_TRAP": {
     "name": "Hunting Trap",
+    "sortOrderInMenu": 45,
     "description": "Unlocks the Bait stat in the Enhancements menu for Warhammer 40,000 and Warhammer Age of Sigmar universes.",
     "tips": "Increases enemy spawn quantity.",
     "achievementTips": "",
@@ -968,6 +1014,7 @@
   },
   "WS_DUMMY_REVIVE": {
     "name": "Redeployment",
+    "sortOrderInMenu": 46,
     "description": "+1 Revive after being defeated.",
     "tips": "",
     "texture": "WS_Items",
@@ -986,6 +1033,7 @@
   },
   " WS_EIGHT_POINTED_STAR": {
     "name": "Eight-Pointed Star",
+    "sortOrderInMenu": 47,
     "description": "+10% Corruption.",
     "tips": "",
     "achievementTips": "",
@@ -1006,6 +1054,7 @@
 
   "WS_40K_MEDIPACK": {
     "name": "Medicae Kit",
+    "sortOrderInMenu": 48,
     "description": "Restores 30 health points.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1024,6 +1073,7 @@
   "WS_40K_ALWAYS_MEDIPACK": {
     "isOverrideData": true,
     "name": "[Always] Medi-Pack",
+    "sortOrderInMenu": 49,
     "description": "Restores 30 health points.",
     "tips": "Always picked over currency if missing health, for the rest of the run.",
     "texture": "40K_Items",
@@ -1040,6 +1090,7 @@
   },
   "WS_40K_TREASURE_DEFAULT": {
     "name": "Supply Crate",
+    "sortOrderInMenu": 50,
     "description": "Contains coins and items. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "40K_Items",
@@ -1057,6 +1108,7 @@
   },
   "WS_40K_TREASURE_EVO": {
     "name": "Supply Crate",
+    "sortOrderInMenu": 51,
     "description": "May contain a weapon evolution. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "40K_Items",
@@ -1075,6 +1127,7 @@
   },
   "WS_40K_TREASURE_ARCANA": {
     "name": "Psykana Crate",
+    "sortOrderInMenu": 52,
     "description": "May contain a Tarot Card. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "40K_Items",
@@ -1093,6 +1146,7 @@
   },
   "WS_40K_TREASURE_PASSIVE": {
     "name": "Ammo Crate",
+    "sortOrderInMenu": 53,
     "description": "May contain a new item. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "40K_Items",
@@ -1111,6 +1165,7 @@
   },
   "WS_40K_TREASURE_STATS_LVL_1": {
     "name": "",
+    "sortOrderInMenu": 54,
     "description": "1",
     "tips": "",
     "texture": "40K_UI",
@@ -1128,6 +1183,7 @@
   },
   "WS_40K_TREASURE_STATS_LVL_2": {
     "name": "",
+    "sortOrderInMenu": 55,
     "description": "3",
     "tips": "",
     "texture": "40K_UI",
@@ -1145,6 +1201,7 @@
   },
   "WS_40K_TREASURE_STATS_LVL_3": {
     "name": "",
+    "sortOrderInMenu": 56,
     "description": "5",
     "tips": "",
     "texture": "40K_UI",
@@ -1162,6 +1219,7 @@
   },
   "WS_40K_RELIC_EMPERORS_TAROT_DECK": {
     "name": "Emperor's Tarot Deck",
+    "sortOrderInMenu": 57,
     "description": "Enables the unlocking and activation of Tarot Cards.",
     "tips": "",
     "achievementTips": "Arcanas",
@@ -1182,6 +1240,7 @@
   },
   "WS_40K_FRAG_GRENADE": {
     "name": "Frag Grenade",
+    "sortOrderInMenu": 58,
     "description": "Throw an exploding frag grenade",
     "tips": "Requires keyword: Grenades. Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1203,6 +1262,7 @@
   },
   "WS_40K_PROMETHIUM_CANISTER": {
     "name": "Promethium Canister",
+    "sortOrderInMenu": 59,
     "description": "Burn your enemies with a torrent of roaring fire.",
     "tips": "Ignores cover. Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1221,6 +1281,7 @@
   },
   "WS_40K_BLAST_TEMPLATE": {
     "name": "Blast Template",
+    "sortOrderInMenu": 60,
     "description": "Destroys most enemies caught in the blast.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1241,6 +1302,7 @@
   },
   "WS_40K_ONSLAUGHT": {
     "name": "Onslaught",
+    "sortOrderInMenu": 61,
     "description": "Induces a Hastened state. Heightens movement speed and reaction time, making enemies appear slower.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1264,6 +1326,7 @@
   },
   "WS_40K_FRENZON": {
     "name": "Frenzon",
+    "sortOrderInMenu": 62,
     "description": "Temporarily doubles Move and halves Reload.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1283,6 +1346,7 @@
   },
   "WS_40K_RELIC_AUSPEX": {
     "name": "Auspex",
+    "sortOrderInMenu": 63,
     "description": "A hand-held scanning device that can reveal hidden items.",
     "tips": "Revisit locations to find items that were previously hidden.",
     "achievementTips": "",
@@ -1303,6 +1367,7 @@
   },
   "WS_40K_RELIC_TELEPORTARIUM_STC": {
     "name": "Teleportarium",
+    "sortOrderInMenu": 64,
     "description": "Allows limited safe passage through the warp.",
     "tips": "Activate Astropathic Relays in other locations.",
     "achievementTips": "",
@@ -1324,6 +1389,7 @@
   },
   "WS_40K_RELIC_FERROSANCTIC_ORRERY": {
     "name": "Ferrosanctic Orrery",
+    "sortOrderInMenu": 65,
     "description": "Summons a Tech-Priest Manipulus to assist you.",
     "tips": "Locate the Tech-Priest Manipulus while on-mission.",
     "achievementTips": "",
@@ -1345,6 +1411,7 @@
   },
   "WS_40K_RELIC_THE_BOOK_OF_TZEENTCH": {
     "name": "The Book of Tzeentch",
+    "sortOrderInMenu": 66,
     "description": "What foul sorcery is this?",
     "tips": "Recite the incantations, if you are a heretic.",
     "achievementTips": "",
@@ -1366,6 +1433,7 @@
   },
   "WS_40K_RELIC_MUNITORUM_DATASLATE": {
     "name": "Munitorum Dataslate",
+    "sortOrderInMenu": 67,
     "description": "Unlocks the Armoury in the Warhammer 40,000 universe.",
     "tips": "Weapon evolution recipes will be logged in the Armoury.",
     "achievementTips": "",
@@ -1386,6 +1454,7 @@
   },
   "WS_40K_RELIC_RELAY_IMPERIAL_BASTION_1": {
     "name": "Astropathic Relay - Imperial Bastion",
+    "sortOrderInMenu": 68,
     "description": "Technoarcheologist Daedalosus will provide support on the Imperial Bastion mission.",
     "tips": "",
     "achievementTips": "",
@@ -1406,6 +1475,7 @@
   },
   "WS_40K_RELIC_RELAY_ORK_STRONGHOLD_1": {
     "name": "Astropathic Relay - Ork Stronghold",
+    "sortOrderInMenu": 69,
     "description": "Technoarcheologist Daedalosus will provide support on the Ork Stronghold mission.",
     "tips": "",
     "achievementTips": "",
@@ -1426,6 +1496,7 @@
   },
   "WS_40K_RELIC_RELAY_DEATH_WORLD_1": {
     "name": "Astropathic Relay - Death World",
+    "sortOrderInMenu": 70,
     "description": "Technoarcheologist Daedalosus will provide support on the Death World mission.",
     "tips": "",
     "achievementTips": "",
@@ -1446,6 +1517,7 @@
   },
   "WS_40K_RELIC_RELAY_HOBBY_TABLE_1": {
     "name": "Astropathic Relay - Hobby Table",
+    "sortOrderInMenu": 71,
     "description": "Technoarcheologist Daedalosus will provide support on the Hobby Table mission.",
     "tips": "",
     "achievementTips": "",
@@ -1466,6 +1538,7 @@
   },
   "WS_40K_RELIC_RELAY_GALLOWDARK_1": {
     "name": "Astropathic Relay - Gallowdark",
+    "sortOrderInMenu": 72,
     "description": "Technoarcheologist Daedalosus will provide support on the Gallowdark mission.",
     "tips": "",
     "achievementTips": "",
@@ -1486,6 +1559,7 @@
   },
   "WS_40K_RELIC_RELAY_IMPERIAL_SHIPYARD_1": {
     "name": "Astropathic Relay - Imperial Shipyard",
+    "sortOrderInMenu": 73,
     "description": "Technoarcheologist Daedalosus will provide support on the Imperial Shipyard mission.",
     "tips": "",
     "achievementTips": "",
@@ -1506,6 +1580,7 @@
   },
   "WS_40K_KRAK_GRENADE": {
     "name": "Krak Grenade",
+    "sortOrderInMenu": 74,
     "description": "Deals very high damage to a single target.",
     "tips": "Requires keyword: Grenades. Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1531,6 +1606,7 @@
   },
   "WS_40K_MELTA_BOMB": {
     "name": "Melta Bomb",
+    "sortOrderInMenu": 75,
     "description": "Detonate a powerful Melta Bomb",
     "tips": "Requires keyword: Grenades. Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1553,6 +1629,7 @@
   },
   "WS_40K_HELLFIRE_AMMO": {
     "name": "Hellfire Ammo",
+    "sortOrderInMenu": 76,
     "description": "Special bolt rounds that increase the damage of ranged weapons and cause them to inflict poison damage.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1575,6 +1652,7 @@
   },
   "WS_40K_RECAFF": {
     "name": "Recaff",
+    "sortOrderInMenu": 77,
     "description": "+10% Wounds and +0.1 Toughness.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1595,6 +1673,7 @@
     "hidden": true, // For CR
     "isUnlocked": false,
     "name": "Signum",
+    "sortOrderInMenu": 78,
     "description": "PLACEHOLDER",
     "placeholder": true,
     "tips": "PLACEHOLDER",
@@ -1614,6 +1693,7 @@
   },
   "WS_40K_PURITY_SEAL": {
     "name": "Purity Seal",
+    "sortOrderInMenu": 79,
     "description": "+10% Veterancy.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1632,6 +1712,7 @@
   },
   "WS_40K_LAUD_HAILER": {
     "name": "Laud-Hailer",
+    "sortOrderInMenu": 80,
     "description": "Inflicts Battle-Shocked on enemies.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1655,6 +1736,7 @@
 
   "WS_40K_RELIC_BOOK_OF_WOE": {
     "name": "Book of Woe",
+    "sortOrderInMenu": 81,
     "description": "Unlocks Grim Darkness Mode for the Warhammer 40,000 universe.",
     "tips": "Grim Darkness Mode - enemies are much tougher than usual.",
     "texture": "40k_Items",
@@ -1674,6 +1756,7 @@
   },
   "WS_40K_RELIC_GYROTEMPORAL_VAULT": {
     "name": "Gyrotemporal Vault",
+    "sortOrderInMenu": 82,
     "description": "Unlocks Fast Attack Mode for the Warhammer 40,000 universe.",
     "tips": "Fast Attack Mode - mission timer runs at double speed.",
     "texture": "40k_Items",
@@ -1693,6 +1776,7 @@
   },
   "WS_40K_RELIC_SIGNUM_ARRAY": {
     "name": "Signum Array",
+    "sortOrderInMenu": 83,
     "description": "Adds more detail to the map in the Warhammer 40,000 universe.",
     "tips": "Characters in need of assistance can now be located.",
     "texture": "40K_items",
@@ -1712,6 +1796,7 @@
   },
   "WS_40K_RELIC_MAELSTROM_KEY":  {
     "name": "Maelstrom Key",
+    "sortOrderInMenu": 84,
     "description": "Unlocks Endless War Mode for the Warhammer 40,000 universe.",
     "tips": "In the grim darkness of the far future, there is only war.",
     "texture": "40K_items",
@@ -1731,6 +1816,7 @@
   },
   "WS_40K_RELIC_TOME_OF_ECTOLADES": {
     "name": "Tome of Ectolades",
+    "sortOrderInMenu": 85,
     "description": "Unlocks the Bestiarium for the Warhammer 40,000 universe.",
     "tips": "Know thy foe. Enemies slain are recorded in the Bestiarium.",
     "texture": "40K_items",
@@ -1749,6 +1835,7 @@
   },
   "WS_40K_RELIC_STANDARD_OF_THE_EMPEROR_ASCENDANT":  {
     "name": "The Standard of the Emperor Ascendant",
+    "sortOrderInMenu": 86,
     "description": "Unlocks Purity Mode for the Warhammer 40,000 universe.",
     "tips": "Purity Mode is for the most pious of warriors.",
     "texture": "40K_items",
@@ -1767,6 +1854,7 @@
   },
   "WS_40K_MEDICAE_BAG": {
     "name": "Medicae Bag",
+    "sortOrderInMenu": 87,
     "description": "Restores 60 health points.",
     "tips": "Drop rate affected by Chance.",
     "texture": "40K_Items",
@@ -1786,6 +1874,7 @@
   "WS_40K_MUTAGEN": {
     "isOverrideData": true,
     "name": "Mutagen",
+    "sortOrderInMenu": 88,
     "description": "Permanently improves a random stat for the current character by a tiny amount.",
     "tips": "",
     "texture": "40k_Items",
@@ -1805,6 +1894,7 @@
   },
   "WS_40K_DUMMY_ARCANA": {
     "name": "40K Dummy Arcana",
+    "sortOrderInMenu": 89,
     "description": "Random Arcana",
     "tips": "",
     "texture": "40K_Items",
@@ -1822,6 +1912,7 @@
   },
   "WS_40K_CHARBUY_VAULK": {
     "name": "Balphamus Vaulk",
+    "sortOrderInMenu": 90,
     "description": "Unlocks Balphamus Vaulk as a playable character.",
     "tips": "Combat protocols engaged.",
     "texture": "character_techpriest_manipulus",
@@ -1840,6 +1931,7 @@
 
   "WS_AOS_AQUA_GHYRANIS": {
     "name": "Aqua Ghyranis",
+    "sortOrderInMenu": 91,
     "description": "Restores 30 health points.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -1858,6 +1950,7 @@
   "WS_AOS_ALWAYS_AQUA_GHYRANIS": {
     "isOverrideData": true,
     "name": "[Always] Aqua Ghyranis",
+    "sortOrderInMenu": 92,
     "description": "Restores 30 health points.",
     "tips": "Always picked over currency if missing health, for the rest of the run.",
     "texture": "AOS_Items",
@@ -1874,6 +1967,7 @@
   },
   "WS_AOS_EVERBLAZE_COMET": {
     "name": "Everblaze Comet",
+    "sortOrderInMenu": 93,
     "description": "Destroys enemies on impact.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -1894,6 +1988,7 @@
   },
   "WS_AOS_PURPLE_SUN_OF_SHYISH": {
     "name": "Purple Sun of Shyish",
+    "sortOrderInMenu": 94,
     "description": "Unleash a Shyishian Endless Spell.",
     "tips": "Cares not for friend or foe.",
     "texture": "AOS_Items",
@@ -1915,6 +2010,7 @@
   },
   "WS_AOS_TREASURE_DEFAULT": {
     "name": "Treasure Chest",
+    "sortOrderInMenu": 95,
     "description": "Contains coins and items. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "AOS_Items",
@@ -1932,6 +2028,7 @@
   },
   "WS_AOS_TREASURE_EVO": {
     "name": "Treasure Chest",
+    "sortOrderInMenu": 96,
     "description": "May contain a weapon evolution. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "AOS_Items",
@@ -1950,6 +2047,7 @@
   },
   "WS_AOS_TREASURE_ARCANA": {
     "name": "Trove of the Arcane",
+    "sortOrderInMenu": 97,
     "description": "May contain a Celestial Arcana. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "AOS_Items",
@@ -1968,6 +2066,7 @@
   },
   "WS_AOS_TREASURE_PASSIVE": {
     "name": "Blackpowder Case",
+    "sortOrderInMenu": 98,
     "description": "May contain a new item. Dropped by strong enemies.",
     "tips": "Quality affected by Chance.",
     "texture": "AOS_Items",
@@ -1986,6 +2085,7 @@
   },
   "WS_AOS_TREASURE_STATS_LVL_1": {
     "name": "",
+    "sortOrderInMenu": 99,
     "description": "1",
     "tips": "",
     "texture": "AOS_UI",
@@ -2003,6 +2103,7 @@
   },
   "WS_AOS_TREASURE_STATS_LVL_2": {
     "name": "",
+    "sortOrderInMenu": 100,
     "description": "3",
     "tips": "",
     "texture": "AOS_UI",
@@ -2020,6 +2121,7 @@
   },
   "WS_AOS_TREASURE_STATS_LVL_3": {
     "name": "",
+    "sortOrderInMenu": 101,
     "description": "5",
     "tips": "",
     "texture": "AOS_UI",
@@ -2037,6 +2139,7 @@
   },
   "WS_AOS_RELIC_CELESTIAL_ORRERY": {
     "name": "Celestial Orrery",
+    "sortOrderInMenu": 102,
     "description": "Enables the unlocking and activation of Celestial Arcanas.",
     "tips": "",
     "achievementTips": "Arcanas",
@@ -2057,6 +2160,7 @@
   },
   "WS_AOS_GNASHING_JAWS": {
     "name": "Gnashing Jaws",
+    "sortOrderInMenu": 103,
     "description": "Unleash the insatiable appetite of Ravenak upon your enemies.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2076,6 +2180,7 @@
   },
   "WS_AOS_EMERALD_LIFESWARM": {
     "name": "Emerald Lifeswarm",
+    "sortOrderInMenu": 104,
     "description": "Unleash a swarm of healing insects.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2095,6 +2200,7 @@
   },
   "WS_AOS_CHRONOMANTIC_COG": {
     "name": "Chronomantic Cog",
+    "sortOrderInMenu": 105,
     "description": "Dilates time, allowing you to move rapidly while enemies are slowed.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2114,6 +2220,7 @@
   },
   "WS_AOS_PRISMATIC_PALISADE": {
     "name": "Prismatic Palisade",
+    "sortOrderInMenu": 106,
     "description": "A defensive spell that deflects incoming attacks.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2134,6 +2241,7 @@
   },
   "WS_AOS_RELIC_TRADE_AGREEMENT": {
     "name": "Trade Agreement",
+    "sortOrderInMenu": 107,
     "description": "Sign an exclusive Trade Agreement with a Kharadron sky-port.",
     "tips": "",
     "achievementTips": "",
@@ -2155,6 +2263,7 @@
   },
   "WS_AOS_RELIC_ATMOSPHERIC_ANATOMISER": {
     "name": "Atmospheric Anatomiser",
+    "sortOrderInMenu": 108,
     "description": "Summons Drekki Flynt to assist you.",
     "tips": "",
     "achievementTips": "",
@@ -2175,6 +2284,7 @@
   },
   "WS_AOS_RELIC_ARCANOSCOPE": {
     "name": "Arcanoscope",
+    "sortOrderInMenu": 109,
     "description": "A witch-sight device that can reveal hidden items.",
     "tips": "Revisit locations to find items that were previously hidden.",
     "achievementTips": "",
@@ -2195,6 +2305,7 @@
   },
   "WS_AOS_RELIC_EYE_OF_TZEENTCH": {
     "name": "Eye of Tzeentch",
+    "sortOrderInMenu": 110,
     "description": "What foul sorcery is this?",
     "tips": "Recite the incantations, if you are an Arcanite.",
     "achievementTips": "",
@@ -2216,6 +2327,7 @@
   },
   "WS_AOS_RELIC_WARSCROLL": {
     "name": "Warscroll",
+    "sortOrderInMenu": 111,
     "description": "Unlocks the Armoury in the Warhammer Age of Sigmar universe.",
     "tips": "Weapon evolution recipes will be logged in the Armoury.",
     "achievementTips": "",
@@ -2236,6 +2348,7 @@
   },
   "WS_AOS_RELIC_TRADE_AGREEMENT_BARAK_NAR": {
     "name": "Trade Agreement - Barak Nar",
+    "sortOrderInMenu": 112,
     "description": "Signs an exclusive trade agreement with Brokk Grungsson, allowing you to purchase his wares.",
     "tips": "Trading with other sky-ports will be unavailable.",
     "achievementTips": "",
@@ -2257,6 +2370,7 @@
   },
   "WS_AOS_RELIC_TRADE_AGREEMENT_BARAK_MHORNAR": {
     "name": "Trade Agreement - Barak-Mhornar",
+    "sortOrderInMenu": 113,
     "description": "Signs an exclusive trade agreement with Drekki Flynt, allowing you to purchase his wares.",
     "tips": "Trading with other sky-ports will be unavailable.",
     "achievementTips": "",
@@ -2278,6 +2392,7 @@
   },
   "WS_AOS_AQUA_GHYRANIS_VESSEL": {
     "name": "Aqua Ghyranis Vessel",
+    "sortOrderInMenu": 114,
     "description": "Restores 60 health points.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2296,6 +2411,7 @@
   },
   "WS_AOS_QUICKSILVER_BLADES": {
     "name": "Quicksilver Swords",
+    "sortOrderInMenu": 115,
     "description": "Magical blades that slice through the air and home in on nearby enemies.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2316,6 +2432,7 @@
   },
   "WS_AOS_MALEVOLENT_MAELSTROM": {
     "name": "Malevolent Maelstrom",
+    "sortOrderInMenu": 116,
     "description": "Volatile death magic that damages enemies caught in its explosion.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2337,6 +2454,7 @@
 
   "WS_AOS_SUFFOCATING_GRAVETIDE": {
     "name": "Suffocating Gravetide",
+    "sortOrderInMenu": 117,
     "description": "Spectral, relentless dead erupt from the ground, inflicting the Stunned and Battle-Shocked states on enemies.",
     "tips": "Drop rate affected by Chance.",
     "texture": "AOS_Items",
@@ -2360,6 +2478,7 @@
   },
   "WS_AOS_CINDERBLAST_BOMB": {
     "name": "Cinderblast Bomb",
+    "sortOrderInMenu": 118,
     "description": "Requires keyword: Duardin. Incendiary bomb.",
     "tips": "PLACEHOLDER",
     "texture": "AOS_Items",
@@ -2382,6 +2501,7 @@
   "WS_AOS_DRAKESBREATH_CANNISTER": {
     "hidden": true, // For CR
     "name": "Drakesbreath Cannister",
+    "sortOrderInMenu": 119,
     "description": "PLACEHOLDER",
     "placeholder": true,
     "tips": "PLACEHOLDER",
@@ -2403,6 +2523,7 @@
   "WS_AOS_VARANITE": {
     "isOverrideData": true,
     "name": "Varanite",
+    "sortOrderInMenu": 120,
     "description": "Permanently improves a random stat for the current character by a tiny amount.",
     "tips": "",
     "texture": "AOS_Items",
@@ -2422,6 +2543,7 @@
   },
   "WS_AOS_URGOLD": {
     "name": "Ur-Gold",
+    "sortOrderInMenu": 121,
     "description": "Adds 1 coin to your total.",
     "tips": "Requires keyword: Fyreslayer.",
     "texture": "AOS_Items",
@@ -2442,6 +2564,7 @@
   },
   "WS_AOS_RELIC_QUICKSILVER_DRAUGHT": {
     "name": "Quicksilver Draught",
+    "sortOrderInMenu": 122,
     "description": "Unlocks Fast Attack Mode for the Warhammer Age of Sigmar universe.",
     "tips": "Fast Attack Mode - mission timer runs at double speed.",
     "texture": "AOS_Items",
@@ -2460,6 +2583,7 @@
   },
   "WS_AOS_RELIC_CARTOARCANABULUM": {
     "name": "Carto-Arcanabulum",
+    "sortOrderInMenu": 123,
     "description": "Adds more detail to the map in the Warhammer Age of Sigmar universe.",
     "tips": "Characters in need of assistance can now be located.",
     "texture": "AOS_items",
@@ -2479,6 +2603,7 @@
   },
   "WS_AOS_RELIC_OATHSTONE": {
     "name": "Oathstone",
+    "sortOrderInMenu": 124,
     "description": "Unlocks Purity Mode for the Warhammer 40,000 universe.",
     "tips": "Purity Mode is for the most pious of warriors.",
     "texture": "AOS_items",
@@ -2497,6 +2622,7 @@
   },
   "WS_AOS_DUMMY_ARCANA": {
     "name": "AOS Dummy Arcana",
+    "sortOrderInMenu": 125,
     "description": "Random Arcana",
     "tips": "",
     "texture": "AOS_Items",
@@ -2514,6 +2640,7 @@
   },
   "WS_AOS_RELIC_AMBERBONE": {
     "name": "Amberbone",
+    "sortOrderInMenu": 126,
     "description": "Allows Juntar Bernskyn to morph into a Fusil-Major on an Ogor Warhulk.",
     "tips": "Characters can morph at a high level.",
     "texture": "AOS_Items",
@@ -2532,6 +2659,7 @@
   },
   "WS_AOS_RELIC_GLIMMERING": {
     "name": "Glimmering",
+    "sortOrderInMenu": 127,
     "description": "Unlocks Endless War Mode for the Warhammer Age of Sigmar universe.",
     "tips": "Endless Mode - no Extremis Boss.",
     "texture": "AOS_items",
@@ -2552,6 +2680,7 @@
   },
   "WS_AOS_RELIC_WARPSTONE_TALISMAN": {
     "name": "Warpstone Talisman",
+    "sortOrderInMenu": 128,
     "description": "Unlocks Grim Darkness Mode for the Warhammer Age of Sigmar universe.",
     "tips": "Grim Darkness Mode - enemies are much tougher than usual.",
     "texture": "AOS_items",
@@ -2571,6 +2700,7 @@
   },
   "WS_AOS_RELIC_CREATURA_MYTHOLOGICA": {
     "name": "Creatura Mythologica",
+    "sortOrderInMenu": 129,
     "description": "Unlocks the Bestiarium for the Warhammer 40,000 universe.",
     "tips": "Know thy foe. Enemies slain are recorded in the Bestiarium.",
     "texture": "AOS_items",

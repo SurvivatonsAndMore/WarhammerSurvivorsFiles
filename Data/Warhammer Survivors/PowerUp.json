@@ -4,12 +4,12 @@
       "level": 0,
       "bulletType": "STRENGTH",
       "name": "Strength",
-      "description": "Raises inflicted Damage by 4% per rank (max +40%).",
+      "description": "Raises inflicted Damage by 5% per rank (max +50%).",
       "texture": "WS_Items",
       "frameName": "Passive_Strength.png",
       "isPowerUp": true,
       "price": 100,
-      "power": 0.04,
+      "power": 0.05,
       "unlockedRank": 9,
       "hasCrossSiloRank": true,
       "active": true,
@@ -18,33 +18,33 @@
         "WH_AOS"
       ],
       "smartValues": {
-        "VALUE": "4",
-        "MAXVALUE": "40"
+        "VALUE": "5",
+        "MAXVALUE": "50"
       }
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     },
     {
-      "power": 0.04
+      "power": 0.05
     }
   ],
   "SAVES": [
@@ -87,12 +87,12 @@
       "level": 0,
       "bulletType": "RELOAD",
       "name": "Reload",
-      "description": "Uses weapons 1% faster per rank (max 5%).",
+      "description": "Uses weapons 2% faster per rank (max 10%).",
       "texture": "WS_Items",
       "frameName": "Passive_Reload.png",
       "isPowerUp": true,
       "price": 100,
-      "cooldown": -0.01,
+      "cooldown": -0.02,
       "unlockedRank": 4,
       "hasCrossSiloRank": true,
       "active": true,
@@ -101,18 +101,18 @@
         "WH_AOS"
       ],
       "smartValues": {
-        "VALUE": "1",
-        "MAXVALUE": "5"
+        "VALUE": "2",
+        "MAXVALUE": "10"
       }
     },
     {
-      "cooldown": -0.01
+      "cooldown": -0.02
     },
     {
-      "cooldown": -0.01
+      "cooldown": -0.02
     },
     {
-      "cooldown": -0.01
+      "cooldown": -0.02
     }
   ],
   "WOUNDS": [

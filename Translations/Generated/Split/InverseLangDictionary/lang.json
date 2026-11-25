@@ -363,9 +363,6 @@
     "musicpanel_author": {
       "_value": "Author"
     },
-    "musicpanel_lockSelected": {
-      "_value": "Lock Selected"
-    },
     "musicpanel_modifier": {
       "_value": "Modifier"
     },
@@ -2431,6 +2428,90 @@
     },
     "disableMovingBackground": {
       "_value": "Disable Moving Background"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Evolved Weapons"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalies:"
+    },
+    "ws_collection_info": {
+      "_value": "Information"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Critical chance increases by +%0%"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Incantation Failed"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "This incantation has already been revealed!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Your incantation was not accepted."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Touch to start"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Weapon Information"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Further Information"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Damage Type"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Status Effects"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Can Equip:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Weapon Info"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "More Info"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Equippable By:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Senior Game Designer"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Senior Technical Designer"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Backup Producer"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Special Thanks"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA Partners"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA Senior Program Managers"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA Program Managers"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA Associate Program Managers"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA Development Manager"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA Core Team"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA Support"
     }
   },
   "fr": {
@@ -2795,9 +2876,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -4865,6 +4943,90 @@
     },
     "disableMovingBackground": {
       "_value": "Désactiver l’arrière-plan animé"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Armes améliorées"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalies:"
+    },
+    "ws_collection_info": {
+      "_value": "Informations"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Chance de coup critique augmentée de %0%."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Incantation échouée"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Cette incantation a déjà été révélée !"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Votre incantation n'a pas été acceptée."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Appuyez pour démarrer"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Informations sur l'arme"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Informations détaillées"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Type de dégâts"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Effets de statut"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Peut équiper :"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Informations sur l'arme"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Plus d'informations"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Peut être équipée par :"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Designer du jeu senior"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Designer technique senior"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Producteur suppléant"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Remerciements particuliers"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Partenaires DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Responsables programmation seniors DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Responsables programmation DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Responsables programmation associés DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Responsable du développement DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Équipe principale DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Assistance assurance qualité"
     }
   },
   "it": {
@@ -5229,9 +5391,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -7299,6 +7458,90 @@
     },
     "disableMovingBackground": {
       "_value": "Disattiva lo sfondo in movimento"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Armi evolute"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalie:"
+    },
+    "ws_collection_info": {
+      "_value": "Informazioni"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "La probabilità di critico aumenta del +%0%"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Incantesimo non riuscito"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Questo incantesimo è stato già rivelato!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Il tuo incantesimo non è stato accettato."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Tocca per iniziare"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Informazioni sull'arma"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Ulteriori informazioni"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Tipo di danno"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Effetti di stato"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Può equipaggiare:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Info sull'arma"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Altre info"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Equipaggiabile da:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Senior Game Designer"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Senior Technical Designer"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Backup Producer"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Ringraziamenti speciali"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Partner DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Senior Program Manager DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Program Manager DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Associate Program Managers DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Development Manager DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Team di sviluppo DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA Support"
     }
   },
   "de": {
@@ -7663,9 +7906,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -9733,6 +9973,90 @@
     },
     "disableMovingBackground": {
       "_value": "Bewegten Hintergrund deaktivieren"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Weiterentwickelte Waffen"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalien:"
+    },
+    "ws_collection_info": {
+      "_value": "Informationen"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Kritische Trefferchance steigt um +%0 %."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Anrufung fehlgeschlagen"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Diese Anrufung wurde bereits enthüllt!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Deine Anrufung wurde nicht angenommen."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Zum Starten tippen"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Waffeninformationen"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Weitere Informationen"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Schadensart"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Statuseffekte"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Geeignet für:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Waffeninfos"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Weitere Infos"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Kann verwendet werden von:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Senior Game Designer"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Senior Technical Designer"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Stellvertretende Produktionsleitung"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Besonderer Dank"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA-Partner"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA – Leitendes Programm-Management"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA – Programm-Management"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA – Assistenz im Programm-Management"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA – Entwicklungsleitung"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA-Kernteam"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA-Unterstützung"
     }
   },
   "es": {
@@ -10097,9 +10421,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -12167,6 +12488,90 @@
     },
     "disableMovingBackground": {
       "_value": "Desactivar fondo en movimiento"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Armas evolucionadas"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalías:"
+    },
+    "ws_collection_info": {
+      "_value": "Información"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Probabilidad de crítico aumentada en +%0%."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Conjuro fallido"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "¡Este conjuro ya ha sido revelado!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Tu conjuro no ha sido aceptado."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Toca para empezar"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Información del arma"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Información adicional"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Tipo de daño"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Efectos de estado"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Puede equipar:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Información del arma"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Más información"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Equipable por:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Diseño sénior del juego"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Diseño técnico sénior"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Producción backup"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Agradecimientos especiales"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Socios DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Dirección sénior de programas DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Dirección de programa DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Dirección asociada de programa DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Dirección de desarrollo DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Equipo central de programación DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Apoyo de QA"
     }
   },
   "ja": {
@@ -12531,9 +12936,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -14601,6 +15003,90 @@
     },
     "disableMovingBackground": {
       "_value": "動く背景を無効化"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "進化済みの武器"
+    },
+    "stageSelection_anomalies": {
+      "_value": "異常現象："
+    },
+    "ws_collection_info": {
+      "_value": "情報"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "クリティカル率+%0%"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "詠唱失敗"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "この詠唱はすでに解読済みです！"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "詠唱が受け付けられませんでした。"
+    },
+    "ws_splash_start_mobile": {
+      "_value": "タッチして開始"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "武器情報"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "詳細情報"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "ダメージタイプ"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "状態異常"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "装備可能："
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "武器情報"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "詳細"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "装備可能："
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Senior Game Designer"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Senior Technical Designer"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Backup Producer"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Special Thanks"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA Partners"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA Senior Program Managers"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA Program Managers"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA Associate Program Managers"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA Development Manager"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA Core Team"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA Support"
     }
   },
   "ko": {
@@ -14965,9 +15451,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -17035,6 +17518,90 @@
     },
     "disableMovingBackground": {
       "_value": "움직이는 배경 비활성화"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "진화한 무기"
+    },
+    "stageSelection_anomalies": {
+      "_value": "이상 현상 :"
+    },
+    "ws_collection_info": {
+      "_value": "정보"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "치명타 확률이 +%0% 증가합니다."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "주문 실패"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "이 주문은 이미 밝혀졌습니다!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "주문이 받아들여지지 않았습니다."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "터치하여 시작"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "무기 정보"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "추가 정보"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "피해 유형"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "상태 효과"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "장착 가능:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "무기 정보"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "추가 정보"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "장착 가능 캐릭터:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "시니어 게임 디자이너"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "시니어 테크니컬 디자이너"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "백업 프로듀서"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "특별 감사"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA 파트너"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA 시니어 프로그램 매니저"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA 프로그램 매니저"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA 어소시에이트 프로그램 매니저"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA 개발 매니저"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA 코어 팀"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA 지원"
     }
   },
   "pl": {
@@ -17399,9 +17966,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -19469,6 +20033,90 @@
     },
     "disableMovingBackground": {
       "_value": "Wyłącz animowane tło"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Ulepszone bronie"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalie:"
+    },
+    "ws_collection_info": {
+      "_value": "Informacje"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Szansa na trafienie krytyczne wzrasta o %0%."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Nieudana inkantacja"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Ta inkantacja została już odkryta!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Twoja inkantacja nie została przyjęta."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Dotknij, aby rozpocząć"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Informacje o broni"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Więcej informacji"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Typ obrażeń"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Efekty statusu"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Może używać:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Informacje o broni"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Więcej informacji"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Dostępne dla:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Starszy projektant gier"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Starszy projektant techniczny"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Producent wspierający"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Szczególne podziękowania"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Partnerzy DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Starsi kierownicy programowi DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Kierownicy programowi DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Młodsi kierownicy programowi DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Kierownik ds. rozwoju DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Główny zespół DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Wsparcie QA"
     }
   },
   "pt-BR": {
@@ -19833,9 +20481,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -21903,6 +22548,90 @@
     },
     "disableMovingBackground": {
       "_value": "Desativar Fundo em Movimento"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Armas Evoluídas"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomalias:"
+    },
+    "ws_collection_info": {
+      "_value": "Informação"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "A chance de acerto crítico aumenta em %0%."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Encantamento falhou"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Esse encantamento já foi revelado!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Seu encantamento não foi aceito."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Toque para começar"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Informações sobre a arma"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Mais informações"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Tipo de dano"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Efeitos de estado"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Pode equipar:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Informações sobre a arma"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Mais informações"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Pode ser equipado por:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Designer de Jogo Sênior"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Designer Técnico Sênior"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Produtor Substituto"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Agradecimentos Especiais"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Parceiros DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Gerentes Sêniores de Programa DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Gerentes de Programa DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Gerentes Associados de Programa DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Gerente de Desenvolvimento DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Equipe Principal DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Suporte de QA"
     }
   },
   "ru": {
@@ -22267,9 +22996,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -24337,6 +25063,90 @@
     },
     "disableMovingBackground": {
       "_value": "Отключить анимацию фона"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Усовершенствованное оружие"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Аномалии:"
+    },
+    "ws_collection_info": {
+      "_value": "Информация"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Шанс критического удара: +%0%"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Не удалось применить заклинание"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Это заклинание уже открыто!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Ваше заклинание не принято."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Коснитесь, чтобы начать"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Информация об оружии"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Дополнительная информация"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Тип урона"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Статусные эффекты"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Доступная экипировка:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Сведения об оружии"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Подробнее"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Доступно для:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Старший геймдизайнер"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Старший технический директор"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Резервный продюсер"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Особая благодарность"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Партнёры DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Старшие программные менеджеры DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Программные менеджеры DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Младшие программные менеджеры DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Менеджер по разработке DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Основная команда DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Поддержка QA"
     }
   },
   "zh-CN": {
@@ -24701,9 +25511,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -26771,6 +27578,90 @@
     },
     "disableMovingBackground": {
       "_value": "关闭动态背景"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "进阶版武器"
+    },
+    "stageSelection_anomalies": {
+      "_value": "异常："
+    },
+    "ws_collection_info": {
+      "_value": "信息"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "暴击几率提升+%0%。"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "咒文未能生效"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "此咒文已被揭示！"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "你的咒文未获回应。"
+    },
+    "ws_splash_start_mobile": {
+      "_value": "轻触屏幕开始"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "武器信息"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "更多信息"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "伤害类型"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "状态效果"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "可装备："
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "武器信息"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "更多信息"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "适用角色："
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "高级游戏策划师"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "高级技术策划师"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "后备制作人"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "特别鸣谢"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA合作伙伴"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA高级项目经理"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA项目经理"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA助理项目经理"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA开发经理"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA核心团队"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA支持"
     }
   },
   "tr": {
@@ -27135,9 +28026,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -29205,6 +30093,90 @@
     },
     "disableMovingBackground": {
       "_value": "Hareketli Arka Planı Devre Dışı Bırak"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Gelişmiş Silahlar"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Anomaliler:"
+    },
+    "ws_collection_info": {
+      "_value": "Bilgi"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Kritik vuruş şansı +%0% artar."
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Tılsımlı Sözler Başarısız Oldu"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Bu tılsımlı sözler zaten açığa çıkarıldı!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Tılsımlı sözlerin kabul edilmedi."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Başlamak için dokun"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Silah Bilgisi"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Ek Bilgiler"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Hasar Tipi"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Durum Etkileri"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Kuşanabilir:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Silah Bilgisi"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Daha Fazla Bilgi"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Kuşanabilenler:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Kıdemli Oyun Tasarımcısı"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Kıdemli Teknik Tasarımcı"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Yardımcı Yapımcı"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Özel Teşekkürler"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "DAQA Ortaklar"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "DAQA Kıdemli Program Yöneticileri"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "DAQA Program Yöneticileri"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "DAQA Yardımcı Program Yöneticileri"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "DAQA Geliştirme Müdürü"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "DAQA Ana Ekip"
+    },
+    "ws_credit_qa_support": {
+      "_value": "QA Destek"
     }
   },
   "uk": {
@@ -29569,9 +30541,6 @@
       "_value": "#N/A"
     },
     "musicpanel_author": {
-      "_value": "#N/A"
-    },
-    "musicpanel_lockSelected": {
       "_value": "#N/A"
     },
     "musicpanel_modifier": {
@@ -31639,6 +32608,90 @@
     },
     "disableMovingBackground": {
       "_value": "Вимкнути рухомий фон"
+    },
+    "ws_full_equipment_evolvedWeapons": {
+      "_value": "Удосконалена зброя"
+    },
+    "stageSelection_anomalies": {
+      "_value": "Аномалії:"
+    },
+    "ws_collection_info": {
+      "_value": "Інформація"
+    },
+    "weaponLevelUp_critChance": {
+      "_value": "Крит. шанс збільшено +%0%"
+    },
+    "secrets_popup_incantationFailed": {
+      "_value": "Не вдалося виконати замовляння"
+    },
+    "secrets_popup_incantationAlreadyCompleted": {
+      "_value": "Це замовляння вже використане!"
+    },
+    "secrets_popup_incantationIncorrect": {
+      "_value": "Ваше замовляння не прийняте."
+    },
+    "ws_splash_start_mobile": {
+      "_value": "Натисніть, щоб розпочати"
+    },
+    "ws_infoModal_weaponInformation": {
+      "_value": "Інформація про зброю"
+    },
+    "ws_infoModal_furtherInformation": {
+      "_value": "Подальша інформація"
+    },
+    "ws_infoModal_damageType": {
+      "_value": "Тип шкоди"
+    },
+    "ws_infoModal_statusEffects": {
+      "_value": "Ефекти станів"
+    },
+    "ws_infoModal_canEquip": {
+      "_value": "Можуть спорядити:"
+    },
+    "ws_infoModal_weaponInfoPrompt": {
+      "_value": "Дані про зброю"
+    },
+    "ws_infoModal_moreInfoPrompt": {
+      "_value": "Більше інформації"
+    },
+    "ws_infoModal_equippableBy": {
+      "_value": "Можуть спорядити:"
+    },
+    "ws_credit_senior_game_designer": {
+      "_value": "Старший ігровий дизайнер"
+    },
+    "ws_credit_senior_technical_designer": {
+      "_value": "Старший технічний дизайнер"
+    },
+    "ws_credit_backup_producer": {
+      "_value": "Помічник продюсера"
+    },
+    "ws_credit_special_thanks_generic": {
+      "_value": "Особлива подяка"
+    },
+    "ws_credit_Daqa": {
+      "_value": "DAQA"
+    },
+    "ws_credit_Daqa_partners": {
+      "_value": "Партнери DAQA"
+    },
+    "ws_credit_Daqa_senior_program_managers": {
+      "_value": "Старші програмні менеджери DAQA"
+    },
+    "ws_credit_Daqa_program_managers": {
+      "_value": "Програмні менеджери DAQA"
+    },
+    "ws_credit_Daqa_associate_program_managers": {
+      "_value": "Молодші програмні менеджери DAQA"
+    },
+    "ws_credit_Daqa_development_manager": {
+      "_value": "Менеджер з питань розробки DAQA"
+    },
+    "ws_credit_Daqa_core_team": {
+      "_value": "Основна команда DAQA"
+    },
+    "ws_credit_qa_support": {
+      "_value": "Підтримка команди з забезпечення якості"
     }
   }
 }

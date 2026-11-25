@@ -1,9 +1,6 @@
 {
-
-  //////
   // 40K
-  //////
-  
+
   // Tier I (visible from start)
   "WS_40K_MALUM": [
     {
@@ -16,21 +13,21 @@
       "spriteName": "C_MalumCaedo_01.png",
       "charSelTexture": "character_malum",
       "charSelFrame": "Portrait_MalumCaedo.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_malum_death",
-		"spriteName": "C_MalumCaedo_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_malum_death",
+        "spriteName": "C_MalumCaedo_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 3,
         "y": 0
       },
       "description": "Gains 2.5% strength per equipment.",
-      "onEveryEquipment":
-      {
+      "onEveryEquipment": {
         "power": 0.03
       },
       "extraFollowerDistance": 0.1,
@@ -39,7 +36,6 @@
       "survivedMinutes": 0,
       "enemiesKilled": 0,
       "stageData": [],
-      
       "maxHp": 120,
       "armor": 1,
       "regen": 0,
@@ -158,14 +154,15 @@
       "spriteName": "C_TrooperKozlowski_01.png",
       "textureName": "character_kozlowski",
       "charSelTexture": "character_kozlowski",
+      "canBreakLights": true,
       "charSelFrame": "Portrait_TrooperKozlowski.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_kozlowski_death",
-		"spriteName": "C_Guardsmen_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_kozlowski_death",
+        "spriteName": "C_Guardsmen_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 2,
         "y": 0
@@ -194,9 +191,10 @@
       "rerolls": 0,
       "skips": 0,
       "banish": 0,
-	  "onEveryFollowerAdded":
-      {
-		"modifierStats":{ "growth": 0.05 }
+      "onEveryFollowerAdded": {
+        "modifierStats": {
+          "growth": 0.05
+        }
       },
       "showcase": [
         "WS_40K_LASGUN",
@@ -249,7 +247,7 @@
         "CHAINSWORD_USER"
       ]
     },
-	{
+    {
       "level": 15,
       "revivals": 1
     },
@@ -286,14 +284,15 @@
       "textureName": "character_brotherluca",
       "charSelTexture": "character_brotherluca",
       "charSelFrame": "Portrait_BrotherLuca.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
       "currentSkin": "DEFAULT",
-	  "deathAnim": {
-		"textureName": "character_brotherluca_death",
-		"spriteName": "C_BrotherLuca_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_brotherluca_death",
+        "spriteName": "C_BrotherLuca_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Permanent +1 projectile (all weapons).",
       "price": 100,
       "extraFollowerDistance": 0.1,
@@ -401,14 +400,15 @@
       "spriteName": "C_SisterSuperiorNovena_01.png",
       "textureName": "character_novena",
       "charSelTexture": "character_novena",
+      "canBreakLights": true,
       "charSelFrame": "Portrait_SisterSuperiorNovena.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_novena_death",
-		"spriteName": "C_SisterSuperiorNovena_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_novena_death",
+        "spriteName": "C_SisterSuperiorNovena_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Permanent +40% Pickup range and -5% Move Speed.",
       "price": 200,
       "completedStages": [],
@@ -483,7 +483,8 @@
         "FAITH_USER",
         "LAUDHAILER_USER",
         "CHAINSWORD_USER",
-        "HEAVYFLAMER_USER"
+        "HEAVYFLAMER_USER",
+        "CROSSBOW_USER"
       ]
     },
     {
@@ -512,7 +513,7 @@
       "growth": -1
     }
   ],
-
+  
   // Tier II (WS_40k_Survive_Gallowdark_Short)
   "WS_40K_VERITAS": [
     {
@@ -529,12 +530,12 @@
       "charSelFrame": "Portrait_CanonessVeyrath.png",
       "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_veyrath_death",
-		"spriteName": "C_CanonessVeyrath_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_veyrath_death",
+        "spriteName": "C_CanonessVeyrath_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 3,
         "y": 0
@@ -616,7 +617,8 @@
         "BOLTGUN_USER",
         "LAUDHAILER_USER",
         "CHAINSWORD_USER",
-        "HEAVYFLAMER_USER"
+        "HEAVYFLAMER_USER",
+        "CROSSBOW_USER"
       ]
     },
     {
@@ -657,14 +659,15 @@
       "spriteName": "C_ArbitesVigilant_01.png",
       "textureName": "character_arbites_vigilant",
       "charSelTexture": "character_arbites_vigilant",
+      "canBreakLights": true,
       "charSelFrame": "Portrait_ArbitesVigilant.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_arbites_vigilant_death",
-		"spriteName": "C_ArbitesVigilant_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_arbites_vigilant_death",
+        "spriteName": "C_ArbitesVigilant_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Gains +10ms invuln duration every 10 levels (max +150ms).",
       "price": 500,
       "completedStages": [],
@@ -677,12 +680,12 @@
           "spriteName": "C_ArbitesVigilant_01.png",
           "textureName": "character_arbites_vigilant",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_arbites_vigilant_death",
-			"spriteName": "C_ArbitesVigilant_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_arbites_vigilant_death",
+            "spriteName": "C_ArbitesVigilant_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -694,12 +697,12 @@
           "charSelFrame": "Portrait_ArbitesVigilant.png",
           "charSelFrameSelect": "C_ArbitesVigilant_Duo.png",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_arbites_vigilant_death",
-			"spriteName": "C_ArbitesVigilant_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_arbites_vigilant_death",
+            "spriteName": "C_ArbitesVigilant_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_40K_MECHANICAL_BITE"
@@ -813,12 +816,12 @@
       "charSelTexture": "character_garadon",
       "charSelFrame": "Portrait_TorGaradon.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_garadon_death",
-		"spriteName": "C_TorGaradon_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_garadon_death",
+        "spriteName": "C_TorGaradon_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 3,
         "y": 0
@@ -935,14 +938,15 @@
       "spriteName": "C_TheLegendOfCatachan_01.png",
       "textureName": "character_catachan",
       "charSelTexture": "character_catachan",
+      "canBreakLights": true,
       "charSelFrame": "Portrait_TheLegendOfCatachan.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_catachan_death",
-		"spriteName": "C_TheLegendOfCatachan_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_catachan_death",
+        "spriteName": "C_TheLegendOfCatachan_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 3,
         "y": 0
@@ -971,10 +975,9 @@
       "rerolls": 0,
       "skips": 4,
       "banish": 0,
-      "itemWeightMultipliers":
-      {
-        "WS_40K_FRAG_GRENADE" : 2,
-        "WS_40K_KRAK_GRENADE" : 2,
+      "itemWeightMultipliers": {
+        "WS_40K_FRAG_GRENADE": 2,
+        "WS_40K_KRAK_GRENADE": 2,
         "WS_40K_MELTA_BOMB": 2,
         "WS_40K_BLAST_TEMPLATE": 2
       },
@@ -1061,12 +1064,12 @@
       "charSelTexture": "character_k9",
       "charSelFrame": "Portrait_K9CyberMastiff.png",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_k9_death",
-		"spriteName": "C_K9CyberMastiff_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_k9_death",
+        "spriteName": "C_K9CyberMastiff_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Gains +1% Range every level. Has a nasty bite.",
       "price": 600,
       "canBreakLights": true,
@@ -1088,12 +1091,12 @@
               "frameRate": 8
             }
           },
-		  "deathAnim": {
-			"textureName": "character_k9_death",
-			"spriteName": "C_K9CyberMastiff_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_k9_death",
+            "spriteName": "C_K9CyberMastiff_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -1113,12 +1116,12 @@
               "frameRate": 8
             }
           },
-		  "deathAnim": {
-			"textureName": "character_k9_death",
-			"spriteName": "C_K9CyberMastiff_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_k9_death",
+            "spriteName": "C_K9CyberMastiff_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_40K_COMBAT_SHOTGUN"
@@ -1229,13 +1232,14 @@
       "textureName": "character_yarrick",
       "charSelTexture": "character_yarrick",
       "charSelFrame": "Portrait_CommisarYarrick.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_yarrick_death",
-		"spriteName": "C_CommisarYarrick_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_yarrick_death",
+        "spriteName": "C_CommisarYarrick_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Ghazghkull's arch-nemesis. Gains Strength, Move Speed, and Corruption at certain levels.",
       "price": 1200,
       "completedStages": [],
@@ -1346,13 +1350,14 @@
       "spriteName": "C_MarneusCalgar_01.png",
       "charSelTexture": "character_calgar",
       "charSelFrame": "Portrait_MarneusCalgar.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_calgar_death",
-		"spriteName": "C_MarneusCalgar_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_calgar_death",
+        "spriteName": "C_MarneusCalgar_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 4,
         "y": 0
@@ -1464,14 +1469,31 @@
       "textureName": "character_saint_celestine",
       "charSelTexture": "character_saint_celestine",
       "charSelFrame": "Portrait_SaintCelestine.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
       "autoGenIdleAnim": false,
+      "skins": [
+        {
+          "skinType": "DEFAULT",
+          "name": "Solo",
+          "spriteName": "C_SaintCelestine_01.png",
+          "textureName": "character_saint_celestine",
+          "walkingFrames": 4,
+          "deathAnim": {
+            "textureName": "character_saint_celestine_death",
+            "spriteName": "C_SaintCelestine_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
+          "unlocked": true
+        }
+      ],
       "deathAnim": {
-		"textureName": "character_saint_celestine_death",
-		"spriteName": "C_SaintCelestine_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+        "textureName": "character_saint_celestine_death",
+        "spriteName": "C_SaintCelestine_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "PLACEHOLDER. Grows in Blessing and Strength every level. Resurrects stronger.",
       "price": 2400,
       "completedStages": [],
@@ -1580,7 +1602,7 @@
       "growth": -1
     }
   ],
-
+  
   //Tier IV (WS_40K_Survive_OrkStronghold_Short)
   "WS_40K_FURAN": [
     {
@@ -1596,13 +1618,14 @@
       "textureName": "character_sergeant_furan",
       "charSelTexture": "character_sergeant_furan",
       "charSelFrame": "Portrait_SergeantFuran.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_sergeant_furan_death",
-		"spriteName": "C_SergeantFuran_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_sergeant_furan_death",
+        "spriteName": "C_SergeantFuran_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Imperial Fists Terminator. Every level gains +1% Strength if heavily damaged, otherwise gains +1% Skill.",
       "price": 1000,
       "extraFollowerDistance": 0.1,
@@ -1710,13 +1733,14 @@
       "textureName": "character_pask",
       "charSelTexture": "character_pask",
       "charSelFrame": "Portrait_KnightCommanderPask.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_pask_death",
-		"spriteName": "C_KnightCommanderPask_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_pask_death",
+        "spriteName": "C_KnightCommanderPask_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "autoGenIdleAnim": false,
       "spriteOffset": {
         "x": 6,
@@ -1835,13 +1859,14 @@
       "textureName": "character_celestiant_aveline",
       "charSelTexture": "character_celestiant_aveline",
       "charSelFrame": "Portrait_CelestiantAveline.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_celestiant_aveline_death",
-		"spriteName": "C_CelestiantAveline_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_celestiant_aveline_death",
+        "spriteName": "C_CelestiantAveline_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Gains +1% Sustain every level.",
       "price": 1000,
       "completedStages": [],
@@ -1920,13 +1945,14 @@
       "textureName": "character_fobaran",
       "charSelTexture": "character_fobaran",
       "charSelFrame": "Portrait_ChaplainFoBaran.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_fobaran_death",
-		"spriteName": "C_ChaplainFoBaran_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_fobaran_death",
+        "spriteName": "C_ChaplainFoBaran_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "",
       "price": 1000,
       "extraFollowerDistance": 0.1,
@@ -1952,16 +1978,13 @@
       "rerolls": 1,
       "skips": 0,
       "banish": 1,
-      "onEveryFollowerAdded":
-      {
-        "modifierStats":
-        {
+      "onEveryFollowerAdded": {
+        "modifierStats": {
           "area": 0.05,
           "regen": 0.05
         }
       },
-      "itemWeightMultipliers": 
-      {
+      "itemWeightMultipliers": {
         "WS_40K_HELLFIRE_AMMO": 2
       },
       "showcase": [
@@ -2050,13 +2073,14 @@
       "textureName": "character_castellan",
       "charSelTexture": "character_castellan",
       "charSelFrame": "Portrait_Castellan.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_castellan_death",
-		"spriteName": "C_Castellan_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_castellan_death",
+        "spriteName": "C_Castellan_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "currentSkin": "DEFAULT",
       "description": "PLACEHOLDER",
       "price": 800,
@@ -2082,9 +2106,10 @@
       "rerolls": 0,
       "skips": 0,
       "banish": 0,
-	  "onEveryFollowerAdded":
-      {
-		"modifierStats":{ "speed": 0.1 }
+      "onEveryFollowerAdded": {
+        "modifierStats": {
+          "speed": 0.1
+        }
       },
       "showcase": [
         "WS_40K_BOLTGUN",
@@ -2140,9 +2165,8 @@
         "CHAINSWORD_USER",
         "HEAVYFLAMER_USER"
       ],
-      "smartValues":
-      {
-          "FOLLOWER_BONUS": "+10%"
+      "smartValues": {
+        "FOLLOWER_BONUS": "+10%"
       }
     },
     {
@@ -2174,13 +2198,14 @@
       "spriteName": "C_Mephiston_01.png",
       "charSelTexture": "character_mephiston",
       "charSelFrame": "Portrait_Mephiston.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_mephiston_death",
-		"spriteName": "C_Mephiston_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_mephiston_death",
+        "spriteName": "C_Mephiston_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 4,
         "y": 0
@@ -2271,7 +2296,8 @@
         "CHIEF_LIBRARIAN_MEPHISTON",
         "CHAINSWORD_USER",
         "HEAVYFLAMER_USER"
-      ]
+      ],
+      "exLevels": 1
     }
   ],
   "WS_40K_TITUS": [
@@ -2287,14 +2313,15 @@
       "spriteName": "C_LieutenantTitus_01.png",
       "charSelTexture": "character_titus",
       "charSelFrame": "Portrait_LieutenantTitus.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_titus_death",
-		"spriteName": "C_LieutenantTitus_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_titus_death",
+        "spriteName": "C_LieutenantTitus_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "spriteOffset": {
         "x": 4,
         "y": 0
@@ -2324,8 +2351,7 @@
       "rerolls": 3,
       "skips": 0,
       "banish": 0,
-      "onEveryWeapon":
-      {
+      "onEveryWeapon": {
         "curse": 0.05
       },
       "showcase": [
@@ -2418,13 +2444,14 @@
       "textureName": "character_technoarcheologist",
       "charSelTexture": "character_technoarcheologist",
       "charSelFrame": "Portrait_Technoarcheologist.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_technoarcheologist_death",
-		"spriteName": "C_Technoarcheologist_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_technoarcheologist_death",
+        "spriteName": "C_Technoarcheologist_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Seeker of divine mechanical arcana who gains +1% Tithe every level. Collectathon lasts longer.",
       "price": 2000,
       "completedStages": [],
@@ -2530,14 +2557,15 @@
       "textureName": "character_techpriest_manipulus",
       "charSelTexture": "character_techpriest_manipulus",
       "charSelFrame": "Portrait_TechPriestManipulus.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
       "autoGenIdleAnim": false,
-	  "deathAnim": {
-		"textureName": "character_techpriest_manipulus_death",
-		"spriteName": "C_TechPriestManipulus_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_techpriest_manipulus_death",
+        "spriteName": "C_TechPriestManipulus_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder. Gains +1% Tithe for every Weapon and Passive currently equipped.",
       "price": 3000,
       "extraFollowerDistance": 0.1,
@@ -2567,8 +2595,7 @@
       "rerolls": 10,
       "skips": 10,
       "banish": 0,
-      "onEveryEquipment":
-      {
+      "onEveryEquipment": {
         "greed": 0.1
       },
       "enemiesKilled": 0,
@@ -2587,8 +2614,7 @@
         "TECH_PRIEST",
         "MANIPULUS"
       ],
-      "smartValues":
-      {
+      "smartValues": {
         "WEAPON_BONUS": "+10%"
       }
     },
@@ -2622,13 +2648,14 @@
       "textureName": "character_morvenn_vahl",
       "charSelTexture": "character_morvenn_vahl",
       "charSelFrame": "Portrait_MorvennVahl.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_morvenn_vahl_death",
-		"spriteName": "C_MorvennVahl_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_morvenn_vahl_death",
+        "spriteName": "C_MorvennVahl_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "",
       "price": 5000,
       "completedStages": [],
@@ -2653,31 +2680,31 @@
       "rerolls": 10,
       "skips": 0,
       "banish": 10,
-	  "onEveryFollowerAdded":
-      {
-		"modifierStats":
-		{
-            "maxHp": 20,
-            "armor": 0.5,
-            "regen": 0.05,
-            "moveSpeed": 0.05,
-            "power": 0.1,
-			"cooldown": -0.025,
-			"area": 0.1,
-			"speed": 0.1,
-			"duration": 0.05,
-			"amount": 0.5,
-            "luck": 0.05,
-            "growth": 0.05,
-            "greed": 0.1,
-            "curse": 0.05,
-            "magnet": 0.05,
-            "revivals": 0.5,
-            "rerolls": 1,
-            "skips": 1,
-            "banish": 1
+      "onEveryFollowerAdded": {
+        "modifierStats": {
+          "maxHp": 20,
+          "armor": 0.5,
+          "regen": 0.05,
+          "moveSpeed": 0.05,
+          "power": 0.1,
+          "cooldown": -0.025,
+          "area": 0.1,
+          "speed": 0.1,
+          "duration": 0.05,
+          "amount": 0.5,
+          "luck": 0.05,
+          "growth": 0.05,
+          "greed": 0.1,
+          "curse": 0.05,
+          "magnet": 0.05,
+          "revivals": 0.5,
+          "rerolls": 1,
+          "skips": 1,
+          "banish": 1
         },
-		"factionKeywords": [ "ADEPTA_SORORITAS" ]
+        "factionKeywords": [
+          "ADEPTA_SORORITAS"
+        ]
       },
       "showcase": [
         "WS_40K_PURGATOR_MIRABILIS",
@@ -2741,10 +2768,8 @@
       "growth": -1
     }
   ],
-  
-  //////
+
   // AOS
-  //////
   
   // Tier I (visible from start)
   "WS_AOS_NEAVE": [
@@ -2758,20 +2783,21 @@
       "spriteName": "C_NeaveBlacktalon_01.png",
       "charSelTexture": "character_neave",
       "charSelFrame": "Portrait_NeaveBlacktalon.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Gains 10% more Range every 5 levels (max +30%).",
       "price": 0,
       "completedStages": [],
@@ -2845,29 +2871,29 @@
       ]
     },
     {
-	  "level": 5,
+      "level": 5,
       "area": 0.1
     },
-	{
-	  "level": 10,
+    {
+      "level": 10,
       "area": 0.1
     },
-	{
-	  "level": 15,
+    {
+      "level": 15,
       "area": 0.1
     },
     {
       "level": 20,
       "growth": 1
     },
-	{
+    {
       "level": 21,
       "growth": -1
     },
     {
       "level": 40,
       "growth": 1
-    },    
+    },
     {
       "level": 41,
       "growth": -1
@@ -2885,13 +2911,14 @@
       "textureName": "character_callis",
       "charSelTexture": "character_callis",
       "charSelFrame": "Portrait_ArmandCallis.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_callis_death",
-		"spriteName": "C_ArmandCallis_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_callis_death",
+        "spriteName": "C_ArmandCallis_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "",
       "currentSkin": "DEFAULT",
       "skins": [
@@ -2901,12 +2928,12 @@
           "spriteName": "C_ArmandCallis_01.png",
           "textureName": "character_callis",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_callis_death",
-			"spriteName": "C_ArmandCallis_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_callis_death",
+            "spriteName": "C_ArmandCallis_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -2920,12 +2947,12 @@
           "walkingFrames": 4,
           "speed": 0.2,
           "reroll": 3,
-		  "deathAnim": {
-			"textureName": "character_callis_death",
-			"spriteName": "C_ArmandCallis_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_callis_death",
+            "spriteName": "C_ArmandCallis_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_AOS_FLINTLOCK_PISTOLS"
@@ -3044,12 +3071,12 @@
       "charSelFrame": "Portrait_Lorai.png",
       "walkingFrames": 4,
       "autoGenIdleAnim": false,
-	  "deathAnim": {
-		"textureName": "character_lorai_death",
-		"spriteName": "C_Lorai_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_lorai_death",
+        "spriteName": "C_Lorai_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "",
       "price": 100,
       "completedStages": [],
@@ -3075,10 +3102,9 @@
       "rerolls": 0,
       "skips": 0,
       "banish": 0,
-      "itemWeightMultipliers":
-      {
-        "WS_AOS_EVERBLAZE_COMET" : 2,
-        "WS_AOS_PURPLE_SUN_OF_SHYISH" : 2,
+      "itemWeightMultipliers": {
+        "WS_AOS_EVERBLAZE_COMET": 2,
+        "WS_AOS_PURPLE_SUN_OF_SHYISH": 2,
         "WS_AOS_GNASHING_JAWS": 2,
         "WS_AOS_EMERALD_LIFESWARM": 2,
         "WS_AOS_PRISMATIC_PALISADE": 2,
@@ -3186,14 +3212,15 @@
       "spriteName": "C_FreeguildFusilier_01.png",
       "charSelTexture": "character_freeguild_fusilier",
       "charSelFrame": "Portrait_FreeguildFusilier.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_freeguild_fusilier_death",
-		"spriteName": "C_FreeguildFusilier_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_freeguild_fusilier_death",
+        "spriteName": "C_FreeguildFusilier_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Stronger when standing still.",
       "price": 200,
       "extraFollowerDistance": 0.2,
@@ -3258,6 +3285,7 @@
         "CITIES_OF_SIGMAR"
       ],
       "keywords": [
+        "CANNON_USER",
         "HERO",
         "INFANTRY",
         "CHAMPION"
@@ -3280,7 +3308,6 @@
       "level": 41
     }
   ],
- 
   
   // Tier II (WS_AOS_Survive_SkrappaSpill)
   "WS_AOS_GOLDENBLADE": [
@@ -3289,31 +3316,31 @@
       "secret": false,
       "level": 1,
       "startingWeapon": "WS_AOS_BOLTSTORM_PISTOL",
-      "cooldown": 1,
       "charName": "Shakana",
       "surname": "Goldenblade",
       "spriteName": "C_Shakana_01.png",
       "textureName": "character_shakana",
       "charSelTexture": "character_shakana",
       "charSelFrame": "Portrait_Shakana.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "currentSkin": "DEFAULT",
       "spriteOffset": {
         "x": 2,
         "y": 0
-      }, 
+      },
       "description": "Placeholder. Gains 10% Skill every 5 levels until level 15.",
       "price": 500,
       "extraFollowerDistance": 0.1,
@@ -3328,7 +3355,7 @@
       "power": 1,
       "area": 1,
       "speed": 1,
-      "cooldown": 0.9, 
+      "cooldown": 0.9,
       "duration": 1,
       "amount": 0,
       "luck": 1,
@@ -3340,8 +3367,7 @@
       "rerolls": 0,
       "skips": 0,
       "banish": 0,
-      "onEveryWeapon":
-      {
+      "onEveryWeapon": {
         "growth": 0.05
       },
       "showcase": [
@@ -3437,20 +3463,21 @@
       "spriteName": "C_FemaleStormcastEternal_01.png",
       "charSelTexture": "character_stormcaster",
       "charSelFrame": "Portrait_FemaleStormcasterEnternal.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Gains 10% Save every 5 levels (max +50%).",
       "price": 500,
       "completedStages": [],
@@ -3562,27 +3589,27 @@
       "secret": false,
       "level": 1,
       "startingWeapon": "WS_AOS_CYCLONE_SWORD",
-      "cooldown": 0.9,
       "charName": "Hendrick",
       "surname": "The Silver Wolf",
       "textureName": "character_hendrick",
       "spriteName": "C_HendrickTheSilverWolf_01.png",
       "charSelTexture": "character_hendrick",
       "charSelFrame": "Portrait_HendrickTheSilverWolf.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Gains +4% Sustained Hits every 10 levels (max +24%).",
       "price": 500,
       "extraFollowerDistance": 0.1,
@@ -3708,13 +3735,14 @@
       "textureName": "character_toll",
       "charSelTexture": "character_toll",
       "charSelFrame": "Portrait_HanniverToll.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_toll_death",
-		"spriteName": "C_HanniverToll_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_toll_death",
+        "spriteName": "C_HanniverToll_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "",
       "currentSkin": "DEFAULT",
       "skins": [
@@ -3724,12 +3752,12 @@
           "spriteName": "C_HanniverToll_01.png",
           "textureName": "character_toll",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_toll_death",
-			"spriteName": "C_HanniverToll_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_toll_death",
+            "spriteName": "C_HanniverToll_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -3742,12 +3770,12 @@
           "charSelFrameSelect": "C_HanniverToll_Duo.png",
           "walkingFrames": 4,
           "greed": 0.2,
-		  "deathAnim": {
-			"textureName": "character_toll_death",
-			"spriteName": "C_HanniverToll_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_toll_death",
+            "spriteName": "C_HanniverToll_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_AOS_BRACE_OF_PISTOLS"
@@ -3875,13 +3903,14 @@
       "textureName": "character_gotrek",
       "charSelTexture": "character_gotrek",
       "charSelFrame": "Portrait_GotrekGurnisson.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_gotrek_death",
-		"spriteName": "C_GotrekGurnisson_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_gotrek_death",
+        "spriteName": "C_GotrekGurnisson_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Starts with 1 Redeploy. Gains 1 more Redeploty at level 35 and another at level 71",
       "price": 1200,
       "completedStages": [],
@@ -3894,12 +3923,12 @@
           "spriteName": "C_GotrekGurnisson_01.png",
           "textureName": "character_gotrek",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_gotrek_death",
-			"spriteName": "C_GotrekGurnisson_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_gotrek_death",
+            "spriteName": "C_GotrekGurnisson_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -3911,12 +3940,12 @@
           "charSelFrame": "Portrait_GotrekGurnisson.png",
           "charSelFrameSelect": "C_GotrekGurnisson_Duo.png",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_gotrek_death",
-			"spriteName": "C_GotrekGurnisson_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_gotrek_death",
+            "spriteName": "C_GotrekGurnisson_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_AOS_POISONED_THROWING_KNIVES"
@@ -4025,19 +4054,20 @@
       "spriteName": "C_RostusOxenhammer_01.png",
       "charSelTexture": "character_rostus_oxenhammer",
       "charSelFrame": "Portrait_RostusOxenhammer.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "",
       "price": 1200,
       "extraFollowerDistance": 0.1,
@@ -4048,8 +4078,8 @@
       "armor": 0,
       "regen": 0,
       "moveSpeed": 1,
-      "power": 1,
-      "cooldown": 1.8,
+      "power": 1.4,
+      "cooldown": 1.7,
       "area": 1,
       "speed": 1,
       "duration": 1,
@@ -4139,6 +4169,7 @@
       "spriteName": "C_AuricRunemaster_01.png",
       "charSelTexture": "character_auricrunemaster",
       "charSelFrame": "Portrait_AuricRunemaster.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
       "deathAnim": {
         "textureName": "character_auricrunemaster_death",
@@ -4170,18 +4201,17 @@
       "rerolls": 0,
       "skips": 0,
       "banish": 0,
-      "itemWeightMultipliers":
-      {
-        "WS_AOS_URGOLD" : 2
+      "itemWeightMultipliers": {
+        "WS_AOS_URGOLD": 2
       },
       "showcase": [
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
+        "WS_AOS_BRAZIER_STAFF",
         "WS_STRENGTH",
         "WS_STRENGTH",
         "WS_STRENGTH",
@@ -4249,20 +4279,20 @@
       "secret": false,
       "level": 1,
       "startingWeapon": "WS_AOS_TWIN_TAILED_CAT",
-      "cooldown": 1,
       "charName": "Mistress Verentia",
       "textureName": "character_mistress_verentia",
       "spriteName": "C_MistressVerentia_A_01.png",
       "charSelTexture": "character_mistress_verentia",
       "charSelFrame": "Portrait_MistressVerentia.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_mistress_verentia_death",
-		"spriteName": "C_MistressVerentia_A_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_mistress_verentia_death",
+        "spriteName": "C_MistressVerentia_A_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Gains 1% more skill each level.",
       "price": 2400,
       "completedStages": [],
@@ -4354,14 +4384,15 @@
       "spriteName": "C_MajorDocheval_01.png",
       "charSelTexture": "character_major_docheval",
       "charSelFrame": "Portrait_MajorDocheval.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_major_docheval_death",
-		"spriteName": "C_MajorDocheval_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_major_docheval_death",
+        "spriteName": "C_MajorDocheval_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Starts with +100 Wounds, -20% Move, +10% Strength , +10% Skill, +1 Save. Gains extra Strength per Save increase.",
       "price": 1000,
       "extraFollowerDistance": 0.3,
@@ -4464,19 +4495,20 @@
       "textureName": "character_carthalos",
       "charSelTexture": "character_carthalos",
       "charSelFrame": "Portrait_BastianCarthalos.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Placeholder. Lord-Commander of the Hammers of Sigmar. Gains +1% Strength every level.",
       "price": 1000,
       "extraFollowerDistance": 0.1,
@@ -4488,7 +4520,6 @@
       "regen": 0,
       "moveSpeed": 1,
       "power": 1.33,
-      "cooldown": 1.2,
       "area": 1,
       "speed": 1,
       "duration": 1,
@@ -4580,25 +4611,25 @@
       "spriteName": "C_Yndrasta_A_01.png",
       "charSelTexture": "character_yndrasta",
       "charSelFrame": "Portrait_Yndrasta.png",
-      "spriteOffset":
-      {
-        "x":2,
-        "y":0
+      "canBreakLights": true,
+      "spriteOffset": {
+        "x": 2,
+        "y": 0
       },
       "walkingFrames": 4,
       "autoGenIdleAnim": false,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Yndrasta starts with +30 Max Health, +1 Save, +10% Range, +10% Strength, +10% Move and -10% Reload",
       "price": 1000,
       "extraFollowerDistance": 0.2,
@@ -4694,13 +4725,14 @@
       "textureName": "character_maleneth_witchblade",
       "charSelTexture": "character_maleneth_witchblade",
       "charSelFrame": "Portrait_MalenethWitchblade.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_maleneth_witchblade_death",
-		"spriteName": "C_MalenethWitchblade_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_maleneth_witchblade_death",
+        "spriteName": "C_MalenethWitchblade_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Placeholder.",
       "price": 800,
       "completedStages": [],
@@ -4721,12 +4753,12 @@
               "frameRate": 8
             }
           },
-		  "deathAnim": {
-			"textureName": "character_maleneth_witchblade_death",
-			"spriteName": "C_MalenethWitchblade_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_maleneth_witchblade_death",
+            "spriteName": "C_MalenethWitchblade_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": true
         },
         {
@@ -4738,12 +4770,12 @@
           "charSelFrame": "Portrait_MalenethWitchblade.png",
           "charSelFrameSelect": "C_MalenethWitchblade_Duo.png",
           "walkingFrames": 4,
-		  "deathAnim": {
-			"textureName": "character_maleneth_witchblade_death",
-			"spriteName": "C_MalenethWitchblade_1.png",
-			"framesNumber": 17,
-			"frameRate": 16
-		  },
+          "deathAnim": {
+            "textureName": "character_maleneth_witchblade_death",
+            "spriteName": "C_MalenethWitchblade_1.png",
+            "framesNumber": 17,
+            "frameRate": 16
+          },
           "unlocked": false,
           "exWeapons": [
             "WS_AOS_FYRESLAYER_AXE"
@@ -4835,7 +4867,7 @@
       "growth": -1
     }
   ],
-  "WS_AOS_LYSSA_REVENYA":[
+  "WS_AOS_LYSSA_REVENYA": [
     {
       "hidden": true,
       "secret": false,
@@ -4851,14 +4883,15 @@
       "spriteName": "C_LyssaRevenya_A_01.png",
       "charSelTexture": "character_lyssa_revenya",
       "charSelFrame": "Portrait_LyssaRevenya.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_lysaa_revenya_death",
-		"spriteName": "C_LyssaRevenya_A_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_lysaa_revenya_death",
+        "spriteName": "C_LyssaRevenya_A_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Gains a bonus to Chance and Move when surrounded by enemies.",
       "price": 1600,
       "completedStages": [],
@@ -4930,7 +4963,7 @@
       ]
     }
   ],
-  "WS_AOS_VALIUS":[
+  "WS_AOS_VALIUS": [
     {
       "hidden": true,
       "secret": false,
@@ -4946,20 +4979,21 @@
       "spriteName": "C_Valius_01.png",
       "charSelTexture": "character_valius",
       "charSelFrame": "Portrait_Valius.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "description": "Gains +1 Save every 5 levels (Max +5).",
       "price": 2400,
       "extraFollowerDistance": 0.2,
@@ -5066,12 +5100,12 @@
       "walkingFrames": 4,
       "canBreakLights": true,
       "autoGenIdleAnim": false,
-	  "deathAnim": {
-		"textureName": "character_brokk_death",
-		"spriteName": "C_BrokkGrungsson_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_brokk_death",
+        "spriteName": "C_BrokkGrungsson_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "Gains +1% Tithe every level.",
       "price": 2000,
       "extraFollowerDistance": 0.3,
@@ -5183,12 +5217,12 @@
       "charSelFrame": "Portrait_DrekkiFlynt.png",
       "walkingFrames": 4,
       "canBreakLights": true,
-	  "deathAnim": {
-		"textureName": "character_drekki_flynt_death",
-		"spriteName": "C_DrekkiFlynt_A_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_drekki_flynt_death",
+        "spriteName": "C_DrekkiFlynt_A_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "description": "TEMP. TBC.",
       "price": 3000,
       "completedStages": [],
@@ -5295,25 +5329,25 @@
       "spriteName": "C_CelestantPrime_A_01.png",
       "charSelTexture": "character_celestant_prime",
       "charSelFrame": "Portrait_CelestantPrime.png",
-      "spriteOffset":
-      {
-        "x":6,
-        "y":0
+      "canBreakLights": true,
+      "spriteOffset": {
+        "x": 6,
+        "y": 0
       },
       "walkingFrames": 4,
       "autoGenIdleAnim": false,
-	  "deathAnim": {
-		"isBolt": true,
-		"isLandscape": true,
-		"textureName": "AOS_Characters_VFX",
-		"spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
-		"framesNumber": 8,
-		"frameRate": 16,
-		"sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
-		"sparksFramesNumber": 8,
-		"sparksFrameRate": 16,
-		"boltSfx": "WS_PlayerDeath_Stormcast"
-	  },
+      "deathAnim": {
+        "isBolt": true,
+        "isLandscape": true,
+        "textureName": "AOS_Characters_VFX",
+        "spriteName": "VFX_Blacktalons_Death_Lightning_1.png",
+        "framesNumber": 8,
+        "frameRate": 16,
+        "sparksSpriteName": "VFX_Blacktalons_Death_CharacterSparks_1.png",
+        "sparksFramesNumber": 8,
+        "sparksFrameRate": 16,
+        "boltSfx": "WS_PlayerDeath_Stormcast"
+      },
       "currentSkin": "DEFAULT",
       "description": "All stats increase for every 1000 enemies defeated.",
       "price": 5000,
@@ -5390,8 +5424,8 @@
         "WARD",
         "CELESTANT_PRIME"
       ],
-      "allowFootstepAudio": false},
-
+      "allowFootstepAudio": false
+    },
     {
       "growth": 1,
       "level": 20
@@ -5407,10 +5441,11 @@
     {
       "level": 41,
       "growth": -1
-    }    
+    }
   ],
-
+  
   // DLC
+  
   "WS_AOS_THARDUN": [
     {
       "placeholder": true,
@@ -5425,13 +5460,14 @@
       "textureName": "character_stormcaster",
       "charSelTexture": "character_stormcaster",
       "charSelFrame": "Portrait_FemaleStormcasterEnternal.png",
+      "canBreakLights": true,
       "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_stormcaster_death",
-		"spriteName": "C_FemaleStormcastEternal_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
+      "deathAnim": {
+        "textureName": "character_stormcaster_death",
+        "spriteName": "C_FemaleStormcastEternal_1.png",
+        "framesNumber": 17,
+        "frameRate": 16
+      },
       "currentSkin": "DEFAULT",
       "description": "Gains 10% more Growth every 5 levels (max +30%).",
       "price": 0,
@@ -5535,116 +5571,8 @@
     }
   ],
 
-  "WS_AOS_LUGASH": [
-    {
-      "hidden": true,
-      "secret": false,
-      "level": 1,
-      "startingWeapon": "WS_AOS_FYRESLAYER_AXE",
-      "charName": "Lugash",
-      "surname": "",
-      "spriteName": "C_Lugash_A_01.png",
-      "textureName": "character_lugash",
-      "charSelTexture": "character_lugash",
-      "charSelFrame": "Portrait_Lugash.png",
-      "walkingFrames": 4,
-	  "deathAnim": {
-		"textureName": "character_lugash_death",
-		"spriteName": "C_Lugash_A_1.png",
-		"framesNumber": 17,
-		"frameRate": 16
-	  },
-      "description": "",
-      "price": 1000,
-      "completedStages": [],
-      "survivedMinutes": 0,
-      "currentSkin": "DEFAULT",
-      "maxHp": 100,
-      "armor": 0,
-      "regen": 0,
-      "moveSpeed": 1,
-      "power": 1.1,
-      "cooldown": 1,
-      "area": 1.1,
-      "speed": 1,
-      "duration": 1,
-      "amount": 0,
-      "luck": 1,
-      "growth": 1,
-      "greed": 1.1,
-      "curse": 1.1,
-      "magnet": 0,
-      "revivals": 0,
-      "rerolls": 0,
-      "skips": 0,
-      "banish": 0,
-      "showcase": [
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_AOS_FYRESLAYER_AXE",
-        "WS_STRENGTH",
-        "WS_STRENGTH",
-        "WS_STRENGTH",
-        "WS_STRENGTH",
-        "WS_STRENGTH",
-        "WS_RELOAD",
-        "WS_RELOAD",
-        "WS_RELOAD",
-        "WS_RELOAD",
-        "WS_RELOAD",
-        "WS_ATTACKS",
-        "WS_ATTACKS",
-        "WS_RANGE",
-        "WS_RANGE",
-        "WS_RANGE",
-        "WS_RANGE",
-        "WS_RANGE",
-        "WS_SKILL",
-        "WS_SKILL",
-        "WS_SKILL",
-        "WS_SKILL",
-        "WS_SKILL"
-      ],
-      "enemiesKilled": 0,
-      "stageData": [],
-      "silos": [
-        "WH_AOS"
-      ],
-      "factionKeywords": [
-        "ORDER",
-        "FYRESLAYERS",
-        "DUARDIN"
-      ],
-      "keywords": [
-        "HERO"
-      ]
-    },
-    {
-      "growth": 1,
-      "level": 20
-    },
-    {
-      "growth": 1,
-      "level": 40
-    },
-    {
-      "level": 21,
-      "growth": -1
-    },
-    {
-      "level": 41,
-      "growth": -1
-    }
-  ],
-
-  //////
   // Debug
-  //////
-  
+
   "WS_40K_DEBUG_MALUM": [
     {
       "hidden": true,
@@ -5656,6 +5584,7 @@
       "surname": "Malum",
       "textureName": "character_malum",
       "spriteName": "C_MalumCaedo_01.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
       "spriteOffset": {
@@ -5747,6 +5676,7 @@
       "surname": "Neave",
       "textureName": "character_neave",
       "spriteName": "C_NeaveBlacktalon_01.png",
+      "canBreakLights": true,
       "currentSkin": "DEFAULT",
       "walkingFrames": 4,
       "description": "Debug AOS Character",

@@ -84,6 +84,11 @@
       "name": {
         "_value": "Warded"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Tagged"
+      }
     }
   },
   "fr": {
@@ -170,6 +175,11 @@
     "WARDED": {
       "name": {
         "_value": "Protection"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Étiqueté"
       }
     }
   },
@@ -258,6 +268,11 @@
       "name": {
         "_value": "Protetto"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Contrassegnato"
+      }
     }
   },
   "de": {
@@ -344,6 +359,11 @@
     "WARDED": {
       "name": {
         "_value": "Behütet"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Markiert"
       }
     }
   },
@@ -432,6 +452,11 @@
       "name": {
         "_value": "Protección"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Marcado"
+      }
     }
   },
   "ja": {
@@ -518,6 +543,11 @@
     "WARDED": {
       "name": {
         "_value": "ワード"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "属性付き"
       }
     }
   },
@@ -606,6 +636,11 @@
       "name": {
         "_value": "보호"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "표식"
+      }
     }
   },
   "pl": {
@@ -692,6 +727,11 @@
     "WARDED": {
       "name": {
         "_value": "Ochrona"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Oznaczenie"
       }
     }
   },
@@ -780,6 +820,11 @@
       "name": {
         "_value": "Protegido"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Marcado"
+      }
     }
   },
   "ru": {
@@ -866,6 +911,11 @@
     "WARDED": {
       "name": {
         "_value": "Безопасность"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Метка"
       }
     }
   },
@@ -954,6 +1004,11 @@
       "name": {
         "_value": "庇护"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "被标记"
+      }
     }
   },
   "tr": {
@@ -1041,6 +1096,11 @@
       "name": {
         "_value": "Muhafazalı"
       }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Etiketlendi"
+      }
     }
   },
   "uk": {
@@ -1127,6 +1187,11 @@
     "WARDED": {
       "name": {
         "_value": "Оберіг"
+      }
+    },
+    "TAGGED": {
+      "name": {
+        "_value": "Помічено"
       }
     }
   }

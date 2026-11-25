@@ -187,7 +187,7 @@
     "destroyedAmount": 0,
     "maxHp": 1,
     "useSmartCollider": true,
-    "colliderOffsetY" : 14.0, 
+    "colliderOffsetY": 14.0,
     "destructibleType": "WS_40K_MARKOFNURGLE"
   },
   "WS_40K_IMP_GOTH_CONTAINER_GREEN_V_A": {
@@ -1135,7 +1135,7 @@
     "frameCount": 8,
     "destroyedAmount": 0,
     "maxHp": 1,
-    "useSmartCollider":  true,
+    "useSmartCollider": true,
     "destructibleType": "WS_AOS_SKAVEN_TORCH"
   },
   "WS_AOS_BOSSLOON_MUSHROOM": {
@@ -1152,7 +1152,7 @@
     "frameCount": 8,
     "destroyedAmount": 0,
     "maxHp": 1,
-    "useSmartCollider":  true,
+    "useSmartCollider": true,
     "destructibleType": "WS_AOS_KHORNE_BANNER"
   },
   "WS_AOS_MORTALISTERMINEXUS": {
@@ -1163,7 +1163,7 @@
     "maxHp": 1,
     "useSmartCollider": true,
     "destructibleType": "WS_AOS_MORTALISTERMINEXUS"
-  }, 
+  },
   "WS_AOS_BELL_A": {
     "textureName": "Props_AOS_Skaven",
     "frameName": "Prop_Skaven_Bell_A_01",
@@ -1187,7 +1187,7 @@
     "destroyedAmount": 0,
     "maxHp": -1,
     "destructibleType": "WS_AOS_SKAVEN_LEVER_A"
-  },  
+  },
   "WS_AOS_WARPSTONE_A": {
     "textureName": "Props_AOS_Skaven",
     "frameName": "Prop_WarpstoneCrystal_A_01",
@@ -1196,7 +1196,7 @@
     "maxHp": -1,
     "destructibleType": "WS_AOS_WARPSTONE_A",
     "dynamicZSortOffset": 32
-  },  
+  },
   "WS_AOS_WARPSTONE_B": {
     "textureName": "Props_AOS_Skaven",
     "frameName": "Prop_WarpstoneCrystal_B_01",
@@ -1395,7 +1395,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_LARGE_B",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_MUSHROOM_LARGE_C": {
+  "WS_AOS_MUSHROOM_LARGE_C": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Mushroom_Large_C_01",
     "frameCount": 1,
@@ -1413,7 +1413,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_LARGE_D",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_MUSHROOM_MED_A": {
+  "WS_AOS_MUSHROOM_MED_A": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Mushroom_Med_A_01",
     "frameCount": 1,
@@ -1422,7 +1422,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_MED_A",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_MUSHROOM_MED_B": {
+  "WS_AOS_MUSHROOM_MED_B": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Mushroom_Med_B_01",
     "frameCount": 1,
@@ -1431,7 +1431,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_MED_B",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_MUSHROOM_SMALL_A": {
+  "WS_AOS_MUSHROOM_SMALL_A": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Mushroom_Small_A_01",
     "frameCount": 1,
@@ -1440,7 +1440,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_SMALL_A",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_MUSHROOM_SMALL_B": {
+  "WS_AOS_MUSHROOM_SMALL_B": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Mushroom_Small_B_01",
     "frameCount": 1,
@@ -1449,7 +1449,7 @@
     "destructibleType": "WS_AOS_MUSHROOM_SMALL_B",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_SCRAPPILE_A": {
+  "WS_AOS_SCRAPPILE_A": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_ScrapPile_A_01",
     "frameCount": 1,
@@ -1458,7 +1458,7 @@
     "destructibleType": "WS_AOS_SCRAPPILE_A",
     "dynamicZSortOffset": 45
   },
-    "WS_AOS_SCRAPPILE_B": {
+  "WS_AOS_SCRAPPILE_B": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_ScrapPile_B_01",
     "frameCount": 1,
@@ -1467,7 +1467,7 @@
     "destructibleType": "WS_AOS_SCRAPPILE_B",
     "dynamicZSortOffset": 35
   },
-    "WS_AOS_SCRAPPILE_C": {
+  "WS_AOS_SCRAPPILE_C": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_ScrapPile_C_01",
     "frameCount": 1,
@@ -1476,7 +1476,7 @@
     "destructibleType": "WS_AOS_SCRAPPILE_C",
     "dynamicZSortOffset": 35
   },
-    "WS_AOS_STALAGMITE_A": {
+  "WS_AOS_STALAGMITE_A": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Stalagmite_A_01",
     "frameCount": 1,
@@ -1485,7 +1485,7 @@
     "destructibleType": "WS_AOS_STALAGMITE_A",
     "dynamicZSortOffset": 35
   },
-    "WS_AOS_STALAGMITE_B": {
+  "WS_AOS_STALAGMITE_B": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Stalagmite_B_01",
     "frameCount": 1,
@@ -1494,7 +1494,7 @@
     "destructibleType": "WS_AOS_STALAGMITE_B",
     "dynamicZSortOffset": 35
   },
-    "WS_AOS_STALAGMITE_C": {
+  "WS_AOS_STALAGMITE_C": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Stalagmite_C_01",
     "frameCount": 1,
@@ -1503,7 +1503,7 @@
     "destructibleType": "WS_AOS_STALAGMITE_C",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_STALAGMITE_D": {
+  "WS_AOS_STALAGMITE_D": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Stalagmite_D_01",
     "frameCount": 1,
@@ -1512,7 +1512,7 @@
     "destructibleType": "WS_AOS_STALAGMITE_D",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_ROCKS_PLAIN_A": {
+  "WS_AOS_ROCKS_PLAIN_A": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Rocks_Plain_A_01",
     "frameCount": 1,
@@ -1521,7 +1521,7 @@
     "destructibleType": "WS_AOS_ROCKS_PLAIN_A",
     "dynamicZSortOffset": 60
   },
-    "WS_AOS_ROCKS_PLAIN_B": {
+  "WS_AOS_ROCKS_PLAIN_B": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Rocks_Plain_B_01",
     "frameCount": 1,
@@ -1530,7 +1530,7 @@
     "destructibleType": "WS_AOS_ROCKS_PLAIN_B",
     "dynamicZSortOffset": 60
   },
-    "WS_AOS_ROCKS_PLAIN_C": {
+  "WS_AOS_ROCKS_PLAIN_C": {
     "textureName": "Props_SkrappaSpill_A_01",
     "frameName": "Prop_Rocks_Plain_C_01",
     "frameCount": 1,
@@ -1548,7 +1548,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_PORTAL_A",
     "dynamicZSortOffset": 200
   },
-    "WS_AOS_HAMMERHAL_PORTALKEYGHYRA_A": {
+  "WS_AOS_HAMMERHAL_PORTALKEYGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_PortalKey_Ghyra_A_01",
     "frameCount": 1,
@@ -1557,7 +1557,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_PORTALKEYGHYRA_A",
     "dynamicZSortOffset": 0
   },
-    "WS_AOS_HAMMERHAL_PORTALPEDESTALGHYRA_A": {
+  "WS_AOS_HAMMERHAL_PORTALPEDESTALGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_PortalPedestal_Ghyra_A_01",
     "frameCount": 1,
@@ -1566,7 +1566,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_PORTALPEDESTALGHYRA_A",
     "dynamicZSortOffset": 80
   },
-    "WS_AOS_HAMMERHAL_TREEGHYRA_A": {
+  "WS_AOS_HAMMERHAL_TREEGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Tree_Ghyra_A_01",
     "frameCount": 1,
@@ -1575,7 +1575,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_TREEGHYRA_A",
     "dynamicZSortOffset": 45
   },
-    "WS_AOS_HAMMERHAL_TREEGHYRA_B": {
+  "WS_AOS_HAMMERHAL_TREEGHYRA_B": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Tree_Ghyra_B_01",
     "frameCount": 1,
@@ -1584,7 +1584,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_TREEGHYRA_B",
     "dynamicZSortOffset": 45
   },
-    "WS_AOS_HAMMERHAL_TREEGHYRA_C": {
+  "WS_AOS_HAMMERHAL_TREEGHYRA_C": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Tree_Ghyra_C_01",
     "frameCount": 1,
@@ -1593,7 +1593,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_TREEGHYRA_C",
     "dynamicZSortOffset": 45
   },
-    "WS_AOS_HAMMERHAL_BUSHGHYRA_A": {
+  "WS_AOS_HAMMERHAL_BUSHGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Bush_Ghyra_A_01",
     "frameCount": 1,
@@ -1602,7 +1602,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_BUSHGHYRA_A",
     "dynamicZSortOffset": 30
   },
-    "WS_AOS_HAMMERHAL_GUARDIANSTATUEGHYRA_A": {
+  "WS_AOS_HAMMERHAL_GUARDIANSTATUEGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_GuardianStatue_Ghyra_A_01",
     "frameCount": 1,
@@ -1611,7 +1611,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_GUARDIANSTATUEGHYRA_A",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_HAMMERHAL_SHRINEGHYRA_A": {
+  "WS_AOS_HAMMERHAL_SHRINEGHYRA_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Shrine_Ghyra_A_01",
     "frameCount": 1,
@@ -1620,7 +1620,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_SHRINEGHYRA_A",
     "dynamicZSortOffset": 50
   },
-    "WS_AOS_HAMMERHAL_BRAZIERAQSHY_A": {
+  "WS_AOS_HAMMERHAL_BRAZIERAQSHY_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Brazier_Aqshy_A_01",
     "frameCount": 1,
@@ -1629,7 +1629,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_BRAZIERAQSHY_A",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_HAMMERHAL_GUARDIANSTATUEAQSHY_A": {
+  "WS_AOS_HAMMERHAL_GUARDIANSTATUEAQSHY_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_GuardianStatue_Aqshy_A_01",
     "frameCount": 1,
@@ -1638,7 +1638,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_GUARDIANSTATUEAQSHY_A",
     "dynamicZSortOffset": 60
   },
-    "WS_AOS_HAMMERHAL_PORTALPEDESTALAQSHY_A": {
+  "WS_AOS_HAMMERHAL_PORTALPEDESTALAQSHY_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_PortalPedestal_Aqshy_A_01",
     "frameCount": 1,
@@ -1647,7 +1647,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_PORTALPEDESTALAQSHY_A",
     "dynamicZSortOffset": 80
   },
-    "WS_AOS_HAMMERHAL_PORTALKEYAQSHY_A": {
+  "WS_AOS_HAMMERHAL_PORTALKEYAQSHY_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_PortalKey_Aqshy_A_01",
     "frameCount": 1,
@@ -1656,7 +1656,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_PORTALKEYAQSHY_A",
     "dynamicZSortOffset": 0
   },
-    "WS_AOS_HAMMERHAL_SHRINEAQSHY_A": {
+  "WS_AOS_HAMMERHAL_SHRINEAQSHY_A": {
     "textureName": "Props_AOS_Hammerhal",
     "frameName": "Prop_Shrine_Aqshy_A_01",
     "frameCount": 1,
@@ -1665,7 +1665,7 @@
     "destructibleType": "WS_AOS_HAMMERHAL_SHRINEAQSHY_A",
     "dynamicZSortOffset": 50
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_A": {
+  "WS_AOS_BLOODWINDSPOIL_BARRICADE_A": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_Barricade_A_01",
     "frameCount": 1,
@@ -1674,7 +1674,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_A",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_B": {
+  "WS_AOS_BLOODWINDSPOIL_BARRICADE_B": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_Barricade_B_01",
     "frameCount": 1,
@@ -1683,7 +1683,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_B",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_C": {
+  "WS_AOS_BLOODWINDSPOIL_BARRICADE_C": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_Barricade_C_01",
     "frameCount": 1,
@@ -1692,7 +1692,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_C",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_D": {
+  "WS_AOS_BLOODWINDSPOIL_BARRICADE_D": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_Barricade_D_01",
     "frameCount": 1,
@@ -1701,7 +1701,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_D",
     "dynamicZSortOffset": 95
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_E": {
+  "WS_AOS_BLOODWINDSPOIL_BARRICADE_E": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_Barricade_E_01",
     "frameCount": 1,
@@ -1710,16 +1710,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_E",
     "dynamicZSortOffset": 95
   },
-    "WS_AOS_BLOODWINDSPOIL_BARRICADE_D": {
-    "textureName": "Props_AOS_BloodwindSpoil",
-    "frameName": "Prop_Barricade_D_01",
-    "frameCount": 1,
-    "destroyedAmount": 0,
-    "maxHp": -1,
-    "destructibleType": "WS_AOS_BLOODWINDSPOIL_BARRICADE_D",
-    "dynamicZSortOffset": 95
-  },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_A": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_A": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_A_01",
     "frameCount": 1,
@@ -1728,7 +1719,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_A",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_B": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_B": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_B_01",
     "frameCount": 1,
@@ -1737,16 +1728,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_B",
     "dynamicZSortOffset": 11
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_B": {
-    "textureName": "Props_AOS_BloodwindSpoil",
-    "frameName": "Prop_SkullPile_B_01",
-    "frameCount": 1,
-    "destroyedAmount": 0,
-    "maxHp": -1,
-    "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_B",
-    "dynamicZSortOffset": 11
-  },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_C": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_C": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_C_01",
     "frameCount": 1,
@@ -1755,7 +1737,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_C",
     "dynamicZSortOffset": 11
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_D": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_D": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_D_01",
     "frameCount": 1,
@@ -1764,7 +1746,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_D",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_E": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_E": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_E_01",
     "frameCount": 1,
@@ -1773,7 +1755,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_E",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_F": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_F": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_F_01",
     "frameCount": 1,
@@ -1782,7 +1764,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_F",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_G": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_G": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_G_01",
     "frameCount": 1,
@@ -1791,7 +1773,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_G",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_H": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_H": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_H_01",
     "frameCount": 1,
@@ -1800,7 +1782,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_H",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_BLOODWINDSPOIL_SKULLPILE_I": {
+  "WS_AOS_BLOODWINDSPOIL_SKULLPILE_I": {
     "textureName": "Props_AOS_BloodwindSpoil",
     "frameName": "Prop_SkullPile_I_01",
     "frameCount": 1,
@@ -1809,7 +1791,7 @@
     "destructibleType": "WS_AOS_BLOODWINDSPOIL_SKULLPILE_I",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_GNARLWOOD_ANCIENTBONES_A": {
+  "WS_AOS_GNARLWOOD_ANCIENTBONES_A": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_AncientBones_A_01",
     "frameCount": 1,
@@ -1818,7 +1800,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_ANCIENTBONES_A",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_GNARLWOOD_ANCIENTBONES_B": {
+  "WS_AOS_GNARLWOOD_ANCIENTBONES_B": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_AncientBones_B_01",
     "frameCount": 1,
@@ -1827,7 +1809,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_ANCIENTBONES_B",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_GNARLWOOD_ANCIENTBONES_C": {
+  "WS_AOS_GNARLWOOD_ANCIENTBONES_C": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_AncientBones_C_01",
     "frameCount": 1,
@@ -1836,7 +1818,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_ANCIENTBONES_C",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_GNARLWOOD_GNARLWOODTREE_A": {
+  "WS_AOS_GNARLWOOD_GNARLWOODTREE_A": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_GnarlwoodTree_A_01",
     "frameCount": 1,
@@ -1845,7 +1827,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_GNARLWOODTREE_A",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_GNARLWOOD_GNARLWOODTREE_B": {
+  "WS_AOS_GNARLWOOD_GNARLWOODTREE_B": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_GnarlwoodTree_B_01",
     "frameCount": 1,
@@ -1854,7 +1836,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_GNARLWOODTREE_B",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_GNARLWOOD_GNARLWOODTREE_C": {
+  "WS_AOS_GNARLWOOD_GNARLWOODTREE_C": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_GnarlwoodTree_C_01",
     "frameCount": 1,
@@ -1863,7 +1845,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_GNARLWOODTREE_C",
     "dynamicZSortOffset": 25
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_A": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_A": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_A_01",
     "frameCount": 1,
@@ -1872,7 +1854,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_A",
     "dynamicZSortOffset": 20
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_B": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_B": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_B_01",
     "frameCount": 1,
@@ -1881,7 +1863,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_B",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_C": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_C": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_C_01",
     "frameCount": 1,
@@ -1890,7 +1872,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_C",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_D": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_D": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_D_01",
     "frameCount": 1,
@@ -1899,7 +1881,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_D",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_E": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_E": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_E_01",
     "frameCount": 1,
@@ -1908,7 +1890,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_E",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_F": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_F": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_F_01",
     "frameCount": 1,
@@ -1917,7 +1899,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_F",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_G": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_G": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_G_01",
     "frameCount": 1,
@@ -1926,7 +1908,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_G",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_H": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_H": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_H_01",
     "frameCount": 1,
@@ -1935,7 +1917,7 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_H",
     "dynamicZSortOffset": 10
   },
-    "WS_AOS_GNARLWOOD_SKULLPILE_I": {
+  "WS_AOS_GNARLWOOD_SKULLPILE_I": {
     "textureName": "Props_AOS_Gnarlwood",
     "frameName": "Prop_SkulPile_I_01",
     "frameCount": 1,
@@ -1944,17 +1926,17 @@
     "destructibleType": "WS_AOS_GNARLWOOD_SKULLPILE_I",
     "dynamicZSortOffset": 12
   },
-    "WS_AOS_NECROPOLIS_FIRE_A": {
+  "WS_AOS_NECROPOLIS_FIRE_A": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Fire_Necropolis_A_",
     "frameCount": 5,
-    "startRandomFrame": true, 
+    "startRandomFrame": true,
     "destroyedAmount": 0,
     "maxHp": -1,
     "destructibleType": "WS_AOS_NECROPOLIS_FIRE_A",
     "dynamicZSortOffset": 5
   },
-    "WS_AOS_NECROPOLIS_FIRE_B": {
+  "WS_AOS_NECROPOLIS_FIRE_B": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Fire_Necropolis_B_",
     "frameCount": 5,
@@ -1964,7 +1946,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_FIRE_B",
     "dynamicZSortOffset": 5
   },
-    "WS_AOS_NECROPOLIS_FIRE_C": {
+  "WS_AOS_NECROPOLIS_FIRE_C": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Fire_Necropolis_C_",
     "frameCount": 5,
@@ -1974,7 +1956,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_FIRE_C",
     "dynamicZSortOffset": 5
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_A": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_A": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_A_01",
     "frameCount": 1,
@@ -1983,7 +1965,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_A",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_B": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_B": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_B_01",
     "frameCount": 1,
@@ -1992,7 +1974,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_B",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_C": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_C": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_C_01",
     "frameCount": 1,
@@ -2001,7 +1983,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_C",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_D": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_D": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_D_01",
     "frameCount": 1,
@@ -2010,7 +1992,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_D",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_E": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_E": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_E_01",
     "frameCount": 1,
@@ -2019,7 +2001,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_E",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_F": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_F": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_F_01",
     "frameCount": 1,
@@ -2028,7 +2010,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_F",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_G": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_G": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_G_01",
     "frameCount": 1,
@@ -2037,7 +2019,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_G",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_H": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_H": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_H_01",
     "frameCount": 1,
@@ -2046,7 +2028,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_H",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_I": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_I": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_I_01",
     "frameCount": 1,
@@ -2055,7 +2037,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_I",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_J": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_J": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_J_01",
     "frameCount": 1,
@@ -2064,7 +2046,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_J",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_K": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_K": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_K_01",
     "frameCount": 1,
@@ -2073,7 +2055,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_K",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_L": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_L": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_L_01",
     "frameCount": 1,
@@ -2082,7 +2064,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_L",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_M": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_M": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_M_01",
     "frameCount": 1,
@@ -2091,7 +2073,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_M",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_N": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_N": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Large_N_01",
     "frameCount": 1,
@@ -2100,7 +2082,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_LARGE_N",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_A": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_A": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_A_01",
     "frameCount": 1,
@@ -2109,7 +2091,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_A",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_B": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_B": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_B_01",
     "frameCount": 1,
@@ -2118,7 +2100,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_B",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_C": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_C": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_C_01",
     "frameCount": 1,
@@ -2127,7 +2109,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_C",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_D": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_D": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_D_01",
     "frameCount": 1,
@@ -2136,7 +2118,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_D",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_E": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_E": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_E_01",
     "frameCount": 1,
@@ -2145,7 +2127,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_E",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_F": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_F": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_F_01",
     "frameCount": 1,
@@ -2154,7 +2136,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_F",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_G": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_G": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_G_01",
     "frameCount": 1,
@@ -2163,7 +2145,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_G",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_H": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_H": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_H_01",
     "frameCount": 1,
@@ -2172,7 +2154,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_H",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_I": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_I": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_I_01",
     "frameCount": 1,
@@ -2181,7 +2163,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_I",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_J": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_J": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_J_01",
     "frameCount": 1,
@@ -2190,7 +2172,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_J",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_K": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_K": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_K_01",
     "frameCount": 1,
@@ -2199,7 +2181,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_K",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_L": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_L": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_L_01",
     "frameCount": 1,
@@ -2208,7 +2190,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_L",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_M": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_M": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_M_01",
     "frameCount": 1,
@@ -2217,7 +2199,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_M",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_N": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_N": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Medium_N_01",
     "frameCount": 1,
@@ -2226,7 +2208,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_SKULLPILE_MEDIUM_N",
     "dynamicZSortOffset": 15
   },
-    "WS_AOS_NECROPOLIS_SKULLPILE_SMALL_A": {
+  "WS_AOS_NECROPOLIS_SKULLPILE_SMALL_A": {
     "textureName": "Props_AOS_Necropolis_A",
     "frameName": "Prop_Skullpile_Small_A_01",
     "frameCount": 1,
@@ -2245,7 +2227,7 @@
     "destructibleType": "WS_AOS_NECROPOLIS_OBJECTIVE_NAGASH_SPAWN_A",
     "staticZSortLayerIndex": -1999
   },
-    "WS_AOS_AQSHY_LAVACRACKS_A": {
+  "WS_AOS_AQSHY_LAVACRACKS_A": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_LavaCracks_A_01",
     "frameCount": 1,
@@ -2254,7 +2236,7 @@
     "destructibleType": "WS_AOS_AQSHY_LAVACRACKS_A",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_LAVACRACKS_B": {
+  "WS_AOS_AQSHY_LAVACRACKS_B": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_LavaCracks_B_01",
     "frameCount": 1,
@@ -2263,7 +2245,7 @@
     "destructibleType": "WS_AOS_AQSHY_LAVACRACKS_B",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_LAVACRACKS_C": {
+  "WS_AOS_AQSHY_LAVACRACKS_C": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_LavaCracks_C_01",
     "frameCount": 1,
@@ -2272,7 +2254,7 @@
     "destructibleType": "WS_AOS_AQSHY_LAVACRACKS_C",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_LAVACRACKS_D": {
+  "WS_AOS_AQSHY_LAVACRACKS_D": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_LavaCracks_D_01",
     "frameCount": 1,
@@ -2281,7 +2263,7 @@
     "destructibleType": "WS_AOS_AQSHY_LAVACRACKS_D",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_A": {
+  "WS_AOS_AQSHY_ROCKS_A": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_A_01",
     "frameCount": 1,
@@ -2290,7 +2272,7 @@
     "destructibleType": "WS_AOS_AQSHY_ROCKS_A",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_B": {
+  "WS_AOS_AQSHY_ROCKS_B": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_B_01",
     "frameCount": 1,
@@ -2299,7 +2281,7 @@
     "destructibleType": "WS_AOS_AQSHY_ROCKS_B",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_C": {
+  "WS_AOS_AQSHY_ROCKS_C": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_C_01",
     "frameCount": 1,
@@ -2308,7 +2290,7 @@
     "destructibleType": "WS_AOS_AQSHY_ROCKS_C",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_D": {
+  "WS_AOS_AQSHY_ROCKS_D": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_D_01",
     "frameCount": 1,
@@ -2317,7 +2299,7 @@
     "destructibleType": "WS_AOS_AQSHY_ROCKS_D",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_E": {
+  "WS_AOS_AQSHY_ROCKS_E": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_E_01",
     "frameCount": 1,
@@ -2326,7 +2308,7 @@
     "destructibleType": "WS_AOS_AQSHY_ROCKS_E",
     "dynamicZSortOffset": 40
   },
-    "WS_AOS_AQSHY_ROCKS_F": {
+  "WS_AOS_AQSHY_ROCKS_F": {
     "textureName": "Props_AOS_Aqshy",
     "frameName": "Prop_Rocks_F_01",
     "frameCount": 1,

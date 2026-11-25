@@ -2029,6 +2029,11 @@
       "unlockName": {
         "_value": "Evolve the Blade of the High Heavens"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Have 5 unique Followers."
+      }
     }
   },
   "fr": {
@@ -4060,6 +4065,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "Améliorez la Lame des Hauts Cieux"
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Ayez 5 disciples uniques."
       }
     }
   },
@@ -6093,6 +6103,11 @@
       "unlockName": {
         "_value": "Migliora la Lama Dono del Cielo"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Ottieni 5 seguaci unici."
+      }
     }
   },
   "de": {
@@ -8124,6 +8139,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "Entwickle die Klinge der Hohen Himmel weiter."
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Besorge dir 5 einzigartige Gefolgsleute."
       }
     }
   },
@@ -10157,6 +10177,11 @@
       "unlockName": {
         "_value": "Evoluciona la Hoja de los Altos Cielos"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Consigue 5 seguidores únicos."
+      }
     }
   },
   "ja": {
@@ -12188,6 +12213,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "天上の刃を進化させる"
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "異なる従者を5人持つ。"
       }
     }
   },
@@ -14221,6 +14251,11 @@
       "unlockName": {
         "_value": "지고천의 검을 진화시키세요."
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "서로 다른 추종자 5명을 두세요."
+      }
     }
   },
   "pl": {
@@ -16252,6 +16287,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "Ulepsz Ostrze Wysokich Niebios"
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Posiadaj 5 unikalnych towarzyszy."
       }
     }
   },
@@ -18285,6 +18325,11 @@
       "unlockName": {
         "_value": "Evolua a Lâmina dos Céus Superiores"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Tenha 5 Seguidores únicos."
+      }
     }
   },
   "ru": {
@@ -20316,6 +20361,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "Усовершенствуйте Клинок Высших Небес"
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Привлеките 5 уникальных последователей."
       }
     }
   },
@@ -22349,6 +22399,11 @@
       "unlockName": {
         "_value": "进化高天之刃"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "拥有5名特殊随从。"
+      }
     }
   },
   "tr": {
@@ -24381,6 +24436,11 @@
       "unlockName": {
         "_value": "Yüce Göklerin Kılıcını Geliştir"
       }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "5 özgün takipçiye sahip ol."
+      }
     }
   },
   "uk": {
@@ -26412,6 +26472,11 @@
     "WS_AOS_Evolve_BladeOfTheHighHeavens": {
       "unlockName": {
         "_value": "Удоскональте клинок Вищих Небес"
+      }
+    },
+    "WS_40K_HaveUniqueFollowers_Med": {
+      "unlockName": {
+        "_value": "Знайдіть 5 унікальних послідовників."
       }
     }
   }

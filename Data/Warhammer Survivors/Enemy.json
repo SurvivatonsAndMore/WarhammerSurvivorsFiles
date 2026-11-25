@@ -1,4 +1,7 @@
 {
+  // 40K
+
+  // Tyranids (some initial ones here for Bestiary ordering)
   "WS_40K_TYR_TERMAGANT_A": [
     {
       "level": 1,
@@ -60,7 +63,8 @@
         "WH_40K"
       ],
       "factionKeywords": [
-        "TYRANIDS"
+        "TYRANIDS",
+        "XENOS"
       ]
     }
   ],
@@ -160,6 +164,13 @@
       ],
       "factionKeywords": [
         "TYRANIDS"
+      ],
+      "bPlaces": [
+        "WS_40K_IMPERIAL_BASTION",
+        "WS_40K_IMPERIAL_SHIPYARD",
+        "WS_40K_DEATH_WORLD",
+        "WS_40K_DESERT_WASTELAND",
+        "WS_40K_THE_WARP"
       ]
     }
   ],
@@ -364,7 +375,7 @@
   "WS_40K_TYR_ZOANTHROPE": [
     {
       "level": 10,
-      "maxHp": 50,
+      "maxHp": 40,
       "speed": 300,
       "power": 14,
       "knockback": 2,
@@ -413,7 +424,6 @@
         "WS_40K_TYR_ZOANTHROPE_SLOW",
         "WS_40K_TYR_ZOANTHROPE_VERTICAL"
       ],
-
       "passThroughWalls": true,
       "colliderOverride": {
         "radius": 0.4,
@@ -434,7 +444,7 @@
   "WS_40K_TYR_BIOVORE": [
     {
       "level": 1,
-      "maxHp": 30,
+      "maxHp": 18,
       "speed": 140,
       "power": 30,
       "xp": 10,
@@ -508,7 +518,7 @@
   "WS_40K_TYR_CARNIFEX": [
     {
       "level": 1,
-      "maxHp": 250,
+      "maxHp": 70,
       "speed": 180,
       "power": 50,
       "xp": 10,
@@ -543,7 +553,9 @@
       "bName": "Carnifex",
       "bDesc": "Carnifexes are living engines of destruction – towering monsters of unyielding armoured chitin and knotted alien muscle. They are one of the toughest and deadliest of all a hive fleet’s warrior creatures, their thunderous charges akin to a living battering ram, able to crush enemies and smash through obstacles with ease.",
       "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
+        "WS_40K_IMPERIAL_BASTION",
+        "WS_40K_DEATH_WORLD",
+        "WS_40K_DESERT_WASTELAND"
       ],
       "bInclude": true,
       "bHighlight": false,
@@ -601,7 +613,9 @@
       "bName": "Winged Tyranid Prime",
       "bDesc": "",
       "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
+        "WS_40K_IMPERIAL_BASTION",
+        "WS_40K_DEATH_WORLD",
+        "WS_40K_DESERT_WASTELAND"
       ],
       "bInclude": true,
       "bHighlight": false,
@@ -673,12 +687,17 @@
       "bName": "Norn Emissary",
       "bDesc": "The Norn Emissary is a purpose-bred beast, spawned by a Norn Queen to accomplish a specific and singular objective - in this case, hunting you.",
       "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
+        "WS_40K_IMPERIAL_BASTION",
+        "WS_40K_DEATH_WORLD",
+        "WS_40K_DESERT_WASTELAND"
       ],
       "bHighlight": false,
       "bInclude": true,
       "skills": [
         0
+      ],
+      "extremisCountermeasures": [
+        "WS_40K_GAUNTLETS_OF_ULTRAMAR"
       ],
       "silos": [
         "WH_40K"
@@ -696,8 +715,7 @@
       ]
     }
   ],
-  
-  
+
   "WS_40K_TYR_TERMAGANT_B": [
     {
       "level": 1,
@@ -1180,8 +1198,6 @@
       ]
     }
   ],
-
-
 
   "WS_40K_TYR_TERMAGANT_IB": [
     {
@@ -2088,64 +2104,7 @@
       ]
     }
   ],
-  
-  "WS_40K_TYR_HIVETYRANT": [
-    {
-      "level": 15,
-      "maxHp": 200,
-      "speed": 160,
-      "power": 30,
-      "xp": 50,
-      "damageTypeResistances": {
-        "INSTANT_KILL": 1
-      },
-      "statusEffectResistances": {
-        "STASIS": 1,
-        "DISARMED": 1
-      },
-      "knockback": 0,
-      "maxKnockback": 0,
-      "deathKB": 2,
-      "passThroughWalls": false,
-      "idleFrameCount": 6,
-      "killedAmount": 0,
-      "textureName": "40K_Enemies_Tyr",
-      "materialType": "Wilson_EnemyOutline",
-      "customMaterialProps": {
-        "outline": {
-          "type": "MiniBoss",
-          "alpha": 1,
-          "width": 1
-        },
-        "tintFillAlphaMult": 0.5
-      },
-      "end": 25,
-      "frameNames": [
-        "E_Tyr_HiveTyrant_A_0.png"
-      ],
-      "bName": "Hive Tyrant",
-      "bDesc": "A Hive Tyrant (Tyranicus praefactor) is the massive Tyranid bioform that serves as the main battlefield commander of a Tyranid swarm, a synapse creature that stands above the rank and file Tyranids.",
-      "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
-      ],
-	  "bVariants": [
-		"WS_40K_TYR_HIVETYRANT_TOUGH",
-		"WS_40K_TYR_HIVETYRANT_REGULAR"
-      ],
-      "bInclude": true,
-      "bHighlight": false,
-      "skills": [
-        0,
-        4
-      ],
-      "silos": [
-        "WH_40K"
-      ],
-      "factionKeywords": [
-        "TYRANIDS"
-      ]
-    }
-  ],
+
   "WS_40K_TYR_HIVETYRANT_TOUGH": [
     {
       "level": 15,
@@ -2239,10 +2198,11 @@
       ]
     }
   ],
+
   "WS_40K_TYR_ZOANTHROPE_REGULAR": [
     {
       "level": 10,
-      "maxHp": 50,
+      "maxHp": 40,
       "speed": 300,
       "power": 14,
       "knockback": 2,
@@ -2295,7 +2255,7 @@
   "WS_40K_TYR_ZOANTHROPE_SLOW": [
     {
       "level": 10,
-      "maxHp": 50,
+      "maxHp": 40,
       "speed": 50,
       "power": 14,
       "knockback": 2,
@@ -2348,7 +2308,7 @@
   "WS_40K_TYR_ZOANTHROPE_VERTICAL": [
     {
       "level": 10,
-      "maxHp": 50,
+      "maxHp": 40,
       "speed": 300,
       "power": 14,
       "knockback": 2,
@@ -2406,50 +2366,7 @@
       ]
     }
   ],
-  "WS_40K_TYR_LEAPER": [
-    {
-      "level": 1,
-      "maxHp": 10,
-      "speed": 90,
-      "power": 6,
-      "knockback": 1,
-      "maxKnockback": 1,
-      "deathKB": 3,
-      "xp": 3,
-      "idleFrameCount": 4,
-      "killedAmount": 0,
-      "textureName": "40K_Enemies_Tyr",
-      "end": 25,
-      "frameNames": [
-        "E_Tyr_VonRyan'sLeapers_A_0.png"
-      ],
-      "bName": "Von Ryan’s Leaper",
-      "bDesc": "Von Ryan's Leapers are Tyranid creatures whose swift, agile, and utterly lethal nature, makes them the ultimate ambush predators.",
-      "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION",
-        "WS_40K_DEATH_WORLD",
-        "WS_40K_DESERT_WASTELAND"
-      ],
-      "bInclude": true,
-      "bHighlight": false,
-      "skills": [
-        5,
-        6
-      ],
-      "bVariants": [
-        "WS_40K_TYR_LEAPER_AMBUSH",
-        "WS_40K_TYR_LEAPER_TOUGH",
-        "WS_40K_TYR_LEAPER_BOSS",
-        "WS_40K_TYR_LEAPER_BOSS_INTRO"
-      ],
-      "silos": [
-        "WH_40K"
-      ],
-      "factionKeywords": [
-        "TYRANIDS"
-      ]
-    }
-  ],
+
   "WS_40K_TYR_LEAPER_AMBUSH": [
     {
       "level": 1,
@@ -2612,7 +2529,7 @@
       ]
     }
   ],
-  
+
   "WS_40K_TYR_HORMAGAUNT_TORPEDO": [
     {
       "level": 1,
@@ -2801,9 +2718,7 @@
       ]
     }
   ],
-  
-  
-  
+
   "WS_40K_TYR_SPOREMINE_B": [
     {
       "level": 1,
@@ -3078,6 +2993,7 @@
       ]
     }
   ],
+
   "WS_40K_TYR_RIPPERSWARM_INTRO": [
     {
       "level": 1,
@@ -3122,7 +3038,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.1,
       "idleFrameCount": 4,
       "skills": [
       ],
@@ -3214,7 +3130,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "skills": [
       ],
@@ -3232,6 +3148,7 @@
       ]
     }
   ],
+
   "WS_40K_TYR_RIPPER_ERRATIC": [
     {
       "level": 1,
@@ -3291,6 +3208,7 @@
       ]
     }
   ],
+
   "WS_40K_TYR_WARPBULLET": [
     {
       "isProjectile": true,
@@ -3328,6 +3246,7 @@
       ]
     }
   ],
+
   "WS_40K_TYR_WARRIOR_TUT": [
     {
       "level": 1,
@@ -3372,7 +3291,6 @@
       ]
     }
   ],
-
   "WS_40K_TYR_WARRIOR_A_BOSS": [
     {
       "level": 1,
@@ -3452,7 +3370,6 @@
       ]
     }
   ],
-  
   "WS_40K_TYR_PATROL_WARRIOR": [
     {
       "level": 1,
@@ -3493,7 +3410,7 @@
       ]
     }
   ],
-  
+
   "WS_40K_TYR_BIOVORE_A": [
     {
       "level": 1,
@@ -3549,7 +3466,8 @@
       ],
       "bHighlight": false,
       "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
+        "WS_40K_DEATH_WORLD",
+        "WS_40K_DESERT_WASTELAND"
       ],
       "skills": [
         0
@@ -3621,7 +3539,8 @@
       ],
       "bHighlight": false,
       "bPlaces": [
-        "WS_40K_IMPERIAL_BASTION"
+        "WS_40K_IMPERIAL_BASTION",
+        "WS_40K_DESERT_WASTELAND"
       ],
       "skills": [
         0
@@ -3709,6 +3628,7 @@
     }
   ],
 
+  // Orks
   "WS_40K_ORK_BOY_A": [
     {
       "placeholder": true,
@@ -3895,7 +3815,6 @@
       ]
     }
   ],
-
   "WS_40K_ORK_BOY_CHARGE": [
     {
       "placeholder": true,
@@ -4052,7 +3971,7 @@
       ]
     }
   ],
-  
+
   "WS_40K_ORK_GRETCHIN": [
     {
       "placeholder": true,
@@ -4101,7 +4020,7 @@
       "knockback": 2,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "textureName": "40K_Enemies_Ork",
       "frameNames": [
         "E_Ork_Gretchin_A_0.png"
@@ -4126,6 +4045,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_NOB_BOSS": [
     {
       "placeholder": true,
@@ -4273,6 +4193,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_WARBIKER": [
     {
       "placeholder": true,
@@ -4429,6 +4350,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_BOMB_SQUIG": [
     {
       "placeholder": true,
@@ -4456,7 +4378,7 @@
       "bName": "Bomb Squig",
       "bDesc": "Squigs (short for “squiggly beasts”), are the simplest form of Orkoid life. They only possess animalistic instinct and a ferocious appetite, which does have its uses in combat - especially when a large bomb is strapped to them.",
       "bPlaces": [
-        "LIBRARY"
+        "WS_40K_ORK_STRONGHOLD"
       ],
       "bIndex": 0,
       "bInclude": true,
@@ -4468,17 +4390,15 @@
       "factionKeywords": [
         "ORKS",
         "GOFFS"
-      ],
-      "bPlaces": [
-        "WS_40K_ORK_STRONGHOLD"
       ]
     }
   ],
+
   "WS_40K_ORK_KILLA_KAN": [
     {
       "placeholder": true,
       "level": 7,
-      "maxHp": 100,
+      "maxHp": 40,
       "speed": 120,
       "power": 30,
       "res_Defang": 1,
@@ -4528,6 +4448,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_LOOTAS": [
     {
       "placeholder": true,
@@ -4568,10 +4489,11 @@
       ]
     }
   ],
+
   "WS_40K_ORK_BIG_MEK": [
     {
       "level": 10,
-      "maxHp": 35,
+      "maxHp": 20,
       "speed": 130,
       "power": 20,
       "res_Defang": 1,
@@ -4606,7 +4528,7 @@
         "ORKS",
         "GOFFS"
       ],
-      "bVariants":[
+      "bVariants": [
         "WS_40K_ORK_BIG_MEK_BOSS"
       ],
       "keywords": [
@@ -4624,7 +4546,7 @@
   "WS_40K_ORK_BIG_MEK_BOSS": [
     {
       "level": 7,
-      "maxHp": 18,
+      "maxHp": 15,
       "speed": 130,
       "power": 30,
       "res_Defang": 1,
@@ -4682,12 +4604,13 @@
       ]
     }
   ],
+
   "WS_40K_ORK_WEIRD_BOY": [
     {
       "placeholder": true,
       "level": 1,
-      "maxHp": 25,
-      "speed": 140,
+      "maxHp": 17,
+      "speed": 130,
       "power": 14,
       "res_Defang": 1,
       "res_Freeze": 1,
@@ -4803,6 +4726,7 @@
       }
     }
   ],
+
   "WS_40K_ORK_MEGA_NOBZ": [
     {
       "placeholder": true,
@@ -4952,6 +4876,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_BOSS_GHAZGHKULL": [
     {
       "level": 100,
@@ -4996,6 +4921,9 @@
         0,
         15
       ],
+      "extremisCountermeasures": [
+        "WS_40K_BALE_EYE"
+      ],
       "silos": [
         "WH_40K"
       ],
@@ -5028,6 +4956,7 @@
       }
     }
   ],
+
   "WS_40K_ORK_BOY_GHAZGHKULL": [
     {
       "placeholder": true,
@@ -5064,6 +4993,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_WARLORD_DAKKA": [
     {
       "isProjectile": true,
@@ -5102,6 +5032,7 @@
       ]
     }
   ],
+
   "WS_40k_ORK_DEFF_GUN_BULLET": [
     {
       "isProjectile": true,
@@ -5135,6 +5066,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_GRETCHIN_ASSISTANT": [
     {
       "placeholder": true,
@@ -5170,6 +5102,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_SHOKK_ATTACK_GUN_BLAST": [
     {
       "isProjectile": true,
@@ -5199,6 +5132,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_EADBANGER": [
     {
       "placeholder": true,
@@ -5231,6 +5165,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_GRUKK_FACE_RIPPA": [
     {
       "placeholder": true,
@@ -5239,7 +5174,7 @@
         0,
         15
       ],
-      "maxHp": 150,
+      "maxHp": 70,
       "speed": 250,
       "power": 30,
       "res_Defang": 1,
@@ -5298,6 +5233,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_MAKARI": [
     {
       "placeholder": true,
@@ -5320,7 +5256,7 @@
       "bName": "Makari",
       "bDesc": "Placeholder.",
       "bPlaces": [
-        "WAREHOUSE"
+        "WS_40K_ORK_STRONGHOLD"
       ],
       "bIndex": 0,
       "bInclude": true,
@@ -5334,12 +5270,10 @@
       ],
       "factionKeywords": [
         "ORKS"
-      ],
-      "bPlaces": [
-        "WS_40K_ORK_STRONGHOLD"
       ]
     }
   ],
+
   "WS_40K_WARBOSS_DAKKA": [
     {
       "isProjectile": true,
@@ -5381,6 +5315,7 @@
       ]
     }
   ],
+
   "WS_40K_WARBOSS_SQUIG": [
     {
       "placeholder": true,
@@ -5419,6 +5354,7 @@
       ]
     }
   ],
+
   "WS_40K_ORK_RUNTHERD": [
     {
       "placeholder": true,
@@ -5461,10 +5397,11 @@
     }
   ],
 
+  // Death Guard
   "WS_40K_DEA_PLAGUEMARINE": [
     {
       "level": 2,
-      "maxHp": 10,
+      "maxHp": 12,
       "speed": 140,
       "power": 10,
       "knockback": 1,
@@ -5494,7 +5431,9 @@
         "WS_40K_IMPERIAL_SHIPYARD"
       ],
       "bVariants": [
+        "WS_40K_DEA_PLAGUEMARINE_SWARM",
         "WS_40K_DEA_PLAGUEMARINE_MELEE",
+        "WS_40K_DEA_PLAGUEMARINE_MELEE_SWARM",
         "WS_40K_DEA_PLAGUEMARINE_MELEE_B",
         "WS_40K_DEA_PLAGUEMARINE_MELEE_C",
         "WS_40K_DEA_PLAGUEMARINE_MELEE_BOSS",
@@ -5521,12 +5460,62 @@
       }
     }
   ],
+  "WS_40K_DEA_PLAGUEMARINE_SWARM": [
+    {
+      "level": 2,
+      "maxHp": 10,
+      "speed": 140,
+      "power": 10,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 3,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_PlagueMarine_0.png"
+      ],
+      "idleFrameCount": 4,
+      "bulletType": "WS_40K_DEA_PLAGUEMARINE_BULLET",
+      "fireDelay": 2000,
+      "fixedMovementRangeMin": 35000,
+      "fixedMovementRangeMax": 40000,
+      "stopMovingWhenInFixedRange": false,
+      "projectileOriginOffset": {
+        "x": -20,
+        "y": 22
+      },
+      "end": 17,
+      "killedAmount": 0,
+      "passThroughWalls": true,
+      "bName": "Plague Marines",
+      "bDesc": "Plague Marines (TBC)",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "DEATH_GUARD"
+      ],
+      "damageTypeResistances": {
+        "POISON": 0.5
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      }
+    }
+  ],
   "WS_40K_DEA_PLAGUEMARINE_MELEE": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 18,
       "speed": 160,
-      "power": 10,
+      "power": 13,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -5561,12 +5550,53 @@
       }
     }
   ],
+  "WS_40K_DEA_PLAGUEMARINE_MELEE_SWARM": [
+    {
+      "level": 2,
+      "maxHp": 15,
+      "speed": 160,
+      "power": 13,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 3,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_PlagueMarine_0.png"
+      ],
+      "idleFrameCount": 4,
+      "end": 17,
+      "killedAmount": 0,
+      "passThroughWalls": true,
+      "bName": "Plague Marines",
+      "bDesc": "Plague Marines (TBC)",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "DEATH_GUARD"
+      ],
+      "damageTypeResistances": {
+        "POISON": 0.5
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      }
+    }
+  ],
   "WS_40K_DEA_PLAGUEMARINE_MELEE_B": [
     {
       "level": 2,
       "maxHp": 15,
       "speed": 100,
-      "power": 10,
+      "power": 14,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -5606,7 +5636,7 @@
       "level": 2,
       "maxHp": 15,
       "speed": 150,
-      "power": 12,
+      "power": 15,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -5646,7 +5676,7 @@
       "level": 2,
       "maxHp": 20,
       "speed": 100,
-      "power": 14,
+      "power": 16,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -5692,9 +5722,9 @@
   "WS_40K_DEA_PLAGUEMARINE_BOSS": [
     {
       "level": 2,
-      "maxHp": 60,
-      "speed": 150,
-      "power": 12,
+      "maxHp": 40,
+      "speed": 120,
+      "power": 15,
       "knockback": 1,
       "maxKnockback": 1,
       "deathKB": 2,
@@ -5739,7 +5769,7 @@
         "DEATH_GUARD"
       ],
       "skills": [
-        
+
       ],
       "damageTypeResistances": {
         "POISON": 0.5
@@ -5992,10 +6022,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_POXWALKER": [
     {
       "level": 2,
-      "maxHp": 1.5,
+      "maxHp": 1,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6020,7 +6051,9 @@
       "bHighlight": false,
       "bVariants": [
         "WS_40K_DEA_POXWALKER_WARP",
+        "WS_40K_DEA_POXWALKER_SWARM",
         "WS_40K_DEA_POXWALKER_B",
+        "WS_40K_DEA_POXWALKER_B_SWARM",
         "WS_40K_DEA_POXWALKER_C",
         "WS_40K_DEA_POXWALKER_7PLUS",
         "WS_40K_DEA_POXWALKER_B_7PLUS",
@@ -6052,7 +6085,7 @@
   "WS_40K_DEA_POXWALKER_B": [
     {
       "level": 2,
-      "maxHp": 1.5,
+      "maxHp": 1.2,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6092,7 +6125,7 @@
   "WS_40K_DEA_POXWALKER_C": [
     {
       "level": 2,
-      "maxHp": 1.5,
+      "maxHp": 1.3,
       "speed": 50,
       "power": 6,
       "knockback": 1,
@@ -6106,6 +6139,88 @@
       "idleFrameCount": 4,
       "end": 17,
       "killedAmount": 0,
+      "bName": "Poxwalker",
+      "bDesc": "Poxwalker (TBC)",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "DEATH_GUARD"
+      ],
+      "damageTypeResistances": {
+        "POISON": 0.5
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      }
+    }
+  ],
+  "WS_40K_DEA_POXWALKER_SWARM": [
+    {
+      "level": 2,
+      "maxHp": 0.8,
+      "speed": 100,
+      "power": 6,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1.25,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_Poxwalker_0.png"
+      ],
+      "idleFrameCount": 4,
+      "end": 17,
+      "killedAmount": 0,
+      "passThroughWalls": true,
+      "bName": "Poxwalker",
+      "bDesc": "Poxwalker (TBC)",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "DEATH_GUARD"
+      ],
+      "damageTypeResistances": {
+        "POISON": 0.5
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      }
+    }
+  ],
+  "WS_40K_DEA_POXWALKER_B_SWARM": [
+    {
+      "level": 2,
+      "maxHp": 1.2,
+      "speed": 140,
+      "power": 6,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1.25,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_Poxwalker_B_0.png"
+      ],
+      "idleFrameCount": 4,
+      "end": 17,
+      "killedAmount": 0,
+      "passThroughWalls": true,
       "bName": "Poxwalker",
       "bDesc": "Poxwalker (TBC)",
       "bPlaces": [
@@ -6175,7 +6290,7 @@
   "WS_40K_DEA_POXWALKER_7PLUS": [
     {
       "level": 2,
-      "maxHp": 4,
+      "maxHp": 4.5,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6215,7 +6330,7 @@
   "WS_40K_DEA_POXWALKER_B_7PLUS": [
     {
       "level": 2,
-      "maxHp": 4,
+      "maxHp": 5,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6255,9 +6370,9 @@
   "WS_40K_DEA_POXWALKER_C_7PLUS": [
     {
       "level": 2,
-      "maxHp": 4,
-      "speed": 50,
-      "power": 6,
+      "maxHp": 6,
+      "speed": 55,
+      "power": 8,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -6295,7 +6410,7 @@
   "WS_40K_DEA_POXWALKER_14PLUS": [
     {
       "level": 2,
-      "maxHp": 10,
+      "maxHp": 11,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6335,7 +6450,7 @@
   "WS_40K_DEA_POXWALKER_B_14PLUS": [
     {
       "level": 2,
-      "maxHp": 10,
+      "maxHp": 11.5,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6375,7 +6490,7 @@
   "WS_40K_DEA_POXWALKER_C_14PLUS": [
     {
       "level": 2,
-      "maxHp": 10,
+      "maxHp": 12,
       "speed": 50,
       "power": 6,
       "knockback": 1,
@@ -6415,7 +6530,7 @@
   "WS_40K_DEA_POXWALKER_IS_A_0PLUS": [
     {
       "level": 2,
-      "maxHp": 1.5,
+      "maxHp": 1,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6455,7 +6570,7 @@
   "WS_40K_DEA_POXWALKER_IS_B_0PLUS": [
     {
       "level": 2,
-      "maxHp": 1.5,
+      "maxHp": 1.2,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6495,7 +6610,7 @@
   "WS_40K_DEA_POXWALKER_IS_A_8PLUS": [
     {
       "level": 2,
-      "maxHp": 6,
+      "maxHp": 4,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6535,7 +6650,7 @@
   "WS_40K_DEA_POXWALKER_IS_B_8PLUS": [
     {
       "level": 2,
-      "maxHp": 6,
+      "maxHp": 4.5,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6575,7 +6690,7 @@
   "WS_40K_DEA_POXWALKER_IS_A_14PLUS": [
     {
       "level": 2,
-      "maxHp": 12,
+      "maxHp": 10,
       "speed": 100,
       "power": 6,
       "knockback": 1,
@@ -6615,7 +6730,7 @@
   "WS_40K_DEA_POXWALKER_IS_B_14PLUS": [
     {
       "level": 2,
-      "maxHp": 12,
+      "maxHp": 10.5,
       "speed": 140,
       "power": 6,
       "knockback": 1,
@@ -6652,10 +6767,11 @@
       }
     }
   ],
+
   "WS_40K_DEA_BEAST_OF_NURGLE": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 10,
       "speed": 100,
       "power": 6,
       "skills": [
@@ -6686,6 +6802,7 @@
       "bInclude": true,
       "bHighlight": false,
       "bVariants": [
+        "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
         "WS_40K_DEA_BEAST_OF_NURGLE_PATROL",
         "WS_40K_DEA_BEAST_OF_NURGLE_BOSS",
         "WS_40K_DEA_BEAST_OF_NURGLE_IS_BOSS",
@@ -6715,10 +6832,66 @@
       ]
     }
   ],
+  "WS_40K_DEA_BEAST_OF_NURGLE_SWARM": [
+    {
+      "level": 2,
+      "maxHp": 10,
+      "speed": 100,
+      "power": 6,
+      "skills": [
+        0,
+        2
+      ],
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 2.2,
+      "moreX": 50,
+      "moreY": 60,
+      "passThroughWalls": true,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_BeastOfNurgle_A_0.png"
+      ],
+      "idleFrameCount": 6,
+      "end": 17,
+      "killedAmount": 0,
+      "bName": "Beast of Nurgle",
+      "bDesc": "PLACEHOLDER",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "damageTypeResistances": {
+        "POISON": 1
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      },
+      "factionKeywords": [
+        "DEATH_GUARD",
+        "LEGIONES_DAEMONICA",
+        "CHAOS",
+        "MAGGOTKIN_OF_NURGLE"
+      ],
+      "keywords": [
+        "NURGLE",
+        "BEAST",
+        "BEASTS_OF_NURGLE",
+        "DAEMON"
+      ]
+    }
+  ],
   "WS_40K_DEA_BEAST_OF_NURGLE_BOSS": [
     {
       "level": 2,
-      "maxHp": 20,
+      "maxHp": 15,
       "speed": 125,
       "power": 6,
       "skills": [
@@ -6782,7 +6955,7 @@
   "WS_40K_DEA_BEAST_OF_NURGLE_IS_BOSS": [
     {
       "level": 2,
-      "maxHp": 20,
+      "maxHp": 15,
       "speed": 125,
       "power": 6,
       "skills": [
@@ -6846,7 +7019,7 @@
   "WS_40K_DEA_BEAST_OF_NURGLE_PATROL": [
     {
       "level": 2,
-      "maxHp": 10,
+      "maxHp": 8,
       "speed": 100,
       "power": 6,
       "skills": [
@@ -6911,7 +7084,7 @@
   "WS_40K_DEA_BEAST_OF_NURGLE_FLOWER": [
     {
       "level": 2,
-      "maxHp": 20,
+      "maxHp": 11,
       "speed": 125,
       "power": 6,
       "skills": [
@@ -7040,10 +7213,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_PLAGUEBEARER": [
     {
       "level": 1,
-      "maxHp": 2.1,
+      "maxHp": 1.5,
       "speed": 110,
       "power": 6,
       "knockback": 0.3,
@@ -7068,6 +7242,7 @@
       "bHighlight": false,
       "bVariants": [
         "WS_40K_DEA_PLAGUEBEARER_B",
+        "WS_40K_DEA_PLAGUEBEARER_B_SWARM",
         "WS_40K_DEA_PLAGUEBEARER_C",
         "WS_40K_DEA_PLAGUEBEARER_WARP",
         "WS_40K_DEA_PLAGUEBEARER_IS_A_0PLUS",
@@ -7114,9 +7289,9 @@
   "WS_40K_DEA_PLAGUEBEARER_7PLUS": [
     {
       "level": 1,
-      "maxHp": 6,
+      "maxHp": 3,
       "speed": 110,
-      "power": 7,
+      "power": 9,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7169,9 +7344,9 @@
   "WS_40K_DEA_PLAGUEBEARER_14PLUS": [
     {
       "level": 1,
-      "maxHp": 13,
+      "maxHp": 10,
       "speed": 110,
-      "power": 6,
+      "power": 11,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7224,7 +7399,7 @@
   "WS_40K_DEA_PLAGUEBEARER_B": [
     {
       "level": 1,
-      "maxHp": 2.1,
+      "maxHp": 1.6,
       "speed": 150,
       "power": 7,
       "knockback": 0.3,
@@ -7270,10 +7445,60 @@
       ]
     }
   ],
+  "WS_40K_DEA_PLAGUEBEARER_B_SWARM": [
+    {
+      "level": 1,
+      "maxHp": 1.6,
+      "speed": 150,
+      "power": 8,
+      "knockback": 0.3,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1.8,
+      "textureName": "40K_Enemies_Dea",
+      "frameNames": [
+        "E_Dea_Plaguebearer_B_0.png"
+      ],
+      "idleFrameCount": 4,
+      "end": 17,
+      "killedAmount": 0,
+      "passThroughWalls": true,
+      "bName": "Plaguebearer",
+      "bDesc": "PLACEHOLDER",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "damageTypeResistances": {
+        "POISON": 1
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      },
+      "factionKeywords": [
+        "DEATH_GUARD",
+        "LEGIONES_DAEMONICA",
+        "CHAOS"
+      ],
+      "keywords": [
+        "NURGLE",
+        "INFANTRY",
+        "BATTLELINE",
+        "DAEMON",
+        "PLAGUEBEARER"
+      ]
+    }
+  ],
   "WS_40K_DEA_PLAGUEBEARER_C": [
     {
       "level": 1,
-      "maxHp": 2.1,
+      "maxHp": 1.7,
       "speed": 150,
       "power": 8,
       "knockback": 0.3,
@@ -7322,7 +7547,7 @@
   "WS_40K_DEA_PLAGUEBEARER_WARP": [
     {
       "level": 1,
-      "maxHp": 2.1,
+      "maxHp": 1.5,
       "speed": 110,
       "power": 7,
       "knockback": 0.3,
@@ -7381,7 +7606,7 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_A_0PLUS": [
     {
       "level": 1,
-      "maxHp": 2,
+      "maxHp": 1.5,
       "speed": 60,
       "power": 5,
       "knockback": 0.3,
@@ -7441,7 +7666,7 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_B_0PLUS": [
     {
       "level": 1,
-      "maxHp": 2,
+      "maxHp": 1.6,
       "speed": 70,
       "power": 5,
       "knockback": 0.3,
@@ -7490,7 +7715,7 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_C_0PLUS": [
     {
       "level": 1,
-      "maxHp": 2,
+      "maxHp": 1.7,
       "speed": 80,
       "power": 5,
       "knockback": 0.3,
@@ -7539,9 +7764,9 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_A_10PLUS": [
     {
       "level": 1,
-      "maxHp": 5,
+      "maxHp": 4,
       "speed": 110,
-      "power": 7,
+      "power": 9,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7599,9 +7824,9 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_B_10PLUS": [
     {
       "level": 1,
-      "maxHp": 5,
+      "maxHp": 4.5,
       "speed": 150,
-      "power": 8,
+      "power": 10,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7650,7 +7875,7 @@
       "level": 1,
       "maxHp": 5,
       "speed": 150,
-      "power": 8,
+      "power": 11,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7697,9 +7922,9 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_A_17PLUS": [
     {
       "level": 1,
-      "maxHp": 15,
+      "maxHp": 10,
       "speed": 110,
-      "power": 7,
+      "power": 12,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7757,9 +7982,9 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_B_17PLUS": [
     {
       "level": 1,
-      "maxHp": 15,
+      "maxHp": 11,
       "speed": 150,
-      "power": 8,
+      "power": 13,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7806,9 +8031,9 @@
   "WS_40K_DEA_PLAGUEBEARER_IS_C_17PLUS": [
     {
       "level": 1,
-      "maxHp": 15,
+      "maxHp": 12,
       "speed": 150,
-      "power": 8,
+      "power": 14,
       "knockback": 0.3,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -7852,6 +8077,7 @@
       ]
     }
   ],
+
   "WS_40K_DEA_NURGLING": [
     {
       "level": 1,
@@ -7881,6 +8107,7 @@
         "WS_40K_DEA_NURGLING_WARP",
         "WS_40K_DEA_NURGLING_IS_NORMAL",
         "WS_40K_DEA_NURGLING_IS_NOXP",
+        "WS_40K_DEA_NURGLING_SASSY_MINIBOSS",
         "WS_40K_DEA_NURGLING_SASSY_ARCANA"
       ],
       "bIndex": 0,
@@ -7916,7 +8143,7 @@
   "WS_40K_DEA_NURGLING_SASSY": [
     {
       "level": 1,
-      "maxHp": 1.5,
+      "maxHp": 1.3,
       "speed": 750,
       "power": 3,
       "knockback": 0,
@@ -7925,6 +8152,68 @@
       "xp": 8,
       "res_Defang": 1,
       "textureName": "40K_Enemies_Dea",
+      "end": 17,
+      "frameNames": [
+        "E_Dea_Nurgling_A_0.png"
+      ],
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "bName": "Nurgling",
+      "bDesc": "PLACEHOLDER",
+      "bPlaces": [
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
+      ],
+      "bIndex": 0,
+      "bInclude": false,
+      "bHighlight": false,
+      "passThroughWalls": true,
+      "skills": [
+        16
+      ],
+      "silos": [
+        "WH_40K"
+      ],
+      "damageTypeResistances": {
+        "POISON": 1
+      },
+      "statusEffectResistances": {
+        "POISONED": 1
+      },
+      "factionKeywords": [
+        "DEATH_GUARD",
+        "LEGIONES_DAEMONICA",
+        "CHAOS",
+        "MAGGOTKIN_OF_NURGLE"
+      ],
+      "keywords": [
+        "NURGLE",
+        "SWARM",
+        "BATTLELINE",
+        "DAEMON"
+      ]
+    }
+  ],
+  "WS_40K_DEA_NURGLING_SASSY_MINIBOSS": [
+    {
+      "level": 1,
+      "maxHp": 7,
+      "speed": 450,
+      "power": 2,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 2,
+      "xp": 5,
+      "res_Defang": 1,
+      "textureName": "40K_Enemies_Dea",
+      "materialType": "Wilson_EnemyOutline",
+      "customMaterialProps": {
+        "outline": {
+          "type": "MiniBoss",
+          "alpha": 1,
+          "width": 1
+        }
+      },
       "end": 17,
       "frameNames": [
         "E_Dea_Nurgling_A_0.png"
@@ -8030,7 +8319,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0.05,
+      "xp": 0.25,
       "res_Defang": 1,
       "textureName": "40K_Enemies_Dea",
       "end": 17,
@@ -8083,7 +8372,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0.1,
+      "xp": 0.25,
       "res_Defang": 1,
       "textureName": "40K_Enemies_Dea",
       "end": 17,
@@ -8192,7 +8481,7 @@
   "WS_40K_DEA_MYPHITIC_BLIGHT_HAULER": [
     {
       "level": 7,
-      "maxHp": 100,
+      "maxHp": 50,
       "speed": 140,
       "power": 15,
       "fireDelay": 2500,
@@ -8263,7 +8552,7 @@
   "WS_40K_DEA_MYPHITIC_BLIGHT_HAULER_MISSILE_FRAG": [
     {
       "level": 1,
-      "maxHp": 10,
+      "maxHp": 8,
       "speed": 400,
       "power": 20,
       "passThroughWalls": true,
@@ -8272,7 +8561,8 @@
       "xp": 0,
       "idleFrameCount": 1,
       "frameNames": [
-        "VFX_MyphiticBlighthauler_Attack_FragMissile.png" // Doesn't need _0 or _i0X
+        "VFX_MyphiticBlighthauler_Attack_FragMissile.png"
+        // Doesn't need _0 or _i0X
       ],
       "end": 0,
       "textureName": "40K_Enemies_VFX",
@@ -8294,7 +8584,7 @@
   "WS_40K_DEA_MYPHITIC_BLIGHT_HAULER_IS_NORMAL": [
     {
       "level": 7,
-      "maxHp": 60,
+      "maxHp": 40,
       "speed": 140,
       "power": 15,
       "fireDelay": 2500,
@@ -8360,7 +8650,7 @@
   "WS_40K_DEA_MYPHITIC_BLIGHT_HAULER_IS_BOSS": [
     {
       "level": 7,
-      "maxHp": 250,
+      "maxHp": 125,
       "speed": 175,
       "power": 15,
       "fireDelay": 2500,
@@ -8423,6 +8713,7 @@
       ]
     }
   ],
+
   "WS_40K_DEA_BOSS_MORTARION": [
     {
       "placeholder": true,
@@ -8490,9 +8781,13 @@
         "DAEMON",
         "PRIMARCH",
         "MORTARION"
+      ],
+      "bPlaces": [
+        "WS_40K_THE_WARP"
       ]
     }
   ],
+
   "WS_40K_DEA_GREAT_UNCLEAN_ONE": [
     {
       "level": 100,
@@ -8552,6 +8847,9 @@
         20,
         22
       ],
+      "extremisCountermeasures": [
+        "WS_40K_WEAPON_OF_THE_MATRIARCH"
+      ],
       "silos": [
         "WH_40K"
       ],
@@ -8560,10 +8858,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_MIASMIC_MALIGNIFIER": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 12,
       "speed": 0,
       "power": 6,
       "skills": [
@@ -8612,7 +8911,7 @@
   "WS_40K_DEA_MIASMIC_MALIGNIFIER_BOSS": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 14,
       "speed": 0,
       "power": 6,
       "skills": [
@@ -8663,10 +8962,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_PLAGUE_DRONE": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 16,
       "speed": 240,
       "power": 3,
       "knockback": 1,
@@ -8681,6 +8981,11 @@
       "erraticChangeTimeMin": 0.2,
       "erraticChangeTimeMax": 0.3,
       "erraticOffsetSpeedMultiplier": 1.33,
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
+      },
       "damageType": "POISON",
       "damageTypeResistances": {
         "POISON": 0.5
@@ -8732,7 +9037,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_BOSS": [
     {
       "level": 2,
-      "maxHp": 50,
+      "maxHp": 30,
       "speed": 240,
       "power": 7,
       "knockback": 1,
@@ -8752,6 +9057,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "materialType": "Wilson_EnemyOutline",
@@ -8798,7 +9108,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_IS_BOSS_SLOW": [
     {
       "level": 2,
-      "maxHp": 20,
+      "maxHp": 17,
       "speed": 240,
       "power": 7,
       "knockback": 1,
@@ -8818,6 +9128,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "materialType": "Wilson_EnemyOutline",
@@ -8864,7 +9179,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_IS_BOSS_FAST": [
     {
       "level": 2,
-      "maxHp": 20,
+      "maxHp": 15,
       "speed": 240,
       "power": 7,
       "knockback": 1,
@@ -8884,6 +9199,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "materialType": "Wilson_EnemyOutline",
@@ -8930,7 +9250,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_WARP": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 13,
       "speed": 240,
       "power": 3,
       "knockback": 1,
@@ -8951,6 +9271,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "frameNames": [
@@ -9015,6 +9340,11 @@
       "statusEffectResistances": {
         "POISONED": 1
       },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
+      },
       "textureName": "40K_Enemies_Dea",
       "materialType": "Wilson_EnemyOutline",
       "customMaterialProps": {
@@ -9065,7 +9395,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_IS_EARLY": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 12,
       "speed": 240,
       "power": 3,
       "knockback": 1,
@@ -9086,6 +9416,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "frameNames": [
@@ -9129,7 +9464,7 @@
   "WS_40K_DEA_PLAGUE_DRONE_IS_LATE": [
     {
       "level": 2,
-      "maxHp": 45,
+      "maxHp": 35,
       "speed": 240,
       "power": 3,
       "knockback": 1,
@@ -9150,6 +9485,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "frameNames": [
@@ -9190,16 +9530,17 @@
       ]
     }
   ],
+
   "WS_40K_DEA_HELBRUTE": [
     {
-      "level": 99,
-      "maxHp": 3000,
+      "level": 2,
+      "maxHp": 500,
       "speed": 180,
       "power": 50,
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 5,
       "skills": [
         21
       ],
@@ -9233,12 +9574,13 @@
       "bName": "Helbrute",
       "bDesc": "Helbrute (TBC)",
       "bPlaces": [
-        "WS_40K_GALLOWDARK"
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
       ],
       "bIndex": 0,
       "bInclude": true,
       "bHighlight": false,
-      "bVariants":[
+      "bVariants": [
         "WS_40K_DEA_HELBRUTE_ARCANA",
         "WS_40K_DEA_HELBRUTE_IS",
         "WS_40K_DEA_HELBRUTE_IS_BOSS"
@@ -9260,14 +9602,14 @@
   ],
   "WS_40K_DEA_HELBRUTE_ARCANA": [
     {
-      "level": 99,
-      "maxHp": 3000,
+      "level": 2,
+      "maxHp": 500,
       "speed": 180,
       "power": 50,
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 5,
       "skills": [
         21
       ],
@@ -9323,14 +9665,14 @@
   ],
   "WS_40K_DEA_HELBRUTE_IS": [
     {
-      "level": 99,
-      "maxHp": 150,
+      "level": 2,
+      "maxHp": 50,
       "speed": 180,
       "power": 50,
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 5,
       "skills": [
         0,
         21
@@ -9387,14 +9729,14 @@
   ],
   "WS_40K_DEA_HELBRUTE_IS_BOSS": [
     {
-      "level": 99,
-      "maxHp": 200,
+      "level": 2,
+      "maxHp": 500,
       "speed": 180,
       "power": 50,
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 5,
       "skills": [
         0,
         21
@@ -9449,10 +9791,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR": [
     {
       "level": 2,
-      "maxHp": 30,
+      "maxHp": 20,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9475,7 +9818,8 @@
       "bName": "Blightlord Terminator",
       "bDesc": "Blightlord Terminator (TBC)",
       "bPlaces": [
-        "WS_40K_GALLOWDARK"
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
       ],
       "bVariants": [
         "WS_40K_DEA_BLIGHTLORD_TERMINATOR_BOSS",
@@ -9512,7 +9856,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_BOSS": [
     {
       "level": 2,
-      "maxHp": 70,
+      "maxHp": 40,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9570,7 +9914,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_IS_BOSS": [
     {
       "level": 2,
-      "maxHp": 250,
+      "maxHp": 100,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9628,7 +9972,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_WARP": [
     {
       "level": 2,
-      "maxHp": 30,
+      "maxHp": 20,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9680,7 +10024,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_ARCANA": [
     {
       "level": 2,
-      "maxHp": 500,
+      "maxHp": 50,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9737,7 +10081,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_IS_EARLY": [
     {
       "level": 2,
-      "maxHp": 150,
+      "maxHp": 60,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9789,7 +10133,7 @@
   "WS_40K_DEA_BLIGHTLORD_TERMINATOR_IS_LATE": [
     {
       "level": 2,
-      "maxHp": 300,
+      "maxHp": 100,
       "speed": 140,
       "power": 15,
       "knockback": 0,
@@ -9838,10 +10182,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_TYPHUS": [
     {
-      "level": 99,
-      "maxHp": 150,
+      "level": 2,
+      "maxHp": 70,
       "speed": 190,
       "power": 10,
       "knockback": 0.8,
@@ -9866,10 +10211,10 @@
       "bName": "Typhus",
       "bDesc": "Typhus (TBC)",
       "bPlaces": [
-        "WS_40K_GALLOWDARK"
+        "WS_40K_GALLOWDARK",
+        "WS_40K_IMPERIAL_SHIPYARD"
       ],
-      "bVariants":
-      [
+      "bVariants": [
         "WS_40K_DEA_TYPHUS_IS_BOSS"
       ],
       "bIndex": 0,
@@ -9881,7 +10226,7 @@
         22
       ],
       "damageTypeResistances": {
-        "INSTANT_KILL": 0.5,
+        "INSTANT_KILL": 1,
         "POISON": 0.5
       },
       "statusEffectResistances": {
@@ -9907,8 +10252,8 @@
   ],
   "WS_40K_DEA_TYPHUS_IS_BOSS": [
     {
-      "level": 99,
-      "maxHp": 5000,
+      "level": 2,
+      "maxHp": 250,
       "speed": 190,
       "power": 10,
       "knockback": 0.8,
@@ -9944,7 +10289,7 @@
         22
       ],
       "damageTypeResistances": {
-        "INSTANT_KILL": 0.5,
+        "INSTANT_KILL": 1,
         "POISON": 0.5
       },
       "statusEffectResistances": {
@@ -9968,10 +10313,11 @@
       ]
     }
   ],
+
   "WS_40K_DEA_PLAGUE_DRONE_SWARM": [
     {
       "level": 2,
-      "maxHp": 15,
+      "maxHp": 12,
       "speed": 800,
       "power": 3,
       "knockback": 1,
@@ -9988,6 +10334,11 @@
       },
       "statusEffectResistances": {
         "POISONED": 1
+      },
+      "colliderOverride": {
+        "radius": 0.225,
+        "offsetX": 35,
+        "offsetY": 47.5
       },
       "textureName": "40K_Enemies_Dea",
       "frameNames": [
@@ -10023,8 +10374,9 @@
     }
   ],
 
+  // AOS
 
-
+  // Skaven (some initial ones here for Bestiary ordering)
   "WS_AOS_SKA_ACOLYTE_GLOBADIER": [
     {
       "level": 1,
@@ -10053,20 +10405,20 @@
         "E_Ska_AcolyteGlobadier_A_0.png"
       ],
       "bPlaces": [
+        "WS_AOS_GREAT_PARCH",
         "WS_AOS_UNDER_EMPIRE",
         "WS_AOS_HAMMERHAL"
       ],
       "bInclude": true,
       "bHighlight": false,
       "bVariants": [
-       "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_10PLUS",
-       "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS",  
-       "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_10PLUS",
-       "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_15PLUS",
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_10PLUS",
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS",
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_10PLUS",
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_15PLUS",
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_20PLUS",
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_BOSS",
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_HH_15PLUS"
-
       ],
       "skills": [
         10
@@ -10157,9 +10509,9 @@
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -10194,6 +10546,7 @@
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
       "bPlaces": [
         "WS_AOS_GREAT_PARCH",
+        "WS_AOS_SKRAPPA_SPILL",
         "WS_AOS_UNDER_EMPIRE",
         "WS_AOS_HAMMERHAL"
       ],
@@ -10278,8 +10631,7 @@
         "WS_AOS_SKA_CLANRAT_HH_15PLUS_C",
         "WS_AOS_SKA_CLANRAT_HH_15PLUS_D",
         "WS_AOS_SKA_CLANRAT_HH_15PLUS_MIX",
-        "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX"  
-
+        "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX"
       ],
       "skills": [
         10
@@ -10417,7 +10769,7 @@
       "idleFrameCount": 6,
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
-       "statusEffectResistances": {
+      "statusEffectResistances": {
         "SLOWED": 1,
         "DISARMED": 1
       },
@@ -10620,7 +10972,10 @@
       "bHighlight": false,
       "bInclude": true,
       "skills": [
-          0
+        0
+      ],
+      "extremisCountermeasures": [
+        "WS_AOS_ANTI_WIZARD_FLINTLOCK"
       ],
       "silos": [
         "WH_AOS"
@@ -10754,7 +11109,6 @@
         "WS_AOS_SKA_RATTLING_GUN_TURRET",
         "WS_AOS_SKA_RATTLING_GUN_UE",
         "WS_AOS_SKA_RATTLING_GUN_GP"
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE",
@@ -10908,9 +11262,9 @@
         "WS_AOS_SKA_PLAGUEFURNACE_HH"
       ],
       "bPlaces": [
-          "WS_AOS_GREAT_PARCH",
-          "WS_AOS_UNDER_EMPIRE",
-          "WS_AOS_HAMMERHAL"
+        "WS_AOS_GREAT_PARCH",
+        "WS_AOS_UNDER_EMPIRE",
+        "WS_AOS_HAMMERHAL"
       ],
       "factionKeywords": [
         "SKAVEN"
@@ -11031,8 +11385,6 @@
     }
   ],
 
-
-
   "WS_AOS_SKA_VERMINTIDE_GP_START": [
     {
       "placeholder": true,
@@ -11074,7 +11426,7 @@
       "level": 1,
       "maxHp": 0.1,
       "speed": 350,
-      "power":5,
+      "power": 5,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -11113,7 +11465,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "skills": [
@@ -11183,7 +11535,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "skills": [
@@ -11253,7 +11605,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "skills": [
@@ -11323,10 +11675,10 @@
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
-      "passThroughWalls":true,
+      "passThroughWalls": true,
       "skills": [
         10,
         1
@@ -11360,10 +11712,10 @@
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
-      "passThroughWalls":true,
+      "passThroughWalls": true,
       "skills": [
         10,
         1
@@ -11387,7 +11739,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_GP_D_BOSS": [
     {
       "level": 1,
@@ -11501,7 +11852,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -11552,7 +11902,7 @@
   "WS_AOS_SKA_CLANRAT_GP_C": [
     {
       "level": 1,
-      "maxHp":2.2,
+      "maxHp": 2.2,
       "speed": 120,
       "power": 6,
       "knockback": 1,
@@ -11638,7 +11988,6 @@
         "E_Ska_Clanrat_B_0.png",
         "E_Ska_Clanrat_C_0.png",
         "E_Ska_Clanrat_D_0.png"
-
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -11648,7 +11997,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -11661,7 +12009,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_GP": [
     {
       "level": 1,
@@ -11669,7 +12016,7 @@
       "speed": 120,
       "power": 4,
       "knockback": 1,
-      "maxKnockback":2,
+      "maxKnockback": 2,
       "deathKB": 2,
       "xp": 1.3,
       "idleFrameCount": 4,
@@ -11685,7 +12032,6 @@
         "WS_AOS_GREAT_PARCH"
       ],
       "bVariants": [
-
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -11809,7 +12155,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_GP_5PLUS_FAST_B": [
     {
       "level": 1,
@@ -11845,7 +12190,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_GREYSEER_GP": [
     {
       "level": 1,
@@ -11880,9 +12224,8 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-          "WS_AOS_SKA_GREYSEER_GP",
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
-
+        "WS_AOS_SKA_GREYSEER_GP",
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "skills": [
         10
@@ -11932,9 +12275,8 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-          "WS_AOS_SKA_GREYSEER_GP",
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
-
+        "WS_AOS_SKA_GREYSEER_GP",
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "skills": [
         10
@@ -11992,9 +12334,8 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-          "WS_AOS_SKA_GREYSEER_GP",
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
-
+        "WS_AOS_SKA_GREYSEER_GP",
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "skills": [
         10
@@ -12010,14 +12351,12 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX": [
     {
       "level": 1,
       "maxHp": 3,
       "speed": 140,
-      "power":7,
+      "power": 7,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -12052,7 +12391,7 @@
       "level": 1,
       "maxHp": 3,
       "speed": 140,
-      "power":7,
+      "power": 7,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -12122,7 +12461,7 @@
       "level": 1,
       "maxHp": 3,
       "speed": 120,
-      "power":7,
+      "power": 7,
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
@@ -12187,7 +12526,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_GP_ARCANA": [
     {
       "level": 1,
@@ -12232,7 +12570,6 @@
       ]
     }
   ],
- 
   "WS_AOS_SKA_CLANRAT_GP_10PLUS_A": [
     {
       "level": 1,
@@ -12373,7 +12710,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATTLING_GUN_GP": [
     {
       "placeholder": true,
@@ -12417,7 +12753,6 @@
       }
     }
   ],
-
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS": [
     {
       "level": 1,
@@ -12515,11 +12850,8 @@
       "placeholder": true
     }
   ],
-
-
-
   "WS_AOS_SKA_STORMVERMIN_GP_CHARGE": [
-     {
+    {
       "level": 1,
       "maxHp": 15,
       "speed": 370,
@@ -12551,9 +12883,8 @@
       "factionKeywords": [
         "SKAVEN"
       ]
-  }
+    }
   ],
-
   "WS_AOS_SKA_WARLOCKENGINEER_GP": [
     {
       "level": 1,
@@ -12697,7 +13028,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -12773,7 +13104,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -12849,7 +13180,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -12923,7 +13254,7 @@
       "knockback": 1.5,
       "maxKnockback": 2.5,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "passThroughWalls": true,
@@ -13036,7 +13367,7 @@
       "knockback": 1.5,
       "maxKnockback": 2.5,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "passThroughWalls": true,
@@ -13063,8 +13394,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_PLAGUEFURNACE_GP": [
     {
       "placeholder": true,
@@ -13073,7 +13402,7 @@
       "speed": 120,
       "power": 20,
       "skills": [
-          0,
+        0,
         10
       ],
       "res_Rosary": 0.75,
@@ -13096,7 +13425,7 @@
         },
         "tintFillAlphaMult": 0.5
       },
-     "statusEffectResistances": {
+      "statusEffectResistances": {
         "SLOWED": 1,
         "DISARMED": 1
       },
@@ -13113,7 +13442,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_GP_15PLUS_A": [
     {
       "level": 1,
@@ -13220,7 +13548,7 @@
     }
   ],
   "WS_AOS_SKA_CLANRAT_GP_15PLUS_D": [
-     {
+    {
       "level": 1,
       "maxHp": 10,
       "speed": 180,
@@ -13290,7 +13618,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLAWLORD_BOSS_GP_PLUS": [
     {
       "placeholder": true,
@@ -13339,7 +13666,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_BELLOFDOOM_GP_BOSS": [
     {
       "level": 5,
@@ -13364,7 +13690,7 @@
           "alpha": 1,
           "width": 1
         }
-       },
+      },
       "frameNames": [
         "E_SKA_BellOfDoom_0.png"
       ],
@@ -13376,15 +13702,14 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -13431,9 +13756,9 @@
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -13485,7 +13810,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_VERMINTIDE_GP_15PLUS": [
     {
       "placeholder": true,
@@ -13653,7 +13977,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_GP_20PLUS": [
     {
       "level": 1,
@@ -13724,9 +14047,8 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-          "WS_AOS_SKA_GREYSEER_GP",
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
-
+        "WS_AOS_SKA_GREYSEER_GP",
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "skills": [
         10
@@ -13742,7 +14064,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATOGOR_GP": [
     {
       "level": 6,
@@ -13784,58 +14105,55 @@
     }
   ],
   "WS_AOS_SKA_RATOGOR_GP_BOSS": [
-   {
-    "level": 6,
-    "maxHp": 20,
-    "speed": 110,
-    "power": 25,
-    "knockback": 0,
-    "maxKnockback": 1,
-    "deathKB": 0,
-    "killedAmount": 0,
-    "xp": 15,
-    "idleFrameCount": 6,
-    "textureName": "AOS_Enemies_Ska",
-    "end": 17,
-    "materialType": "Wilson_EnemyOutline",
-    "customMaterialProps": {
-      "outline": {
-        "type": "MiniBoss",
-        "alpha": 1,
-        "width": 1
-      }
-    },
-    "frameNames": [
-      "E_Ska_RatOgor_0.png"
-    ],
-    "bName": "Rat Ogor",
-    "bDesc": "A Rat Ogor is a massive, hulking Skaven mutant monstrosity that represents the very pinnacle of Clan Moulder ingenuity, a lethal killing-machine beast that combines the inhumane reflexes of a Skaven with the brawn and size of an Ogor.",
-    "bPlaces": [
-      "WS_AOS_GREAT_PARCH"
-    ],
-    "statusEffectResistances": {
+    {
+      "level": 6,
+      "maxHp": 20,
+      "speed": 110,
+      "power": 25,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 0,
+      "killedAmount": 0,
+      "xp": 15,
+      "idleFrameCount": 6,
+      "textureName": "AOS_Enemies_Ska",
+      "end": 17,
+      "materialType": "Wilson_EnemyOutline",
+      "customMaterialProps": {
+        "outline": {
+          "type": "MiniBoss",
+          "alpha": 1,
+          "width": 1
+        }
+      },
+      "frameNames": [
+        "E_Ska_RatOgor_0.png"
+      ],
+      "bName": "Rat Ogor",
+      "bDesc": "A Rat Ogor is a massive, hulking Skaven mutant monstrosity that represents the very pinnacle of Clan Moulder ingenuity, a lethal killing-machine beast that combines the inhumane reflexes of a Skaven with the brawn and size of an Ogor.",
+      "bPlaces": [
+        "WS_AOS_GREAT_PARCH"
+      ],
+      "statusEffectResistances": {
         "SLOWED": 1,
         "DISARMED": 1
       },
-    "bInclude": false,
-    "bHighlight": false,
-    "skills": [
-      0,
-      7,
-      10
-    ],
-    "silos": [
-      "WH_AOS"
-    ],
-    "factionKeywords": [
-      "SKAVEN"
-    ]
-   }
+      "bInclude": false,
+      "bHighlight": false,
+      "skills": [
+        0,
+        7,
+        10
+      ],
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "SKAVEN"
+      ]
+    }
   ],
-
-
-
- "WS_AOS_SKA_CLANRAT_GP_PATROL": [
+  "WS_AOS_SKA_CLANRAT_GP_PATROL": [
     {
       "level": 1,
       "maxHp": 1.2,
@@ -13868,7 +14186,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -13927,9 +14244,6 @@
     }
   ],
 
-
-
-
   "WS_AOS_SKA_CLANRAT_UE_START_A": [
     {
       "level": 1,
@@ -13956,7 +14270,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -14101,7 +14414,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "frameNames": [
         "E_RatSwarm_A_0.png"
@@ -14118,7 +14430,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_BELLOFDOOM_UE_VWEAK": [
     {
       "level": 2,
@@ -14150,9 +14461,9 @@
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -14166,7 +14477,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE_BOSS": [
     {
       "level": 1,
@@ -14210,7 +14520,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_BELLOFDOOM_UE_WEAK": [
     {
       "level": 2,
@@ -14242,9 +14551,9 @@
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -14258,7 +14567,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_UE_A": [
     {
       "level": 1,
@@ -14373,7 +14681,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -14454,8 +14762,6 @@
         "E_Ska_Clanrat_0.png",
         "E_Ska_Clanrat_B_0.png",
         "E_Ska_Clanrat_C_0.png"
-
-
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -14475,7 +14781,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE": [
     {
       "level": 1,
@@ -14572,7 +14877,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE"
@@ -14615,7 +14919,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE"
@@ -14633,7 +14936,6 @@
       }
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE_5PLUS": [
     {
       "level": 1,
@@ -14670,7 +14972,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_BOSS": [
     {
       "level": 1,
@@ -14724,7 +15025,6 @@
       "placeholder": true
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_UE_5PLUS_A": [
     {
       "level": 1,
@@ -14869,7 +15169,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE_ARCANA": [
     {
       "level": 1,
@@ -14914,7 +15213,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE_10PLUS": [
     {
       "level": 1,
@@ -14951,8 +15249,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_CLANRAT_UE_10PLUS_A": [
     {
       "level": 1,
@@ -15057,7 +15353,7 @@
         "SKAVEN"
       ]
     }
-  ], 
+  ],
   "WS_AOS_SKA_CLANRAT_UE_10PLUS_D": [
     {
       "level": 1,
@@ -15132,8 +15428,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_BELLOFDOOM_UE_MIDWEAK": [
     {
       "level": 2,
@@ -15165,9 +15459,9 @@
         9
       ],
       "colliderOverride": {
-        "radius": 0.4,
-        "offsetX": 9.200001,
-        "offsetY": 35
+        "radius": 0.2,
+        "offsetX": 48.5,
+        "offsetY": 86.9
       },
       "projectileOriginOffset": {
         "x": -9,
@@ -15181,7 +15475,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_10PLUS": [
     {
       "level": 1,
@@ -15226,7 +15519,6 @@
       "placeholder": true
     }
   ],
-
   "WS_AOS_SKA_RATOGOR_UE_BOSS": [
     {
       "level": 6,
@@ -15289,7 +15581,7 @@
       "passThroughWalls": true,
       "idleFrameCount": 6,
       "textureName": "AOS_Enemies_Ska",
-    "statusEffectResistances": {
+      "statusEffectResistances": {
         "SLOWED": 1,
         "DISARMED": 1
       },
@@ -15322,8 +15614,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_CLANRAT_UE_15PLUS_A": [
     {
       "level": 1,
@@ -15502,9 +15792,6 @@
       ]
     }
   ],
-
-
-
   "WS_AOS_SKA_STORMVERMIN_UE_15PLUS": [
     {
       "level": 1,
@@ -15540,7 +15827,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_15PLUS": [
     {
       "level": 1,
@@ -15585,7 +15871,6 @@
       "placeholder": true
     }
   ],
-
   "WS_AOS_SKA_PLAGUEFURNACE_UE": [
     {
       "placeholder": true,
@@ -15629,15 +15914,14 @@
         "WS_AOS_SKA_PLAGUEFURNACE_GP"
       ],
       "bPlaces": [
-          "WS_AOS_GREAT_PARCH",
-          "WS_AOS_UNDER_EMPIRE"
+        "WS_AOS_GREAT_PARCH",
+        "WS_AOS_UNDER_EMPIRE"
       ],
       "factionKeywords": [
         "SKAVEN"
       ]
     }
   ],
-
   "WS_AOS_SKA_CLAWLORD_UE_BOSS": [
     {
       "placeholder": true,
@@ -15733,7 +16017,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_UE_20PLUS": [
     {
       "level": 1,
@@ -15807,7 +16090,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATOGOR_UE_20PLUS": [
     {
       "level": 6,
@@ -15905,8 +16187,7 @@
       ]
     }
   ],
-
- "WS_AOS_SKA_CLAWLORD_UE_PATROL": [
+  "WS_AOS_SKA_CLAWLORD_UE_PATROL": [
     {
       "placeholder": true,
       "level": 15,
@@ -15939,7 +16220,6 @@
       "frameNames": [
         "E_Ska_Clawlord_A_0.png"
       ],
-      "passThroughWalls": true,
       "bName": "Clawlord",
       "bInclude": false,
       "bHighlight": false,
@@ -15958,11 +16238,6 @@
     }
   ],
 
-
-
-
-
-  
   "WS_AOS_SKA_VERMINTIDE_HH_FIXED": [
     {
       "placeholder": true,
@@ -15983,6 +16258,7 @@
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
+      "passThroughWalls": true,
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
@@ -16021,6 +16297,7 @@
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
+      "passThroughWalls": true,
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
@@ -16040,7 +16317,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_HH_A": [
     {
       "level": 1,
@@ -16067,7 +16343,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16079,7 +16354,7 @@
         "SKAVEN"
       ]
     }
-   ],
+  ],
   "WS_AOS_SKA_CLANRAT_HH_B": [
     {
       "level": 1,
@@ -16106,7 +16381,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16118,8 +16392,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_C": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_C": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16134,7 +16408,7 @@
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_C_0.png"
+        "E_Ska_Clanrat_C_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16145,7 +16419,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16157,8 +16430,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_D": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_D": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16173,7 +16446,7 @@
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_D_0.png"
+        "E_Ska_Clanrat_D_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16184,7 +16457,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16196,8 +16468,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_MIX": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_MIX": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16226,7 +16498,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16238,8 +16509,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_A_NOXP": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_A_NOXP": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16248,7 +16519,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -16265,7 +16536,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16277,8 +16547,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_B_NOXP": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_B_NOXP": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16287,7 +16557,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -16304,7 +16574,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16316,8 +16585,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_C_NOXP": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_C_NOXP": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16326,13 +16595,13 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_C_0.png"
+        "E_Ska_Clanrat_C_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16343,7 +16612,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16355,8 +16623,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_D_NOXP": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_D_NOXP": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16365,13 +16633,13 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_D_0.png"
+        "E_Ska_Clanrat_D_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16382,7 +16650,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16394,8 +16661,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_MIX_NOXP": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_MIX_NOXP": [
     {
       "level": 1,
       "maxHp": 1.5,
@@ -16404,7 +16671,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Ska",
@@ -16424,7 +16691,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16436,10 +16702,7 @@
         "SKAVEN"
       ]
     }
-   ],
-
-
-
+  ],
   "WS_AOS_SKA_GREYSEER_HH_BOSS": [
     {
       "level": 1,
@@ -16482,9 +16745,8 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-          "WS_AOS_SKA_GREYSEER_GP",
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
-
+        "WS_AOS_SKA_GREYSEER_GP",
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "skills": [
         10
@@ -16500,7 +16762,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_HH_MIX_MEDUSA": [
     {
       "level": 1,
@@ -16531,7 +16792,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16544,7 +16804,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_HH": [
     {
       "level": 1,
@@ -16646,7 +16905,7 @@
       "statusEffectResistances": {
         "SLOWED": 1,
         "DISARMED": 1,
-         "STUNNED": 1
+        "STUNNED": 1
       },
       "materialType": "Wilson_EnemyOutline",
       "customMaterialProps": {
@@ -16679,7 +16938,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_WARLOCKENGINEER_HH": [
     {
       "level": 1,
@@ -16727,7 +16985,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_HH_5PLUS_A": [
     {
       "level": 1,
@@ -16754,7 +17011,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16766,8 +17022,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_5PLUS_B": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_5PLUS_B": [
     {
       "level": 1,
       "maxHp": 6,
@@ -16793,7 +17049,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16805,8 +17060,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_5PLUS_C": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_5PLUS_C": [
     {
       "level": 1,
       "maxHp": 6,
@@ -16821,7 +17076,7 @@
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_C_0.png"
+        "E_Ska_Clanrat_C_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16832,7 +17087,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16844,8 +17098,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_5PLUS_D": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_5PLUS_D": [
     {
       "level": 1,
       "maxHp": 6,
@@ -16860,7 +17114,7 @@
       "textureName": "AOS_Enemies_Ska",
       "end": 17,
       "frameNames": [
-         "E_Ska_Clanrat_D_0.png"
+        "E_Ska_Clanrat_D_0.png"
       ],
       "bName": "Clanrat",
       "bDesc": "Clanrats form the vast overall bulk of Skaven military power, a large verminous horde of ratmen that go to war as basic and highly-expendable front-line infantry.",
@@ -16871,7 +17125,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16883,8 +17136,8 @@
         "SKAVEN"
       ]
     }
-   ],
-   "WS_AOS_SKA_CLANRAT_HH_5PLUS_MIX": [
+  ],
+  "WS_AOS_SKA_CLANRAT_HH_5PLUS_MIX": [
     {
       "level": 1,
       "maxHp": 6,
@@ -16913,7 +17166,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
- 
       ],
       "skills": [
         10
@@ -16926,7 +17178,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_HH_5PLUS": [
     {
       "level": 1,
@@ -16987,7 +17238,7 @@
           "alpha": 1,
           "width": 1
         }
-       },
+      },
       "frameNames": [
         "E_Ska_WarpsparkBattery_A_0.png"
       ],
@@ -16995,7 +17246,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE"
@@ -17013,8 +17263,6 @@
       }
     }
   ],
-
-
   "WS_AOS_SKA_RATOGOR_HH_CHARGE": [
     {
       "level": 6,
@@ -17155,8 +17403,6 @@
       ]
     }
   ],
-
-  
   "WS_AOS_SKA_CLANRAT_HH_10PLUS_A": [
     {
       "level": 1,
@@ -17261,7 +17507,7 @@
         "SKAVEN"
       ]
     }
-  ], 
+  ],
   "WS_AOS_SKA_CLANRAT_HH_10PLUS_D": [
     {
       "level": 1,
@@ -17335,7 +17581,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_STORMVERMIN_HH_10PLUS": [
     {
       "level": 1,
@@ -17371,7 +17616,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATOGOR_HH_10PLUS": [
     {
       "level": 6,
@@ -17418,9 +17662,6 @@
       ]
     }
   ],
-
-
-
   "WS_AOS_SKA_WARLOCKENGINEER_HH_10PLUS": [
     {
       "level": 1,
@@ -17468,7 +17709,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_HH_15PLUS_A": [
     {
       "level": 1,
@@ -17647,8 +17887,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_SKA_STORMVERMIN_HH_15PLUS": [
     {
       "level": 1,
@@ -17684,7 +17922,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATOGOR_HH_15PLUS": [
     {
       "level": 6,
@@ -17732,7 +17969,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_PLAGUEFURNACE_HH": [
     {
       "placeholder": true,
@@ -17776,15 +18012,14 @@
         "WS_AOS_SKA_PLAGUEFURNACE_GP"
       ],
       "bPlaces": [
-          "WS_AOS_GREAT_PARCH",
-          "WS_AOS_UNDER_EMPIRE"
+        "WS_AOS_GREAT_PARCH",
+        "WS_AOS_UNDER_EMPIRE"
       ],
       "factionKeywords": [
         "SKAVEN"
       ]
     }
   ],
-
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_HH_15PLUS": [
     {
       "level": 1,
@@ -17803,7 +18038,7 @@
       "fixedMovementRangeMin": 10000,
       "stopMovingWhenInFixedRange": false,
       "statusEffectResistances": {
-         "STASIS": 1
+        "STASIS": 1
       },
       "bulletType": "WS_AOS_SKA_ACOLYTE_GLOBADIER_GLOBE",
       "projectileOriginOffset": {
@@ -17834,7 +18069,6 @@
       "placeholder": true
     }
   ],
-
   "WS_AOS_SKA_CLAWLORD_HH_BOSS": [
     {
       "placeholder": true,
@@ -17887,7 +18121,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_RATTLING_GUN_HH_BOSS_PLUS": [
     {
       "placeholder": true,
@@ -17921,7 +18154,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE"
@@ -17964,7 +18196,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "bPlaces": [
         "WS_AOS_UNDER_EMPIRE"
@@ -17982,7 +18213,6 @@
       }
     }
   ],
-
   "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX": [
     {
       "level": 1,
@@ -18056,7 +18286,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_WARLOCKENGINEER_HH_20PLUS": [
     {
       "level": 1,
@@ -18236,7 +18465,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLAWLORD_HH_ARCANA": [
     {
       "placeholder": true,
@@ -18245,7 +18473,7 @@
       "speed": 260,
       "power": 15,
       "skills": [
-          0,
+        0,
         10
       ],
       "knockback": 1.5,
@@ -18295,7 +18523,6 @@
       ]
     }
   ],
-
   "WS_AOS_SKA_CLAWLORD_HH_PATROL": [
     {
       "placeholder": true,
@@ -18329,7 +18556,6 @@
       "frameNames": [
         "E_Ska_Clawlord_A_0.png"
       ],
-      "passThroughWalls": true,
       "bName": "Clawlord",
       "bInclude": false,
       "bHighlight": false,
@@ -18347,9 +18573,6 @@
       ]
     }
   ],
-
-
-
 
   "WS_AOS_SKA_CLANRAT_PLUS": [
     {
@@ -18376,7 +18599,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -18415,7 +18637,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -18461,7 +18682,6 @@
       "bInclude": false,
       "bHighlight": false,
       "bVariants": [
-
       ],
       "skills": [
         10
@@ -18692,6 +18912,7 @@
       ]
     }
   ],
+
   "WS_AOS_SKA_STORMVERMIN_BOSS": [
     {
       "level": 1,
@@ -18805,6 +19026,7 @@
       ]
     }
   ],
+
   "WS_AOS_SKA_GREYSEER_PLUS": [
     {
       "level": 1,
@@ -18907,6 +19129,7 @@
       ]
     }
   ],
+
   "WS_AOS_SKA_WARLOCKENGINEER_PLUS": [
     {
       "level": 1,
@@ -19123,6 +19346,7 @@
       ]
     }
   ],
+
   "WS_AOS_SKA_CLAWLORD_PLUS": [
     {
       "placeholder": true,
@@ -19345,6 +19569,7 @@
       }
     }
   ],
+
   "WS_AOS_SKA_VERMINTIDE_START": [
     {
       "placeholder": true,
@@ -19390,7 +19615,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "skills": [
@@ -19460,7 +19685,7 @@
       "knockback": 0,
       "maxKnockback": 0,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "passThroughWalls": true,
@@ -19497,7 +19722,7 @@
       "knockback": 1,
       "maxKnockback": 3,
       "deathKB": 2,
-      "xp": 0,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "res_Defang": 1,
       "skills": [
@@ -19771,6 +19996,7 @@
       ]
     }
   ],
+
   "WS_AOS_SKA_ACOLYTE_GLOBADIER_20PLUS": [
     {
       "level": 1,
@@ -19816,8 +20042,7 @@
     }
   ],
 
-
-
+  // Blades of Khorne
   "WS_AOS_BOK_BLOODCRUSHER_A1": [
     {
       "level": 1,
@@ -19852,19 +20077,18 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
-    "WS_AOS_BOK_BLOODCRUSHER_BS_A_SWARM",
-    "WS_AOS_BOK_BLOODCRUSHER_BS_A_BOSS",
-    "WS_AOS_BOK_BLOODCRUSHER_BS_A2",
-    "WS_AOS_BOK_BLOODCRUSHER_BS_A1",
-    "WS_AOS_BOK_BLOODLETTER_BS_A_ARCANA",
-    "WS_AOS_BOK_BLOODCRUSHER_BS_A_PATROL",
-    "WS_AOS_BOK_BLOODCRUSHER_HH_A2",
-    "WS_AOS_BOK_BLOODCRUSHER_HH_A_BOSS",
-    "WS_AOS_BOK_BLOODCRUSHER_HH_A1",
-    "WS_AOS_BOK_BLOODCRUSHER_HH_A4",
-    "WS_AOS_BOK_BLOODCRUSHER_HH_A3"
-        
+      "bVariants": [
+        "WS_AOS_BOK_BLOODCRUSHER_BS_A_SWARM",
+        "WS_AOS_BOK_BLOODCRUSHER_BS_A_BOSS",
+        "WS_AOS_BOK_BLOODCRUSHER_BS_A2",
+        "WS_AOS_BOK_BLOODCRUSHER_BS_A1",
+        "WS_AOS_BOK_BLOODLETTER_BS_A_ARCANA",
+        "WS_AOS_BOK_BLOODCRUSHER_BS_A_PATROL",
+        "WS_AOS_BOK_BLOODCRUSHER_HH_A2",
+        "WS_AOS_BOK_BLOODCRUSHER_HH_A_BOSS",
+        "WS_AOS_BOK_BLOODCRUSHER_HH_A1",
+        "WS_AOS_BOK_BLOODCRUSHER_HH_A4",
+        "WS_AOS_BOK_BLOODCRUSHER_HH_A3"
       ],
       "bInclude": true,
       "bHighlight": false,
@@ -19925,7 +20149,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
         "WS_AOS_BOK_BLOODLETTER_BS_A1",
         "WS_AOS_BOK_BLOODLETTER_BS_A2",
         "WS_AOS_BOK_BLOODLETTER_BS_A_SWARM",
@@ -19975,22 +20199,21 @@
       "bName": "Bloodreaver",
       "bDesc": "Bloodreaver (Early)",
       "bPlaces": [
-        "WS_AOS_BLOODWIND_SPOIL",
-        "WS_AOS_HAMMERHAL"
+        "WS_AOS_BLOODWIND_SPOIL"
       ],
       "bInclude": true,
       "bHighlight": false,
       "bVariants": [
-            "WS_AOS_BOK_BLOODREAVER_BS_A1",
-            "WS_AOS_BOK_BLOODREAVER_BS_A_BOSS",
-            "WS_AOS_BOK_BLOODREAVER_BS_A2",
-            "WS_AOS_BOK_BLOODREAVER_BS_A3",
-            "WS_AOS_BOK_BLOODREAVER_BS_A4",
-            "WS_AOS_BOK_BLOODREAVER_HH_A1",
-            "WS_AOS_BOK_BLOODREAVER_HH_A_BOSS",
-            "WS_AOS_BOK_BLOODREAVER_HH_A2",
-            "WS_AOS_BOK_BLOODREAVER_HH_A3",
-            "WS_AOS_BOK_BLOODREAVER_HH_A5"
+        "WS_AOS_BOK_BLOODREAVER_BS_A1",
+        "WS_AOS_BOK_BLOODREAVER_BS_A_BOSS",
+        "WS_AOS_BOK_BLOODREAVER_BS_A2",
+        "WS_AOS_BOK_BLOODREAVER_BS_A3",
+        "WS_AOS_BOK_BLOODREAVER_BS_A4",
+        "WS_AOS_BOK_BLOODREAVER_HH_A1",
+        "WS_AOS_BOK_BLOODREAVER_HH_A_BOSS",
+        "WS_AOS_BOK_BLOODREAVER_HH_A2",
+        "WS_AOS_BOK_BLOODREAVER_HH_A3",
+        "WS_AOS_BOK_BLOODREAVER_HH_A5"
       ],
       "silos": [
         "WH_AOS"
@@ -20031,8 +20254,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":
-      [
+      "bVariants": [
         "WS_AOS_BOK_BLOODSTOKER_BS_A_BOSS",
         "WS_AOS_BOK_BLOODSTOKER_BS_A1",
         "WS_AOS_BOK_BLOODSTOKER_HH_A_BOSS",
@@ -20148,10 +20370,9 @@
       "killedAmount": 0,
       "isProjectile": false,
       "faceDirectionOfTravel": false,
-      "bVariants":
-      [
-          "WS_AOS_BOK_FLAMINGSKULL_BS_A_SWARM",
-          "WS_AOS_BOK_FLAMINGSKULL_HH_A_SWARM"
+      "bVariants": [
+        "WS_AOS_BOK_FLAMINGSKULL_BS_A_SWARM",
+        "WS_AOS_BOK_FLAMINGSKULL_HH_A_SWARM"
       ],
       "silos": [
         "WH_AOS"
@@ -20250,7 +20471,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
         "WS_AOS_BOK_FLESHHOUND_BS_A_SWARM",
         "WS_AOS_BOK_FLESHHOUND_BS_A1",
         "WS_AOS_BOK_FLESHHOUND_BS_A_BOSS",
@@ -20307,9 +20528,9 @@
       ],
       "bInclude": true,
       "bHighlight": false,
-      "bVariants":[
-          "WS_AOS_BOK_KHORGORATH_BS",
-          "WS_AOS_BOK_KHORGORATH_HH"
+      "bVariants": [
+        "WS_AOS_BOK_KHORGORATH_BS",
+        "WS_AOS_BOK_KHORGORATH_HH"
       ],
       "damageTypeResistances": {
         "INSTANT_KILL": 0.75,
@@ -20389,7 +20610,7 @@
         "WS_AOS_HAMMERHAL"
       ],
       "bVariants": [
-       "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A_SWARM",
+        "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A_SWARM",
         "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A2",
         "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A1",
         "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A_BOSS",
@@ -20481,6 +20702,9 @@
         0,
         23
       ],
+      "extremisCountermeasures": [
+        "WS_AOS_USKAVAR_THE_SUNDERER"
+      ],
       "silos": [
         "WH_AOS"
       ],
@@ -20550,7 +20774,7 @@
       ],
       "bInclude": true,
       "bHighlight": false,
-            "bVariants": [
+      "bVariants": [
         "WS_AOS_BOK_SKULLCANNON_BS_BOSS",
         "WS_AOS_BOK_SKULLCANNON_BS",
         "WS_AOS_BOK_SKULLCANNON_HH_BOSS"
@@ -20600,11 +20824,11 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
-    "WS_AOS_BOK_SKULLGRINDER_BS_A_BOSS",
-    "WS_AOS_BOK_SKULLGRINDER_BS_A1",
-    "WS_AOS_BOK_SKULLGRINDER_HH_A_BOSS",
-    "WS_AOS_BOK_SKULLGRINDER_HH_A1"
+      "bVariants": [
+        "WS_AOS_BOK_SKULLGRINDER_BS_A_BOSS",
+        "WS_AOS_BOK_SKULLGRINDER_BS_A1",
+        "WS_AOS_BOK_SKULLGRINDER_HH_A_BOSS",
+        "WS_AOS_BOK_SKULLGRINDER_HH_A1"
       ],
       "bInclude": true,
       "bHighlight": false,
@@ -20666,12 +20890,11 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-    
       "doWiggle": false,
       "bInclude": true,
       "bHighlight": false,
       "passThroughWalls": true,
-       "bVariants":[
+      "bVariants": [
         "WS_AOS_BOK_WRATHAXE_BS_A1",
         "WS_AOS_BOK_WRATHAXE_BS_A2",
         "WS_AOS_BOK_WRATHAXE_HH_A_BOSS"
@@ -20696,9 +20919,6 @@
       }
     }
   ],
-
-
-
 
   "WS_AOS_BOK_BLOODREAVER_BS_A1": [
     {
@@ -20784,7 +21004,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLESHHOUND_BS_A_SWARM": [
     {
       "level": 1,
@@ -20836,7 +21055,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_BS_A1": [
     {
       "level": 1,
@@ -20871,7 +21089,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -20886,7 +21104,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLAMINGSKULL_BS_A_SWARM": [
     {
       "level": 1,
@@ -20942,7 +21159,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLESHHOUND_BS_A1": [
     {
       "level": 1,
@@ -20977,7 +21193,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -20989,7 +21205,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_WRATHAXE_BS_A1": [
     {
       "level": 1,
@@ -21033,13 +21248,11 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-    
       "doWiggle": false,
       "bInclude": false,
       "bHighlight": false,
       "passThroughWalls": true,
-       "bVariants":[
-      
+      "bVariants": [
       ],
       "silos": [
         "WH_AOS"
@@ -21061,7 +21274,6 @@
       }
     }
   ],
-
   "WS_AOS_BOK_FLESHHOUND_BS_A_BOSS": [
     {
       "level": 1,
@@ -21132,6 +21344,7 @@
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Bok",
       "end": 17,
+      "passThroughWalls": true,
       "frameNames": [
         "E_Bok_Bloodcrusher_A_0.png"
       ],
@@ -21177,7 +21390,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_BS_A2": [
     {
       "level": 1,
@@ -21338,7 +21550,7 @@
       ]
     }
   ],
-"WS_AOS_BOK_BLOODCRUSHER_BS_A_PATROL": [
+  "WS_AOS_BOK_BLOODCRUSHER_BS_A_PATROL": [
     {
       "level": 1,
       "maxHp": 8.5,
@@ -21406,7 +21618,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODREAVER_BS_A2": [
     {
       "level": 1,
@@ -21443,7 +21654,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODSTOKER_BS_A_BOSS": [
     {
       "level": 1,
@@ -21504,7 +21714,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_BS_A_SWARM": [
     {
       "level": 1,
@@ -21517,6 +21726,7 @@
       "xp": 2,
       "idleFrameCount": 4,
       "killedAmount": 0,
+      "passThroughWalls": true,
       "textureName": "AOS_Enemies_Bok",
       "end": 17,
       "frameNames": [
@@ -21586,8 +21796,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":
-      [
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -21663,7 +21872,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_SKULLGRINDER_BS_A_BOSS": [
     {
       "level": 1,
@@ -21723,7 +21931,6 @@
       ]
     }
   ],
-  
   "WS_AOS_BOK_BLOODCRUSHER_BS_A1": [
     {
       "level": 1,
@@ -21758,7 +21965,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -21844,7 +22051,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_WRATHAXE_BS_A2": [
     {
       "level": 1,
@@ -21993,7 +22199,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -22130,7 +22336,6 @@
         "WS_AOS_HAMMERHAL"
       ],
       "bVariants": [
-        
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -22244,6 +22449,7 @@
       "xp": 2.75,
       "idleFrameCount": 4,
       "killedAmount": 0,
+      "passThroughWalls": true,
       "textureName": "AOS_Enemies_Bok",
       "end": 17,
       "frameNames": [
@@ -22322,7 +22528,6 @@
         "WS_AOS_HAMMERHAL"
       ],
       "bVariants": [
-       
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -22847,8 +23052,7 @@
       ],
       "bInclude": false,
       "bHighlight": false,
-            "bVariants": [
-        
+      "bVariants": [
       ],
       "silos": [
         "WH_AOS"
@@ -22865,19 +23069,6 @@
     }
   ],
 
-
-
-
-
-
-
-
-
-
-
-
-
-  
   "WS_AOS_BOK_BLOODREAVER_HH_A1": [
     {
       "level": 1,
@@ -22915,7 +23106,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODREAVER_HH_A_BOSS": [
     {
       "level": 1,
@@ -22963,7 +23153,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_HH_A1": [
     {
       "level": 1,
@@ -22998,7 +23187,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -23013,7 +23202,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODREAVER_HH_A2": [
     {
       "level": 1,
@@ -23050,7 +23238,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLESHHOUND_HH_A1": [
     {
       "level": 1,
@@ -23085,7 +23272,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -23131,7 +23318,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -23143,7 +23330,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODSTOKER_HH_A_BOSS": [
     {
       "level": 1,
@@ -23204,7 +23390,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_HH_A2": [
     {
       "level": 1,
@@ -23252,7 +23437,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODCRUSHER_HH_A2": [
     {
       "level": 1,
@@ -23309,8 +23493,7 @@
       ]
     }
   ],
-
- "WS_AOS_BOK_BLOODCRUSHER_HH_A_BOSS": [
+  "WS_AOS_BOK_BLOODCRUSHER_HH_A_BOSS": [
     {
       "level": 1,
       "maxHp": 12,
@@ -23379,7 +23562,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_HH_A3": [
     {
       "level": 1,
@@ -23474,7 +23656,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODCRUSHER_HH_A1": [
     {
       "level": 1,
@@ -23509,7 +23690,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -23536,7 +23717,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_WRATHAXE_HH_A_BOSS": [
     {
       "level": 1,
@@ -23615,7 +23795,6 @@
       }
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_HH_A_ARCANA": [
     {
       "level": 1,
@@ -23675,7 +23854,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODREAVER_HH_A3": [
     {
       "level": 1,
@@ -23712,7 +23890,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLESHHOUND_HH_A5": [
     {
       "level": 1,
@@ -23757,7 +23934,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_KHORGORATH_HH": [
     {
       "level": 1,
@@ -23835,8 +24011,6 @@
       }
     }
   ],
-
-
   "WS_AOS_BOK_FLESHHOUND_HH_A4": [
     {
       "level": 1,
@@ -23937,7 +24111,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODWARRIOR_HH_A1": [
     {
       "level": 1,
@@ -24022,7 +24195,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_SKULLGRINDER_HH_A_BOSS": [
     {
       "level": 1,
@@ -24082,7 +24254,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_MIGHTYSKULLCRUSHER_HH_A1": [
     {
       "level": 1,
@@ -24196,7 +24367,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODWARRIOR_HH_A3": [
     {
       "level": 1,
@@ -24238,7 +24408,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_MIGHTYSKULLCRUSHER_HH_A_BOSS": [
     {
       "level": 1,
@@ -24306,7 +24475,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODWARRIOR_HH_A5": [
     {
       "level": 1,
@@ -24348,7 +24516,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODLETTER_HH_A5": [
     {
       "level": 1,
@@ -24396,7 +24563,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODREAVER_HH_A5": [
     {
       "level": 1,
@@ -24433,7 +24599,6 @@
       ]
     }
   ],
-  
   "WS_AOS_BOK_BLOODWARRIOR_HH_A4": [
     {
       "level": 1,
@@ -24522,7 +24687,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_FLAMINGSKULL_HH_A_SWARM": [
     {
       "level": 1,
@@ -24578,7 +24742,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_BLOODCRUSHER_HH_A4": [
     {
       "level": 1,
@@ -24635,7 +24798,6 @@
       ]
     }
   ],
-
   "WS_AOS_BOK_SKULLCANNON_HH_BOSS": [
     {
       "level": 1,
@@ -24781,16 +24943,14 @@
       "maxKnockback": 1,
       "deathKB": 0.5,
       "xp": 8,
-      "idleFrameCount": 4,
       "killedAmount": 0,
-      "textureName": "AOS_Enemies_Bok",
-      "end": 17,
       "doWiggle": false,
-      "idleFrameCount": 6,
+      "idleFrameCount": 4,
       "textureName": "AOS_Enemies_Bok",
       "frameNames": [
         "E_Bok_Bloodstoker_A_0.png"
       ],
+      "end": 17,
       "skills": [
       ],
       "statusEffectResistances": {
@@ -24804,8 +24964,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":
-      [
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -24825,8 +24984,6 @@
       ]
     }
   ],
-
-
   "WS_AOS_BOK_MIGHTYSKULLCRUSHER_HH_A3": [
     {
       "level": 1,
@@ -24969,7 +25126,7 @@
         "WS_AOS_BLOODWIND_SPOIL",
         "WS_AOS_HAMMERHAL"
       ],
-      "bVariants":[
+      "bVariants": [
       ],
       "bInclude": false,
       "bHighlight": false,
@@ -24989,10 +25146,7 @@
     }
   ],
 
-
-
-
-
+  // Gloomspite Gitz
   "WS_AOS_GLO_MOONCLANSTABBAS": [
     {
       "level": 1,
@@ -25047,6 +25201,7 @@
         "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST",
         "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST",
         "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP",
+        "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP_2PLUS",
         "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_FAST",
         "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP",
         "WS_AOS_GLO_MOONCLANSTABBAS_10PLUS",
@@ -25199,13 +25354,13 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A": [
     {
       "level": 1,
-      "maxHp": 1.5,
-      "speed": 130,
+      "maxHp": 0.8,
+      "speed": 140,
       "power": 5,
       "knockback": 1,
       "maxKnockback": 2,
       "deathKB": 0.5,
-      "xp": 1.1,
+      "xp": 0.25,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -25233,13 +25388,13 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B": [
     {
       "level": 1,
-      "maxHp": 1.5,
-      "speed": 130,
+      "maxHp": 0.8,
+      "speed": 140,
       "power": 5,
       "knockback": 1,
       "maxKnockback": 2,
       "deathKB": 0.5,
-      "xp": 1.1,
+      "xp": 0.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -25265,13 +25420,13 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C": [
     {
       "level": 1,
-      "maxHp": 1.5,
-      "speed": 130,
+      "maxHp": 0.8,
+      "speed": 140,
       "power": 5,
       "knockback": 1,
       "maxKnockback": 2,
       "deathKB": 0.5,
-      "xp": 1.1,
+      "xp": 0.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -25297,13 +25452,13 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D": [
     {
       "level": 1,
-      "maxHp": 1.5,
-      "speed": 130,
+      "maxHp": 0.8,
+      "speed": 140,
       "power": 5,
       "knockback": 1,
       "maxKnockback": 2,
       "deathKB": 0.5,
-      "xp": 1.1,
+      "xp": 0.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -25329,8 +25484,45 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP": [
     {
       "level": 1,
-      "maxHp": 1.3,
+      "maxHp": 0.5,
       "speed": 130,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 2,
+      "deathKB": 0.5,
+      "xp": 0.7,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "AOS_Enemies_Glo",
+      "end": 16,
+      "frameNames": [
+        "E_Glo_MoonclanStabba_A_0.png",
+        "E_Glo_MoonclanStabba_B_0.png",
+        "E_Glo_MoonclanStabba_C_0.png",
+        "E_Glo_MoonclanStabba_D_0.png"
+      ],
+      "bName": "Moonclan Stabbas",
+      "bDesc": "Moonclan Stabbas(TBC)",
+      "bPlaces": [
+        "WS_AOS_SKRAPPA_SPILL",
+        "WS_AOS_GNARLWOOD"
+      ],
+      "bInclude": false,
+      "bHighlight": false,
+      "bVariants": [],
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "GLOOMSPITE_GITZ"
+      ]
+    }
+  ],
+  "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP_2PLUS": [
+    {
+      "level": 1,
+      "maxHp": 1,
+      "speed": 135,
       "power": 5,
       "knockback": 1,
       "maxKnockback": 2,
@@ -25403,7 +25595,7 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A_FAST": [
     {
       "level": 1,
-      "maxHp": 1.3,
+      "maxHp": 1.2,
       "speed": 150,
       "power": 5,
       "knockback": 1,
@@ -25437,7 +25629,7 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B_FAST": [
     {
       "level": 1,
-      "maxHp": 1.3,
+      "maxHp": 1.2,
       "speed": 150,
       "power": 5,
       "knockback": 1,
@@ -25469,7 +25661,7 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST": [
     {
       "level": 1,
-      "maxHp": 1.3,
+      "maxHp": 1.2,
       "speed": 150,
       "power": 5,
       "knockback": 1,
@@ -25501,7 +25693,7 @@
   "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST": [
     {
       "level": 1,
-      "maxHp": 1.3,
+      "maxHp": 1.2,
       "speed": 150,
       "power": 5,
       "knockback": 1,
@@ -25610,7 +25802,7 @@
       ]
     }
   ],
- "WS_AOS_GLO_MOONCLANSTABBAS_SS_5PLUS": [
+  "WS_AOS_GLO_MOONCLANSTABBAS_SS_5PLUS": [
     {
       "level": 1,
       "maxHp": 2.7,
@@ -25904,7 +26096,7 @@
       ]
     }
   ],
- "WS_AOS_GLO_MOONCLANSTABBAS_SS_10PLUS": [
+  "WS_AOS_GLO_MOONCLANSTABBAS_SS_10PLUS": [
     {
       "level": 1,
       "maxHp": 4,
@@ -26070,16 +26262,16 @@
       ]
     }
   ],
- "WS_AOS_GLO_MOONCLANSTABBAS_SS_15PLUS": [
+  "WS_AOS_GLO_MOONCLANSTABBAS_SS_15PLUS": [
     {
       "level": 1,
-      "maxHp": 14,
+      "maxHp": 8.5,
       "speed": 140,
       "power": 9,
       "knockback": 0.5,
       "maxKnockback": 0.9,
       "deathKB": 0.5,
-      "xp": 1.9,
+      "xp": 1.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -26105,7 +26297,7 @@
       ]
     }
   ],
- "WS_AOS_GLO_MOONCLANSTABBAS_SS_20PLUS": [
+  "WS_AOS_GLO_MOONCLANSTABBAS_SS_20PLUS": [
     {
       "level": 1,
       "maxHp": 18,
@@ -26140,6 +26332,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_ROCKGUTTROGGOTH": [
     {
       "level": 7,
@@ -26386,6 +26579,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_SQUIGHOPPER": [
     {
       "level": 1,
@@ -26442,16 +26636,16 @@
       ]
     }
   ],
- "WS_AOS_GLO_SQUIGHOPPER_SS": [
+  "WS_AOS_GLO_SQUIGHOPPER_SS": [
     {
       "level": 1,
-      "maxHp": 2.5,
+      "maxHp": 2.2,
       "speed": 140,
       "power": 5,
       "knockback": 0.3,
       "maxKnockback": 0.5,
       "deathKB": 0.5,
-      "xp": 1.9,
+      "xp": 1.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -26487,7 +26681,7 @@
       ]
     }
   ],
- "WS_AOS_GLO_SQUIGHOPPER_GW": [
+  "WS_AOS_GLO_SQUIGHOPPER_GW": [
     {
       "level": 1,
       "maxHp": 2.1,
@@ -26535,13 +26729,13 @@
   "WS_AOS_GLO_SQUIGHOPPER_FAST": [
     {
       "level": 1,
-      "maxHp": 2.8,
+      "maxHp": 2.6,
       "speed": 170,
       "power": 5,
       "knockback": 0.3,
       "maxKnockback": 0.5,
       "deathKB": 0.5,
-      "xp": 1.7,
+      "xp": 1.8,
       "idleFrameCount": 4,
       "killedAmount": 0,
       "textureName": "AOS_Enemies_Glo",
@@ -26895,6 +27089,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_MANGLER_SQUIG": [
     {
       "level": 1,
@@ -27062,6 +27257,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_FELLWATERTROGGOTH": [
     {
       "level": 7,
@@ -27393,6 +27589,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_MORKS_MIGHTY_MUSHROOM": [
     {
       "level": 1,
@@ -27569,6 +27766,7 @@
       }
     }
   ],
+
   "WS_AOS_GLO_TRUGG_THE_TROGGOTH_KING": [
     {
       "skipCredits": true,
@@ -27606,8 +27804,14 @@
         "WS_AOS_SKRAPPA_SPILL",
         "WS_AOS_GNARLWOOD"
       ],
+      "bVariants": [
+        "WS_AOS_GLO_TRUGG_THE_TROGGOTH_KING_GW"
+      ],
       "skills": [
-      0
+        0
+      ],
+      "extremisCountermeasures": [
+        "WS_AOS_ZANGROM_THAZ"
       ],
       "silos": [
         "WH_AOS"
@@ -27641,6 +27845,82 @@
       }
     }
   ],
+  "WS_AOS_GLO_TRUGG_THE_TROGGOTH_KING_GW": [
+    {
+      "skipCredits": true,
+      "maxHp": 180,
+      "minHP": 10000,
+      "scale": 1.5,
+      "speed": 350,
+      "power": 30,
+      "xp": 0,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "res_Knockback": 1,
+      "immuneToKnockback": true,
+      "damageTypeResistances": {
+        "INSTANT_KILL": 1
+      },
+      "passThroughWalls": true,
+      "doWiggle": false,
+      "idleFrameCount": 6,
+      "end": 0,
+      "selfHealingRate": 0.1,
+      "textureName": "AOS_Enemies_Glo",
+      "frameNames": [
+        "E_Glo_TruggTheTroggothKing_0.png"
+      ],
+      "customMaterialProps": {
+        "tintFillAlphaMult": 0.5
+      },
+      "killedAmount": 0,
+      "bName": "Trugg The Troggoth King",
+      "bInclude": false,
+      "bHighlight": false,
+      "bPlaces": [
+        "WS_AOS_SKRAPPA_SPILL",
+        "WS_AOS_GNARLWOOD"
+      ],
+      "skills": [
+        0
+      ],
+      "extremisCountermeasures": [
+        "WS_AOS_ZANGROM_THAZ"
+      ],
+      "silos": [
+        "WH_AOS"
+      ],
+      "keywords": [
+        "WARMASTER",
+        "UNIQUE",
+        "HERO",
+        "MONSTER"
+      ],
+      "factionKeywords": [
+        "DESTRUCTION",
+        "GLOOMSPITE_GITZ",
+        "TROGGOTH"
+      ],
+      "statusEffectResistances": {
+        "STASIS": 1,
+        "DISARMED": 1,
+        "VULNERABLE": 1,
+        "BATTLE_SHOCKED": 1,
+        "STUNNED": 1,
+        "OILED": 1,
+        "BLEEDING": 1,
+        "BURNING": 1,
+        "POISONED": 1,
+        "SLOWED": 1
+      },
+      "projectileOriginOffset": {
+        "x": -55,
+        "y": 45
+      }
+    }
+  ],
+
   "WS_AOS_GLO_MALEVOLENT_MOON": [
     {
       "level": 5,
@@ -27822,6 +28102,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_DANKHOLD_TROGGOTH": [
     {
       "level": 7,
@@ -27839,7 +28120,8 @@
         "INSTANT_KILL": 0.8
       },
       "statusEffectResistances": {
-        "SLOWED": 0.7
+        "SLOWED": 0.7,
+        "DISARMED": 1
       },
       "textureName": "AOS_Enemies_Glo",
       "idleFrameCount": 6,
@@ -27943,6 +28225,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_LOON_BOSS_ON_GIANT_CAVE_SQUIG": [
     {
       "level": 1,
@@ -28121,13 +28404,13 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_BOINGROT_BOUNDERZ": [
     {
       "level": 1,
       "maxHp": 2.8,
       "speed": 200,
       "power": 5,
-      "knockback": 1,
       "knockback": 0.3,
       "maxKnockback": 0.5,
       "deathKB": 0.5,
@@ -28678,6 +28961,7 @@
       ]
     }
   ],
+
   "WS_AOS_GLO_LOONSMASHA_FANATIC": [
     {
       "level": 1,
@@ -28727,7 +29011,7 @@
       ]
     }
   ],
- "WS_AOS_GLO_LOONSMASHA_FANATIC_SS_LOWXP": [
+  "WS_AOS_GLO_LOONSMASHA_FANATIC_SS_LOWXP": [
     {
       "level": 1,
       "maxHp": 1.2,
@@ -28981,6 +29265,7 @@
       ]
     }
   ],
+
   "WS_AOS_OBR_BOSS_NAGASH": [
     {
       "level": 100,
@@ -29042,6 +29327,7 @@
       ]
     }
   ],
+
   "WS_AOS_OBR_TORMENTED_SPIRIT": [
     {
       "level": 1,
@@ -29091,6 +29377,7 @@
       ]
     }
   ],
+
   "WS_AOS_OBR_LIBER_MORTIS": [
     {
       "level": 30,
@@ -29186,6 +29473,7 @@
     }
   ],
 
+  // Shared / Utility
 
   "WS_BULLET_HELL_BULLET": [
     {

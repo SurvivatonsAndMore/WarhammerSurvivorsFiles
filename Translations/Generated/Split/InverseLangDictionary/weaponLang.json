@@ -555,7 +555,7 @@
         "_value": "+%0% chance of not destroying pickups."
       },
       "description": {
-        "_value": "Potent weapon of mass destruction."
+        "_value": "Potent weapon of mass destruction. Instantly kills weaker enemies but may also destroy items."
       },
       "name": {
         "_value": "Storm Eagle Rocket"
@@ -980,6 +980,9 @@
       },
       "description": {
         "_value": "Powerful slashes in front and behind. Grants Blessed upon defeating many enemies."
+      },
+      "customDescValue2": {
+        "_value": "Critical hits scored with the blade tip cause enemies to be Battle-Shocked."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -1893,7 +1896,7 @@
         "_value": "+%0 % de chances de ne pas détruire d’objets à ramasser."
       },
       "description": {
-        "_value": "Arme puissante de destruction massive."
+        "_value": "Une puissante arme de destruction massive. Tue immédiatement les ennemis plus faibles, mais détruit aussi les objets ?"
       },
       "name": {
         "_value": "Roquette Storm Eagle"
@@ -2318,6 +2321,9 @@
       },
       "description": {
         "_value": "Assène des coups puissants à l’avant et à l’arrière. Octroie Bénédiction lorsque de nombreux ennemis sont tués."
+      },
+      "customDescValue2": {
+        "_value": "Les coups critiques effectués avec la pointe de la lame infligent aux ennemis le statut Sous le choc."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -3231,7 +3237,7 @@
         "_value": "+%0% di probabilità di non distruggere gli oggetti che raccogli."
       },
       "description": {
-        "_value": "Potente arma di distruzione di massa."
+        "_value": "Potente arma di distruzione di massa. Uccide istantaneamente i nemici più deboli, ma a volte distrugge anche gli oggetti."
       },
       "name": {
         "_value": "Razzo Storm Eagle"
@@ -3656,6 +3662,9 @@
       },
       "description": {
         "_value": "Potenti fendenti anteriori e posteriori. Conferisce lo stato Benedetto non appena si sconfigge un nemico."
+      },
+      "customDescValue2": {
+        "_value": "I colpi critici inflitti con la punta della lama causano Shock da Combattimento nei nemici."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -4569,7 +4578,7 @@
         "_value": "+%0 % Chance, Sammelobjekte nicht zu zerstören"
       },
       "description": {
-        "_value": "Wirksame Massenvernichtungswaffe."
+        "_value": "Wirksame Massenvernichtungswaffe. Tötet schwächere Gegner sofort, kann dabei aber auch Gegenstände zerstören."
       },
       "name": {
         "_value": "Sturmadler-Rakete"
@@ -4994,6 +5003,9 @@
       },
       "description": {
         "_value": "Mächtige Hiebe nach vorn und hinten. Gewährt „Gesegnet“, wenn viele Gegner besiegt werden."
+      },
+      "customDescValue2": {
+        "_value": "Kritische Treffer mit der Klingenspitze versetzen Gegner in Kampfschock."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -5907,7 +5919,7 @@
         "_value": "+%0 % de probabilidad de no destruir objetos para recoger."
       },
       "description": {
-        "_value": "Potente arma de destrucción masiva."
+        "_value": "Potente arma de destrucción masiva. Mata al instante a los enemigos más débiles pero también puede destruir objetos."
       },
       "name": {
         "_value": "Cohete Storm Eagle"
@@ -6332,6 +6344,9 @@
       },
       "description": {
         "_value": "Potentes tajos por delante y por detrás. Otorga Bendición al derrotar a muchos enemigos."
+      },
+      "customDescValue2": {
+        "_value": "Los golpes críticos asestados con la punta de la hoja provocan acobardamiento en los enemigos."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -7245,7 +7260,7 @@
         "_value": "ピックアップを破壊しない確率が+%0%増加する。"
       },
       "description": {
-        "_value": "強力無比な大量破壊兵器。"
+        "_value": "強力無比な大量破壊兵器。弱い敵を即死させるが、アイテムまで破壊する場合がある。"
       },
       "name": {
         "_value": "ストームイーグル・ロケット"
@@ -7670,6 +7685,9 @@
       },
       "description": {
         "_value": "前方と後方に強力な斬撃を放つ。多数の敵を撃破すると祝福を付与する。"
+      },
+      "customDescValue2": {
+        "_value": "刃先でクリティカルヒットを決めると、敵をバトルショック状態にする。"
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -8583,7 +8601,7 @@
         "_value": "픽업 아이템을 파괴하지 않을 확률이 %0% 증가합니다."
       },
       "description": {
-        "_value": "강력한 대량 살상 무기입니다."
+        "_value": "강력한 대량 살상 무기. 약한 적을 즉시 처치하지만 아이템도 파괴할 수 있습니다."
       },
       "name": {
         "_value": "스톰 이글 로켓"
@@ -9008,6 +9026,9 @@
       },
       "description": {
         "_value": "전방과 후방을 강력하게 베어냅니다. 다수의 적을 처치하면 축복을 얻습니다."
+      },
+      "customDescValue2": {
+        "_value": "칼날 끝으로 치명타를 적중시키면 적이 전투 충격 상태가 됩니다."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -9921,7 +9942,7 @@
         "_value": "%0% do szansy, że zbierane przedmioty nie zostaną zniszczone."
       },
       "description": {
-        "_value": "Potężna broń masowego rażenia."
+        "_value": "Potężna broń masowego rażenia. Od razu zabijaja słabszych wrogów, ale może też zniszczyć przedmioty."
       },
       "name": {
         "_value": "Rakieta Burzowego Orła"
@@ -10346,6 +10367,9 @@
       },
       "description": {
         "_value": "Potężne cięcia z przodu i z tyłu. Po pokonaniu wielu wrogów nakłada efekt Błogosławieństwa."
+      },
+      "customDescValue2": {
+        "_value": "Trafienia krytyczne końcówką ostrza wywołują u wrogów Szok Bitewny."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -11259,7 +11283,7 @@
         "_value": "+%0% de chance de não destruir coletáveis."
       },
       "description": {
-        "_value": "Arma poderosa de destruição em massa."
+        "_value": "Arma poderosa de destruição em massa. Elimina instantaneamente inimigos mais fracos, mas também pode destruir itens."
       },
       "name": {
         "_value": "Foguete Storm Eagle"
@@ -11684,6 +11708,9 @@
       },
       "description": {
         "_value": "Golpes cortantes poderosos à frente e atrás. Concede “Abençoado” ao derrotar muitos inimigos."
+      },
+      "customDescValue2": {
+        "_value": "Acertos críticos com a ponta da lâmina deixam os inimigos em estado de Choque de Batalha."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -12597,7 +12624,7 @@
         "_value": "+%0% к шансу не уничтожить подбираемые предметы."
       },
       "description": {
-        "_value": "Мощное оружие массового уничтожения."
+        "_value": "Мощное оружие массового уничтожения. Мгновенно убивает более слабых врагов, но также может уничтожать предметы."
       },
       "name": {
         "_value": "Ракета «Грозовой орёл»"
@@ -13022,6 +13049,9 @@
       },
       "description": {
         "_value": "Мощные удары спереди и сзади. Дает благословение при победе над множеством врагов."
+      },
+      "customDescValue2": {
+        "_value": "Критические удары остриём клинка вызывают у противников состояние боевого шока."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -13935,7 +13965,7 @@
         "_value": "使掉落物不会被破坏的几率+%0%。"
       },
       "description": {
-        "_value": "威力强大的广域歼灭武器"
+        "_value": "威力强大的广域歼灭武器。会在顷刻间消灭弱小的敌人，但也可能摧毁物资。"
       },
       "name": {
         "_value": "风暴鹰火箭弹"
@@ -14360,6 +14390,9 @@
       },
       "description": {
         "_value": "向前后两个方向发动强力斩击。击败大量敌人后可获得赐福效果。"
+      },
+      "customDescValue2": {
+        "_value": "剑尖部位打出的暴击会使敌人陷入战斗休克状态。"
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -15273,7 +15306,7 @@
         "_value": "Toplanabilirlerin yok olmaması için +%%0 şans."
       },
       "description": {
-        "_value": "Güçlü bir kitle imha silahı."
+        "_value": "Son derece güçlü bir kitle imha silahı. Zayıf düşmanları anında öldürür ancak eşyaları da yok edebilir."
       },
       "name": {
         "_value": "Fırtına Kartalı Roketi"
@@ -15698,6 +15731,9 @@
       },
       "description": {
         "_value": "Öne ve arkaya doğru güçlü savurmalar gerçekleştirir. Çok sayıda düşman yenildiğinde Kutsanmış verir."
+      },
+      "customDescValue2": {
+        "_value": "Kılıcın ucuyla gerçekleştirilen kritik vuruşlar, düşmanların savaş şoku yaşamasına neden olur."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {
@@ -16611,7 +16647,7 @@
         "_value": "Шанс не знищити бонус +%0%"
       },
       "description": {
-        "_value": "Потужна зброя масового знищення."
+        "_value": "Потужна зброя масового знищення. Миттєво вбиває слабших ворогів, але також може знищувати предмети."
       },
       "name": {
         "_value": "Ракета «Штормовий орел»"
@@ -17036,6 +17072,9 @@
       },
       "description": {
         "_value": "Могутні змахи клинка спереду і позаду. Дарує благословення, якщо здолати багато ворогів."
+      },
+      "customDescValue2": {
+        "_value": "Критичні удари, завдані вістрям леза, спричиняють стан бойового шоку."
       }
     },
     "WS_AOS_TWIN_TAILED_CAT": {

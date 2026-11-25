@@ -188,5 +188,43 @@
         "Свята сила"
       ]
     }
+  },
+  "SONIC": {
+    "name": {
+      "_value": [
+        "Sonic",
+        "Sonique",
+        "Sonic",
+        "Schall",
+        "Sónico",
+        "音波",
+        "음파",
+        "Dźwiękowe",
+        "Sônico",
+        "Звуковой урон",
+        "音波",
+        "Sonik",
+        "Звукова"
+      ]
+    }
+  },
+  "HEALING": {
+    "name": {
+      "_value": [
+        "Healing",
+        "Guérison",
+        "Guarigione",
+        "Heilung",
+        "Curación",
+        "回復",
+        "회복",
+        "Leczenie",
+        "Cura",
+        "Исцеление",
+        "治疗",
+        "İyileştirme",
+        "Зцілення"
+      ]
+    }
   }
 }

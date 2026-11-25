@@ -3,6 +3,7 @@
   "WS_40K_CHAINSWORD": [
     {
       "level": 1,
+      "sortOrderInMenu": 0,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_40K_CHAINSWORD",
@@ -66,6 +67,7 @@
   "WS_40K_EVISCERATORCHAINSWORD": [
     {
       "hidden": false,
+      "sortOrderInMenu": 1,
       "isUnlocked": false,
       "level": 1,
       "sealable": true,
@@ -111,6 +113,7 @@
   "WS_40K_LASGUN": [
     {
       "level": 1,
+      "sortOrderInMenu": 2,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_LASGUN",
@@ -169,6 +172,7 @@
   "WS_40K_MELTAGUN": [
     {
       "hidden": false,
+      "sortOrderInMenu": 3,
       "level": 1,
       "isUnlocked": false,
       "sealable": true,
@@ -188,10 +192,10 @@
       "poolLimit": 50,
       "rarity": 80,
       "interval": 2000,
-      "duration": 1000,
+      "duration": 2000,
       "hitBoxDelay": 50,
-      "power": 1,
-      "area": 1,
+      "power": 2,
+      "area": 1.1,
       "speed": 0.25,
       "penetrating": 10,
       "knockback": 0,
@@ -208,6 +212,7 @@
   "WS_40K_BOLTGUN": [
     {
       "level": 1,
+      "sortOrderInMenu": 4,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_40K_BOLTGUN",
@@ -274,6 +279,7 @@
   "WS_40K_BOLTGUNEXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 5,
       "bulletType": "WS_40K_BOLTGUNEXPLOSION",
       "name": "Boltgun Explosion",
       "description": "",
@@ -300,6 +306,7 @@
   "WS_40K_HEAVY_BOLTER": [
     {
       "level": 1,
+      "sortOrderInMenu": 6,
       "isUnlocked": false,
       "sealable": true,
       "name": "Heavy Bolter",
@@ -344,6 +351,7 @@
   "WS_40K_HEAVY_BOLTER_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 7,
       "bulletType": "WS_40K_HEAVY_BOLTER_EXPLOSION",
       "name": "Heavy Bolter Explosion",
       "description": "",
@@ -370,6 +378,7 @@
   "WS_40K_SHIELD_OF_FAITH": [
     {
       "level": 1,
+      "sortOrderInMenu": 8,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_SHIELD_OF_FAITH",
@@ -444,6 +453,7 @@
   "WS_40K_EMPERORS_WRATH": [
     {
       "level": 1,
+      "sortOrderInMenu": 9,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_EMPERORS_WRATH",
@@ -470,12 +480,12 @@
       "interval": 1000,
       "duration": 1500,
       "repeatInterval": 0,
-      "power": 0.4,
+      "power": 0.8,
       "secondaryPower": 0.4,
       "area": 2,
       "speed": 1,
       "amount": 1,
-      "knockback": 0,
+      "knockback": 2,
       "hitsWalls": false,
       "silos": [
         "WH_40K"
@@ -490,6 +500,7 @@
   "WS_40K_EMPERORS_WRATH_FLARE":[
     {
       "level": 1,
+      "sortOrderInMenu": 10,
       "bulletType": "WS_40K_EMPERORS_WRATH_FLARE",
       "name": "",
       "description": "",
@@ -506,7 +517,7 @@
       "interval": 5000,
       "repeatInterval": 0,
       "power": 1,
-      "knockback": 20,
+      "knockback": 10,
       "duration": 400,
       "hitsWalls": false,
       "silos": [
@@ -517,6 +528,7 @@
   "WS_40K_EMPERORS_WRATH_RETALIATION":[
     {
       "level": 1,
+      "sortOrderInMenu": 11,
       "bulletType": "WS_40K_EMPERORS_WRATH_RETALIATION",
       "name": "",
       "description": "",
@@ -543,6 +555,7 @@
   "WS_40K_FLAMER": [
     {
       "level": 1,
+      "sortOrderInMenu": 12,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_FLAMER",
@@ -609,6 +622,7 @@
   "WS_40K_HEAVY_FLAMER": [
     {
       "level": 1,
+      "sortOrderInMenu": 13,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_40K_HEAVY_FLAMER",
@@ -656,6 +670,7 @@
   "WS_40K_HEAVY_FLAMER_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 14,
       "sealable": true,
       "hidden": false,
       "isSpecialOnly": true,
@@ -690,6 +705,7 @@
   "WS_40K_COMBAT_SHOTGUN": [
     {
       "level": 1,
+      "sortOrderInMenu": 15,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_COMBAT_SHOTGUN",
@@ -753,6 +769,7 @@
   "WS_40K_EXECUTIONER_SHOTGUN": [
     {
       "level": 1,
+      "sortOrderInMenu": 16,
       "sealable": true,
       "bulletType": "WS_40K_EXECUTIONER_SHOTGUN",
       "price": 10,
@@ -796,6 +813,7 @@
   "WS_40K_WHIRLWIND_LAUNCHER": [
     {
       "level": 1,
+      "sortOrderInMenu": 17,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_WHIRLWIND_LAUNCHER",
@@ -859,6 +877,7 @@
   "WS_40K_WHIRLWIND_LAUNCHER_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 18,
       "bulletType": "WS_40K_WHIRLWIND_LAUNCHER_EXPLOSION",
       "name": "Whirlwind Launcher Explosion",
       "description": "",
@@ -885,6 +904,7 @@
   "WS_40K_ORBITAL_BOMBARDMENT": [
     {
       "hidden": false,
+      "sortOrderInMenu": 19,
       "level": 1,
       "isUnlocked": false,
       "sealable": true,
@@ -924,6 +944,7 @@
   "WS_40K_ORBITAL_BOMBARDMENT_BLAST": [
     {
       "level": 1,
+      "sortOrderInMenu": 20,
       "bulletType": "WS_40K_ORBITAL_BOMBARDMENT",
       "name": "Orbital Bombardment",
       "description": "Obliterates multiple targets with inescapable fury and leaves nothing but scorched ruin in its wake.",
@@ -946,6 +967,7 @@
   "WS_40K_ORBITAL_BOMBARDMENT_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 21,
       "bulletType": "WS_40K_ORBITAL_BOMBARDMENT_EXPLOSION",
       "name": "Orbital Bombardment Explosion",
       "description": "",
@@ -962,6 +984,7 @@
   "WS_40K_ASTRA_MILITARUM_FRAG_GRENADE": [
     {
       "level": 1,
+      "sortOrderInMenu": 22,
       "sealable": true,
       "bulletType": "WS_40K_ASTRA_MILITARUM_FRAG_GRENADE",
       "frameName": "W_FragGrenade",
@@ -1020,6 +1043,7 @@
   "WS_40K_RIPPER_PISTOL": [
     {
       "level": 1,
+      "sortOrderInMenu": 23,
       "sealable": true,
       "bulletType": "WS_40K_RIPPER_PISTOL",
       "price": 1600,
@@ -1032,11 +1056,11 @@
       "isEvolution": true,
       "poolLimit": 100,
       "rarity": 20,
-      "interval": 3000,
+      "interval": 2000,
       "repeatInterval": 100,
       "power": 1,
       "area": 1,
-      "speed": 1,
+      "speed": 1.5,
       "amount": 3,
       "duration": 100,
       "chance": 0.75,
@@ -1062,6 +1086,7 @@
   "WS_40K_MECHANICAL_BITE": [
     {
       "level": 1,
+      "sortOrderInMenu": 24,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_MECHANICAL_BITE",
@@ -1121,6 +1146,7 @@
   "WS_40K_REMOTE_DETONATION": [
     {
       "level": 1,
+      "sortOrderInMenu": 25,
       "sealable": true,
       "bulletType": "WS_40K_REMOTE_DETONATION",
       "price": 10,
@@ -1161,6 +1187,7 @@
   "WS_40K_K9_RETALIATE": [
     {
       "level": 1,
+      "sortOrderInMenu": 26,
       "isUnlocked": false,
       "sealable": false,
       "bulletType": "WS_40K_K9_RETALIATE",
@@ -1194,6 +1221,7 @@
   "WS_40K_POWER_KLAW": [
     {
       "level": 1,
+      "sortOrderInMenu": 27,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_POWER_KLAW",
@@ -1256,6 +1284,7 @@
   "WS_40K_BALE_EYE": [
     {
       "level": 1,
+      "sortOrderInMenu": 28,
       "isUnlocked": false,
       "sealable": true,
       "hidden": false,
@@ -1303,6 +1332,7 @@
   "WS_40K_BALE_EYE_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 29,
       "bulletType": "WS_40K_BALE_EYE_EXPLOSION",
       "name": "Bale Eye Explosion",
       "description": "",
@@ -1329,6 +1359,7 @@
   "WS_40K_ARDENT_BLADE": [
     {
       "level": 1,
+      "sortOrderInMenu": 30,
       "placeholder": true,
       "sealable": true,
       "hidden": false,
@@ -1399,6 +1430,7 @@
   "WS_40K_WEAPON_OF_THE_MATRIARCH": [
     {
       "level": 1,
+      "sortOrderInMenu": 31,
       "placeholder": true,
       "sealable": true,
       "hidden": false,
@@ -1448,6 +1480,7 @@
   "WS_40K_POWER_FIST": [
     {
       "level": 1,
+      "sortOrderInMenu": 32,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_POWER_FIST",
@@ -1512,6 +1545,7 @@
   "WS_40K_GAUNTLETS_OF_ULTRAMAR": [
     {
       "level": 1,
+      "sortOrderInMenu": 33,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_GAUNTLETS_OF_ULTRAMAR",
@@ -1531,7 +1565,7 @@
       "poolLimit": 10,
       "rarity": 50,
       "interval": 3500,
-      "repeatInterval": 200,
+      "repeatInterval": 300,
       "power": 1.4,
       "area": 1.2,
       "speed": 1,
@@ -1554,6 +1588,7 @@
   "WS_40K_GAUNTLETS_OF_ULTRAMAR_BOLTER":  [
     {
       "level": 1,
+      "sortOrderInMenu": 34,
       "bulletType": "WS_40K_GAUNTLETS_OF_ULTRAMAR_BOLTER",
       "price": 10,
       "name": "Gauntlets of Ultramar",
@@ -1565,7 +1600,7 @@
       "alwaysHidden": true,
       "isUnlocked": false,
       "isSpecialOnly": true,
-      "poolLimit": 20,
+      "poolLimit": 100,
       "rarity": 100,
       "interval": 1000,
       "repeatInterval": 100,
@@ -1590,6 +1625,7 @@
   "WS_40K_STORM_BOLTER": [
     {
       "level": 1,
+      "sortOrderInMenu": 35,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_STORM_BOLTER",
@@ -1651,6 +1687,7 @@
   "WS_40K_STORM_BOLTER_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 36,
       "bulletType": "WS_40K_STORM_BOLTER_EXPLOSION",
       "name": "Storm Bolter Explosion",
       "description": "",
@@ -1680,6 +1717,7 @@
   "WS_40K_ASSAULT_CANNON": [
     {
       "level": 1,
+      "sortOrderInMenu": 37,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_ASSAULT_CANNON",
@@ -1699,9 +1737,9 @@
       "poolLimit": 100,
       "rarity": 50,
       "interval": 3000, // Overheat
-      "repeatInterval": 75, // (At max RoF)
+      "repeatInterval": 25, // (At max RoF)
       "duration": 6000, // Total Firing Time
-      "power": 0.5,
+      "power": 1.5,
       "area": 1,
       "speed": 2,
       "amount": 1,
@@ -1720,6 +1758,7 @@
   "WS_40K_BATTLE_CANNON": [
     {
       "level": 1,
+      "sortOrderInMenu": 38,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_BATTLE_CANNON",
@@ -1783,6 +1822,7 @@
   "WS_40K_BATTLE_CANNON_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 39,
       "bulletType": "WS_40K_BOLTGUNEXPLOSION",
       "name": "Boltgun Explosion",
       "description": "",
@@ -1809,6 +1849,7 @@
   "WS_40K_SIDE_SPONSONS": [
     {
       "level": 1,
+      "sortOrderInMenu": 40,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_40K_SIDE_SPONSONS",
@@ -1847,6 +1888,7 @@
   "WS_40K_PASK_SQUISH": [
     {
       "level": 1,
+      "sortOrderInMenu": 41,
       "bulletType": "WS_40K_PASK_SQUISH",
       "name": "Pask Squish",
       "description": "Tank is large, tank is heavy",
@@ -1874,6 +1916,7 @@
   "WS_40K_SPEAR_OF_THE_FAITHFUL": [
     {
       "level": 1,
+      "sortOrderInMenu": 42,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_SPEAR_OF_THE_FAITHFUL",
@@ -1939,6 +1982,7 @@
   "WS_40K_THORN_OF_THE_WHITE_ROSE": [
     {
       "placeholder": true,
+      "sortOrderInMenu": 43,
       "level": 1,
       "sealable": true,
       "bulletType": "WS_40K_THORN_OF_THE_WHITE_ROSE",
@@ -1985,6 +2029,7 @@
   "WS_40K_CROZIUS_ARCANUM": [
     {
       "hideInTreasureReel": true,
+      "sortOrderInMenu": 44,
       "level": 1,
       "isUnlocked": false,
       "sealable": true,
@@ -2060,6 +2105,7 @@
   "WS_40K_BENEDICTION_OF_FURY": [
     {
       "level": 1,
+      "sortOrderInMenu": 45,
       "sealable": true,
       "bulletType": "WS_40K_BENEDICTION_OF_FURY",
       "damageType": "SHOCK",
@@ -2112,6 +2158,7 @@
   "WS_40K_SMITE": [
     {
       "level": 1,
+      "sortOrderInMenu": 46,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_SMITE",
@@ -2172,6 +2219,7 @@
   "WS_40K_FURY_OF_THE_ANCIENTS": [
     {
       "level": 1,
+      "sortOrderInMenu": 47,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_FURY_OF_THE_ANCIENTS",
@@ -2218,6 +2266,7 @@
   "WS_40K_ARCHEOTECH": [
     {
       "level": 1,
+      "sortOrderInMenu": 48,
       "sealable": true,
       "name": "Archeotech",
       "description": "PLACEHOLDER. Base weapon selection.",
@@ -2251,6 +2300,7 @@
   "WS_40K_RELIQUARY": [
     {
       "level": 1,
+      "sortOrderInMenu": 49,
       "sealable": true,
       "name": "Reliquary",
       "description": "Gift of Archeotech. Choose any unlocked evolved weapon.",
@@ -2284,6 +2334,7 @@
   "WS_40K_FIDELIS": [
     {
       "level": 1,
+      "sortOrderInMenu": 50,
       "sealable": true,
       "bulletType": "WS_40K_FIDELIS",
       "price": 10,
@@ -2341,6 +2392,7 @@
   "WS_40K_FIDELIS_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 51,
       "bulletType": "WS_40K_FIDELIS_EXPLOSION",
       "name": "Fidelis Explosion",
       "description": "",
@@ -2367,6 +2419,7 @@
   "WS_40K_PURGATOR_MIRABILIS": [
     {
       "level": 1,
+      "sortOrderInMenu": 52,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_40K_PURGATOR_MIRABILIS",
@@ -2409,6 +2462,7 @@
   "WS_40K_VAHL_SQUISH": [
     {
       "level": 1,
+      "sortOrderInMenu": 53,
       "bulletType": "WS_40K_VAHL_SQUISH",
       "name": "Vahl Squish",
       "description": "She will step on you.",
@@ -2436,6 +2490,7 @@
   "WS_40K_STORM_EAGLE_ROCKET": [
     {
       "level": 1,
+      "sortOrderInMenu": 54,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_STORM_EAGLE_ROCKET",
@@ -2502,6 +2557,7 @@
   "WS_40K_DEATHSTRIKE_MISSILE": [
     {
       "level": 1,
+      "sortOrderInMenu": 55,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_40K_DEATHSTRIKE_MISSILE",
@@ -2548,6 +2604,7 @@
   "WS_40K_FRAG_GRENADE": [
     {
       "level": 1,
+      "sortOrderInMenu": 56,
       "isUnlocked": false,
       "bulletType": "WS_40K_FRAG_GRENADE",
       "frameName": "W_FragGrenade",
@@ -2577,6 +2634,7 @@
   "WS_40K_FRAG_GRENADE_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 57,
       "bulletType": "WS_40K_FRAG_GRENADE_EXPLOSION",
       "name": "Frag Grenade Explosion",
       "description": "",
@@ -2606,6 +2664,7 @@
   "WS_40K_FRAG_GRENADE_CRATER": [
     {
       "level": 1,
+      "sortOrderInMenu": 58,
       "bulletType": "WS_40K_FRAG_GRENADE_CRATER",
       "name": "Frag Grenade Damage Zone",
       "description": "",
@@ -2631,6 +2690,7 @@
   "WS_40K_KRAK_GRENADE": [
     {
       "level": 1,
+      "sortOrderInMenu": 59,
       "isUnlocked": false,
       "bulletType": "WS_40K_KRAK_GRENADE",
       "frameName": "Pickup_Frag_Grenade",
@@ -2658,6 +2718,7 @@
   "WS_40K_MELTA_BOMB": [
     {
       "level": 1,
+      "sortOrderInMenu": 60,
       "bulletType": "WS_40K_MELTA_BOMB",
       "frameName": "Pickup_MeltaBomb_00",
       "texture": "40K_Items",
@@ -2689,6 +2750,7 @@
   "WS_40K_MELTA_BOMB_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 61,
       "bulletType": "WS_40K_MELTA_BOMB_EXPLOSION",
       "frameName": "Pickup_Frag_Grenade",
       "texture": "40K_Items",
@@ -2716,6 +2778,7 @@
   "WS_40K_PROMETHIUM_CANISTER": [
     {
       "level": 1,
+      "sortOrderInMenu": 62,
       "bulletType": "WS_40K_PROMETHIUM_CANISTER",
       "name": "Promethium Canister",
       "description": "",
@@ -2747,6 +2810,7 @@
   "WS_40K_PROMETHIUM_CANISTER_DAMAGE_ZONE": [
     {
       "level": 1,
+      "sortOrderInMenu": 63,
       "bulletType": "WS_40K_PROMETHIUM_CANISTER_DAMAGE_ZONE",
       "name": "Promethium Canister Damage Zone",
       "description": "",
@@ -2771,6 +2835,7 @@
   "WS_40K_DA_LUCKY_STIKK": [
     {
       "level": 1,
+      "sortOrderInMenu": 64,
       "sealable": true,
       "isUnlocked": false,
       "hidden": true,
@@ -2825,6 +2890,7 @@
   "WS_40K_CODEX_ASTARTES": [
     {
       "level": 1,
+      "sortOrderInMenu": 65,
       "sealable": true,
       "isUnlocked": false,
       "hidden": true,
@@ -2865,6 +2931,7 @@
   "WS_40K_ARC_GALAXY" : [
     {
       "level": 1,
+      "sortOrderInMenu": 66,
       "placeholder": true,
       "hidden": true,
       "alwaysHidden": true,
@@ -2898,6 +2965,7 @@
   "WS_AOS_TEMPEST_AXES": [
     {
       "level": 1,
+      "sortOrderInMenu": 67,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_AOS_TEMPEST_AXES",
@@ -2961,6 +3029,7 @@
   "WS_AOS_WHIRLWIND_AXES": [
     {
       "level": 1,
+      "sortOrderInMenu": 68,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_WHIRLWIND_AXES",
@@ -3001,6 +3070,7 @@
   "WS_AOS_WHIRLWIND_AXES_LIGHTNING": [
     {
       "level": 1,
+      "sortOrderInMenu": 69,
       "bulletType": "WS_AOS_WHIRLWIND_AXES_LIGHTNING",
       "name": "Whirlwind Axes Lightning",
       "description": "",
@@ -3027,6 +3097,7 @@
   "WS_AOS_BRACE_OF_PISTOLS": [
     {
       "level": 1,
+      "sortOrderInMenu": 70,
       "sealable": true,
       "bulletType": "WS_AOS_BRACE_OF_PISTOLS",
       "price": 10,
@@ -3094,6 +3165,7 @@
   "WS_AOS_DUELLING_PISTOLS": [
     {
       "level": 1,
+      "sortOrderInMenu": 71,
       "sealable": true,
       "bulletType": "WS_AOS_DUELLING_PISTOLS",
       "price": 10,
@@ -3139,6 +3211,7 @@
   "WS_AOS_NEBULOUS_SEAFOG": [
     {
       "level": 1,
+      "sortOrderInMenu": 72,
       "sealable": true,
       "bulletType": "WS_AOS_NEBULOUS_SEAFOG",
       "price": 800,
@@ -3213,6 +3286,7 @@
   "WS_AOS_AQUATIC_ILLUSIONS": [
     {
       "level": 1,
+      "sortOrderInMenu": 73,
       "placeholder": true,
       "sealable": true,
       "bulletType": "WS_AOS_AQUATIC_ILLUSIONS",
@@ -3254,6 +3328,7 @@
   "WS_AOS_AQUATIC_ILLUSIONS_PULL": [
     {
       "level": 1,
+      "sortOrderInMenu": 74,
       "bulletType": "WS_AOS_AQUATIC_ILLUSIONS_PULL",
       "price": 800,
       "name": "",
@@ -3288,6 +3363,7 @@
   "WS_AOS_AQUATIC_ILLUSIONS_RETALIATION":[
     {
       "level": 1,
+      "sortOrderInMenu": 75,
       "bulletType": "WS_AOS_AQUATIC_ILLUSIONS_RETALIATION",
       "name": "Aquatic Illusions Retaliation",
       "description": "",
@@ -3316,6 +3392,7 @@
   "WS_AOS_FUSIL_CANNON": [
     {
       "level": 1,
+      "sortOrderInMenu": 76,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_AOS_FUSIL_CANNON",
@@ -3334,7 +3411,7 @@
       "duration": 2000,
       "power": 1,
       "area": 1,
-      "speed": 1,
+      "speed": 2.2,
       "amount": 1,
       "penetrating": 1,
       "intervalDependsOnDuration" : true,
@@ -3344,6 +3421,9 @@
       ],
       "factionKeywords": [
         "CITIES_OF_SIGMAR"
+      ],
+      "keywords": [
+        "CANNON_USER"
       ]
     },
     {
@@ -3374,6 +3454,7 @@
   "WS_AOS_LONG_FUSIL": [
     {
       "level": 1,
+      "sortOrderInMenu": 77,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_AOS_LONG_FUSIL",
@@ -3413,6 +3494,7 @@
   "WS_AOS_BOLTSTORM_PISTOL": [
     {
       "level": 1,
+      "sortOrderInMenu": 78,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_AOS_BOLTSTORM_PISTOL",
@@ -3474,6 +3556,7 @@
   "WS_AOS_TYPHOON_CROSSBOW": [
     {
       "level": 1,
+      "sortOrderInMenu": 79,
       "sealable": true,
       "bulletType": "WS_AOS_TYPHOON_CROSSBOW",
       "name": "Typhoon Crossbow",
@@ -3508,6 +3591,7 @@
   "WS_AOS_GRANDBLADE": [
     {
       "level": 1,
+      "sortOrderInMenu": 80,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_GRANDBLADE",
@@ -3571,6 +3655,7 @@
   "WS_AOS_CELESTIAL_GREATSWORD": [
     {
       "level": 1,
+      "sortOrderInMenu": 81,
       "sealable": true,
       "bulletType": "WS_AOS_CELESTIAL_GREATSWORD",
       "name": "Celestial Greatsword",
@@ -3614,6 +3699,7 @@
   "WS_AOS_CYCLONE_SWORD": [
     {
       "level": 1,
+      "sortOrderInMenu": 82,
       "sealable": true,
       "bulletType": "WS_AOS_CYCLONE_SWORD",
       "price": 0,
@@ -3681,6 +3767,7 @@
   "WS_AOS_VOICE_OF_THE_GOD_KING": [
     {
       "level": 1,
+      "sortOrderInMenu": 83,
       "sealable": true,
       "bulletType": "WS_AOS_VOICE_OF_THE_GOD_KING",
       "damageType": "SHOCK",
@@ -3728,6 +3815,7 @@
   "WS_AOS_VOICE_OF_THE_GOD_KING_DAMAGE_ZONE":[
     {
       "level": 1,
+      "sortOrderInMenu": 84,
       "bulletType": "WS_AOS_VOICE_OF_THE_GOD_KING_DAMAGE_ZONE",
       "name": "Voice of the God-King - Damage Zone",
       "description": "",
@@ -3755,6 +3843,7 @@
   "WS_AOS_VOICE_OF_THE_GOD_KING_RETALIATION":[
     {
       "level": 1,
+      "sortOrderInMenu": 85,
       "bulletType": "WS_AOS_VOICE_OF_THE_GOD_KING_RETALIATION",
       "name": "Voice of the God-King - Retaliation",
       "description": "",
@@ -3780,6 +3869,7 @@
   "WS_AOS_FLINTLOCK_PISTOLS": [
     {
       "level": 1,
+      "sortOrderInMenu": 86,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_FLINTLOCK_PISTOLS",
@@ -3845,6 +3935,7 @@
   "WS_AOS_ANTI_WIZARD_FLINTLOCK": [
     {
       "level": 1,
+      "sortOrderInMenu": 87,
       "sealable": true,
       "bulletType": "WS_AOS_ANTI_WIZARD_FLINTLOCK",
       "name": "Anti-Wizard Flintlock",
@@ -3866,7 +3957,7 @@
       "poolLimit": 40,
       "rarity": 1,
       "interval": 3500,
-      "repeatInterval": 0,
+      "repeatInterval": 200,
       "power": 4,
       "area": 1,
       "speed": 8,
@@ -3888,6 +3979,7 @@
   "WS_AOS_ANTI_WIZARD_FLINTLOCK_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 88,
       "bulletType": "WS_AOS_ANTI_WIZARD_FLINTLOCK_EXPLOSION",
       "name": "Anti-Wizard Flintlock Explosion",
       "description": "",
@@ -3915,6 +4007,7 @@
   "WS_AOS_FYRESLAYER_AXE": [
     {
       "level": 1,
+      "sortOrderInMenu": 89,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_FYRESLAYER_AXE",
@@ -3973,6 +4066,7 @@
   "WS_AOS_ZANGROM_THAZ": [
     {
       "level": 1,
+      "sortOrderInMenu": 90,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_ZANGROM_THAZ",
@@ -4015,6 +4109,7 @@
   "WS_AOS_ZANGROM_THAZ_DAMAGE_ZONE": [
     {
       "level": 1,
+      "sortOrderInMenu": 91,
       "bulletType": "WS_AOS_ZANGROM_THAZ_DAMAGE_ZONE",
       "name": "Zangrom Thaz Damage Zone",
       "description": "",
@@ -4038,6 +4133,7 @@
   "WS_AOS_ZANGROM_THAZ_HEAD": [
     {
       "level": 1,
+      "sortOrderInMenu": 92,
       "bulletType": "WS_AOS_ZANGROM_THAZ_HEAD",
       "name": "Zangrom Thaz Axe Head",
       "description": "",
@@ -4062,6 +4158,7 @@
   "WS_AOS_STORMCHARGED_HAMMER": [
     {
       "level": 1,
+      "sortOrderInMenu": 93,
       "sealable": true,
       "bulletType": "WS_AOS_STORMCHARGED_HAMMER",
       "damageType": "SHOCK",
@@ -4129,6 +4226,7 @@
   "WS_AOS_STORMCHARGED_HAMMER_LIGHTNING": [
     {
       "level": 1,
+      "sortOrderInMenu": 94,
       "bulletType": "WS_AOS_STORMCHARGED_HAMMER_LIGHTNING",
       "name": "Stormcharged Hammer Lightning",
       "description": "",
@@ -4158,6 +4256,7 @@
   "WS_AOS_USKAVAR_THE_SUNDERER": [
     {
       "level": 1,
+      "sortOrderInMenu": 95,
       "sealable": true,
       "bulletType": "WS_AOS_USKAVAR_THE_SUNDERER",
       "price": 0,
@@ -4215,6 +4314,7 @@
   "WS_AOS_USKAVAR_THE_SUNDERER_TRAIL":[
     {
       "level": 1,
+      "sortOrderInMenu": 96,
       "bulletType": "WS_AOS_USKAVAR_THE_SUNDERER_TRAIL",
       "name": "Uskavar the Sunderer Trail",
       "description": "",
@@ -4243,6 +4343,7 @@
   "WS_AOS_USKAVAR_THE_SUNDERER_IMPACT":[
     {
       "level": 1,
+      "sortOrderInMenu": 97,
       "bulletType": "WS_AOS_USKAVAR_THE_SUNDERER_IMPACT",
       "name": "Uskavar the Sunderer Impact",
       "description": "",
@@ -4270,6 +4371,7 @@
   "WS_AOS_USKAVAR_THE_SUNDERER_CRACK":[
     {
       "level": 1,
+      "sortOrderInMenu": 98,
       "bulletType": "WS_AOS_USKAVAR_THE_SUNDERER_CRACK",
       "name": "Uskavar the Sunderer Crack",
       "description": "",
@@ -4298,6 +4400,7 @@
   "WS_AOS_GHAL_MARAZ": [
     {
       "level": 1,
+      "sortOrderInMenu": 99,
       "sealable": true,
       "bulletType": "WS_AOS_GHAL_MARAZ",
       "name": "Ghal Maraz",
@@ -4344,6 +4447,7 @@
   "WS_AOS_GHAL_MARAZ_RAY": [
     {
       "level": 1,
+      "sortOrderInMenu": 100,
       "bulletType": "WS_AOS_GHAL_MARAZ_RAY",
       "name": "Ghal Maraz Ray",
       "description": "",
@@ -4373,6 +4477,7 @@
   "WS_AOS_BRAZIER_STAFF": [
     {
       "level": 1,
+      "sortOrderInMenu": 101,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AOS_BRAZIER_STAFF",
@@ -4440,6 +4545,7 @@
   "WS_AOS_BRAZIER_STAFF_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 102,
       "bulletType": "WS_AOS_BRAZIER_STAFF_EXPLOSION",
       "name": "Brazier Staff Explosion",
       "description": "",
@@ -4467,6 +4573,7 @@
   "WS_AOS_MASTER_OF_RUNES": [
     {
       "level": 1,
+      "sortOrderInMenu": 103,
       "isEvolution": true,
       "isUnlocked": false,
       "sealable": true,
@@ -4512,6 +4619,7 @@
   "WS_AOS_MASTER_OF_RUNES_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 104,
       "bulletType": "WS_AOS_MASTER_OF_RUNES_EXPLOSION",
       "name": "Master of Runes Explosion",
       "description": "",
@@ -4539,6 +4647,7 @@
   "WS_AOS_MASTER_OF_RUNES_EXPLOSION_BURST": [
     {
       "level": 1,
+      "sortOrderInMenu": 105,
       "bulletType": "WS_AOS_MASTER_OF_RUNES_EXPLOSION_BURST",
       "name": "Master of Runes Explosion Burst",
       "description": "",
@@ -4566,6 +4675,7 @@
   "WS_AOS_TWIN_TAILED_CAT": [
     {
       "level": 1,
+      "sortOrderInMenu": 106,
       "sealable": true,
       "bulletType": "WS_AOS_TWIN_TAILED_CAT",
       "name": "Twin-Tailed Cat",
@@ -4627,6 +4737,7 @@
   "WS_AOS_ENCHANTED_GLOVE": [
     {
       "level": 1,
+      "sortOrderInMenu": 107,
       "sealable": true,
       "bulletType": "WS_AOS_ENCHANTED_GLOVE",
       "name": "Enchanted Glove",
@@ -4666,6 +4777,7 @@
   "WS_AOS_BLADE_OF_THE_HIGH_HEAVENS":[
     {
       "level": 1,
+      "sortOrderInMenu": 108,
       "sealable":  true,
       "bulletType": "WS_AOS_BLADE_OF_THE_HIGH_HEAVENS",
       "name": "Blade Of the High Heavens",
@@ -4734,6 +4846,7 @@
   "WS_AOS_THENGAVAR": [
     {
       "level": 1,
+      "sortOrderInMenu": 109,
       "sealable": true,
       "bulletType": "WS_AOS_THENGAVAR",
       "name": "Thengavar",
@@ -4789,6 +4902,7 @@
   "WS_AOS_THENGAVAR_EXPLOSION_BURST": [
     {
       "level": 1,
+      "sortOrderInMenu": 110,
       "bulletType": "WS_AOS_THENGAVAR_EXPLOSION_BURST",
       "name": "Thengavar Explosion (Burst)",
       "description": "",
@@ -4813,6 +4927,7 @@
   "WS_AOS_THENGAVAR_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 111,
       "bulletType": "WS_AOS_THENGAVAR_EXPLOSION",
       "name": "Thengavar Explosion (Damage Zone)",
       "description": "",
@@ -4838,6 +4953,7 @@
   "WS_AOS_POISONED_THROWING_KNIVES": [
     {
       "level": 1,
+      "sortOrderInMenu": 112,
       "sealable": true,
       "bulletType": "WS_AOS_POISONED_THROWING_KNIVES",
       "damageType": "POISON",
@@ -4906,6 +5022,7 @@
   "WS_AOS_BLADED_VORTEX": [
     {
       "level": 1,
+      "sortOrderInMenu": 113,
       "sealable": true,
       "bulletType": "WS_AOS_BLADED_VORTEX",
       "damageType": "POISON",
@@ -4950,6 +5067,7 @@
   "WS_AOS_ROPE_AND_GRAPNEL": [
     {
       "level": 1,
+      "sortOrderInMenu": 114,
       "sealable": true,
       "bulletType": "WS_AOS_ROPE_AND_GRAPNEL",
       "name": "Rope and Grapnel",
@@ -5011,6 +5129,7 @@
   "WS_AOS_GHOST_OF_RHEA":  [
     {
       "level": 1,
+      "sortOrderInMenu": 115,
       "placeholder": true,
       "sealable": true,
       "bulletType": "WS_AOS_GHOST_OF_RHEA",
@@ -5052,6 +5171,7 @@
   "WS_AOS_GHOST_OF_RHEA_DAMAGE_ZONE":  [
     {
       "placeholder": true,
+      "sortOrderInMenu": 116,
       "level": 1,
       "bulletType": "WS_AOS_GHOST_OF_RHEA_DAMAGE_ZONE",
       "price": 0,
@@ -5082,6 +5202,7 @@
   "WS_AOS_MYSTICAL_WARD": [
     {
       "level": 1,
+      "sortOrderInMenu": 117,
       "sealable": true,
       "bulletType": "WS_AOS_MYSTICAL_WARD",
       "name": "Mystical Ward",
@@ -5139,6 +5260,7 @@
   "WS_AOS_WARDING_LANTERN": [
     {
       "level": 1,
+      "sortOrderInMenu": 118,
       "placeholder": true,
       "sealable": true,
       "bulletType": "WS_AOS_WARDING_LANTERN",
@@ -5163,6 +5285,9 @@
       "charges": 3,
       "hitVfx": "Fire",
       "hitsWalls": false,
+      "statusEffects": [
+        "BURNING"
+      ],
       "isEvolution": true,
       "evolvesFrom": [
         "WS_AOS_MYSTICAL_WARD"
@@ -5183,6 +5308,7 @@
   "WS_AOS_WARDING_LANTERN_RETALIATION":[
     {
       "level": 1,
+      "sortOrderInMenu": 119,
       "bulletType": "WS_AOS_WARDING_LANTERN_RETALIATION",
       "name": "Warding Lantern Retaliation",
       "description": "",
@@ -5211,6 +5337,7 @@
   "WS_AOS_EXOTIC_WEAPONRY": [
     {
       "level": 1,
+      "sortOrderInMenu": 120,
       "sealable": true,
       "name": "Exotic Weaponry",
       "description": "Base weapon selection.",
@@ -5245,6 +5372,7 @@
   "WS_AOS_ARTEFACTS_OF_POWER": [
     {
       "level": 1,
+      "sortOrderInMenu": 121,
       "sealable": true,
       "name": "Artefacts Of Power",
       "description": "Evolved weapon selection.",
@@ -5278,6 +5406,7 @@
   "WS_AOS_MASTER_RUNE": [
     {
       "level": 1,
+      "sortOrderInMenu": 122,
       "sealable": true,
       "isUnlocked": false,
       "hidden": true,
@@ -5297,6 +5426,7 @@
   "WS_AOS_NULL_PENDANT": [
     {
       "level": 1,
+      "sortOrderInMenu": 123,
       "sealable": true,
       "isUnlocked": false,
       "hidden": true,
@@ -5334,6 +5464,7 @@
   "WS_AOS_CINDERBLAST_BOMB": [
     {
       "level": 1,
+      "sortOrderInMenu": 124,
       "bulletType": "WS_AOS_CINDERBLAST_BOMB",
       "name": "Cinderblast Bomb",
       "description": "PLACEHOLDER",
@@ -5367,6 +5498,7 @@
   "WS_AOS_CINDERBLAST_BOMB_EXPLOSION": [
     {
       "level": 1,
+      "sortOrderInMenu": 125,
       "bulletType": "WS_AOS_CINDERBLAST_BOMB_EXPLOSION",
       "name": "Cinderblast Bomb Explosion",
       "description": "",
@@ -5394,6 +5526,7 @@
   "WS_AOS_QUICKSILVER_SWORDS": [
     {
       "level": 1,
+      "sortOrderInMenu": 126,
       "bulletType": "WS_AOS_QUICKSILVER_SWORDS",
       "price": 400,
       "name": "Quicksilver Swords",
@@ -5447,6 +5580,7 @@
   "WS_AOS_GNASHING_JAWS": [
     {
       "level": 1,
+      "sortOrderInMenu": 127,
       "bulletType": "WS_AOS_GNASHING_JAWS",
       "name": "Gnashing Jaws",
       "description": "",
@@ -5482,6 +5616,7 @@
   "WS_AOS_GNASHING_JAWS_DAMAGING_TRAIL": [
     {
       "level": 1,
+      "sortOrderInMenu": 128,
       "bulletType": "WS_AOS_GNASHING_JAWS_DAMAGING_TRAIL",
       "name": "Gnashing Jaws Damaging Trail",
       "description": "",
@@ -5505,6 +5640,7 @@
   "WS_AOS_EMERALD_LIFESWARM_RETALIATION":[
     {
       "level": 1,
+      "sortOrderInMenu": 129,
       "bulletType": "WS_AOS_EMERALD_LIFESWARM_RETALIATION",
       "name": "Emerald Lifeswarm Retaliation",
       "description": "",
@@ -5534,6 +5670,7 @@
   "WS_AOS_PRISMATIC_PALISADE":[
     {
       "level": 1,
+      "sortOrderInMenu": 130,
       "bulletType": "WS_AOS_PRISMATIC_PALISADE_REBOUND",
       "name": "Prismatic Palisade",
       "description": "",
@@ -5565,6 +5702,7 @@
   "WS_AOS_CHRONOMANTIC_COG":[
     {
       "level": 1,
+      "sortOrderInMenu": 131,
       "bulletType": "WS_AOS_CHRONOMANTIC_COG",
       "name": "Chronomantic Cog",
       "description": "",
@@ -5596,6 +5734,7 @@
   "WS_AOS_PRISMATIC_PALISADE_REBOUND":[
     {
       "level": 1,
+      "sortOrderInMenu": 132,
       "bulletType": "WS_AOS_PRISMATIC_PALISADE_REBOUND",
       "name": "Prismatic Palisade",
       "description": "",
@@ -5626,6 +5765,7 @@
   "WS_AOS_PRISMATIC_PALISADE_KNOCKBACK":[
     {
       "level": 1,
+      "sortOrderInMenu": 133,
       "bulletType": "WS_AOS_PRISMATIC_PALISADE_KNOCKBACK",
       "name": "Prismatic Palisade Knockback",
       "description": "",
@@ -5656,6 +5796,7 @@
   "WS_AOS_SUFFOCATING_GRAVETIDE_WEAPON":[
     {
       "level": 1,
+      "sortOrderInMenu": 134,
       "bulletType": "WS_AOS_SUFFOCATING_GRAVETIDE_WEAPON",
       "name": "Suffocating Gravetide",
       "description": "",
@@ -5688,6 +5829,7 @@
   "WS_AOS_MALEVOLENT_MAELSTROM":[
     {
       "level": 1,
+      "sortOrderInMenu": 135,
       "bulletType": "WS_AOS_MALEVOLENT_MAELSTROM",
       "name": "Malevolent_Maelstrom",
       "description": "",
@@ -5718,6 +5860,7 @@
   "WS_AOS_ARC_THE_REALM_OF_GHYRAN": [
     {
       "level": 1,
+      "sortOrderInMenu": 136,
       "bulletType": "WS_AOS_ARC_THE_REALM_OF_GHYRAN",
       "name": "The Realm of Ghyran",
       "description": "",
@@ -5748,6 +5891,7 @@
   "WS_VETERANCY": [
     {
       "level": 1,
+      "sortOrderInMenu": 137,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_VETERANCY",
@@ -5781,6 +5925,7 @@
   "WS_STRENGTH": [
     {
       "level": 1,
+      "sortOrderInMenu": 138,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_STRENGTH",
@@ -5813,6 +5958,7 @@
   "WS_SAVES": [
     {
       "level": 1,
+      "sortOrderInMenu": 139,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_SAVES",
@@ -5845,6 +5991,7 @@
   "WS_RELOAD": [
     {
       "level": 1,
+      "sortOrderInMenu": 140,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_RELOAD",
@@ -5877,6 +6024,7 @@
   "WS_WOUNDS": [
     {
       "level": 1,
+      "sortOrderInMenu": 141,
       "isUnlocked": true,
       "sealable": true,
       "bulletType": "WS_WOUNDS",
@@ -5909,6 +6057,7 @@
   "WS_TOUGHNESS": [
     {
       "level": 1,
+      "sortOrderInMenu": 142,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_TOUGHNESS",
@@ -5942,6 +6091,7 @@
   "WS_RANGE": [
     {
       "level": 1,
+      "sortOrderInMenu": 143,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_RANGE",
@@ -5974,6 +6124,7 @@
   "WS_SUSTAIN": [
     {
       "level": 1,
+      "sortOrderInMenu": 144,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_SUSTAIN",
@@ -6006,6 +6157,7 @@
   "WS_ATTACKS": [
     {
       "level": 1,
+      "sortOrderInMenu": 145,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_ATTACKS",
@@ -6029,6 +6181,7 @@
   "WS_SKILL": [
     {
       "level": 1,
+      "sortOrderInMenu": 146,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_SKILL",
@@ -6061,6 +6214,7 @@
   "WS_MOVE": [
     {
       "level": 1,
+      "sortOrderInMenu": 147,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_MOVE",
@@ -6094,6 +6248,7 @@
   "WS_AURA": [
     {
       "level": 1,
+      "sortOrderInMenu": 148,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_AURA",
@@ -6128,6 +6283,7 @@
   "WS_CHANCE": [
     {
       "level": 1,
+      "sortOrderInMenu": 149,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_CHANCE",
@@ -6162,6 +6318,7 @@
   "WS_TITHE": [
     {
       "level": 1,
+      "sortOrderInMenu": 150,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_TITHE",
@@ -6195,6 +6352,7 @@
   "WS_CORRUPTION": [
     {
       "level": 1,
+      "sortOrderInMenu": 151,
       "isUnlocked": false,
       "sealable": true,
       "bulletType": "WS_CORRUPTION",
@@ -6228,6 +6386,7 @@
   "WS_REDEPLOYMENT": [
     {
       "level": 1,
+      "sortOrderInMenu": 152,
       "isUnlocked": false,
       "sealable": true,
       "hidden": false,
@@ -6253,6 +6412,7 @@
   "WS_INVULNERABILITY": [
     {
       "level": 1,
+      "sortOrderInMenu": 153,
       "isUnlocked": false,
       "sealable": true,
       "hidden": true,
@@ -6287,6 +6447,7 @@
   "WS_NULN_OIL": [
     {
       "level": 1,
+      "sortOrderInMenu": 154,
       "sealable": true,
       "bulletType": "WS_NULN_OIL",
       "damageType": "NULL",
@@ -6356,6 +6517,7 @@
   "WS_MORDANT_EARTH": [
     {
       "placeholder": true,
+      "sortOrderInMenu": 155,
       "level": 1,
       "sealable": true,
       "bulletType": "WS_MORDANT_EARTH",
@@ -6398,6 +6560,7 @@
   "WS_D6_DICE": [
     {
       "level": 1,
+      "sortOrderInMenu": 156,
       "sealable": true,
       "bulletType": "WS_D6_DICE",
       "price": 400,
@@ -6471,6 +6634,7 @@
   "WS_SUSTAINED_FIRE_DICE": [
     {
       "level": 1,
+      "sortOrderInMenu": 157,
       "sealable": true,
       "bulletType": "WS_SUSTAINED_FIRE_DICE",
       "price": 400,
@@ -6512,6 +6676,7 @@
   "WS_ABILITY": [
     {
       "level": 1,
+      "sortOrderInMenu": 158,
       "sealable": true,
       "hidden": false,
       "bulletType": "WS_ABILITY",
@@ -6585,6 +6750,7 @@
   "WS_EXTINGUISH": [
   {
     "level": 1,
+    "sortOrderInMenu": 159,
     "bulletType": "WS_EXTINGUISH",
     "name": "Extinguish",
     "description": "Lights out",

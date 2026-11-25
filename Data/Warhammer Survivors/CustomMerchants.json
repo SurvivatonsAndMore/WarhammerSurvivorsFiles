@@ -1,5 +1,6 @@
 {
-
+  // 40K
+  
   "WS_40K_DAEDALOSUS": {
     "merchantCharacter": "WS_40K_DAEDALOSUS",
     "portraitSprite": "Portrait_Technoarcheologist.png",
@@ -7,27 +8,32 @@
     "staticSprite": "C_Technoarcheologist_01",
     "staticSpriteTexture": "character_technoarcheologist",
     "textLocKey": "lang/ws_40K_merchant1_title",
+    // Normal inventory Weapons (post trade agreement (if applicable))
     "merchantInventory": [
       "WS_40K_BOLTGUN",
       "WS_40K_ARCHEOTECH"
-    ], //Normal inventory Weapons (post trade agreement (if applic))
+    ],
+    // Normal inventory Items (post trade agreement (if applicable))
     "merchantInventoryItems": [
       "WS_40K_RELIC_TELEPORTARIUM_STC",
       "WS_40K_PROMETHIUM_CANISTER",
       "WS_40K_MEDICAE_BAG"
-    ],//Normal inventory Items (post trade agreement (if applic))
-    "merchantInventoryLimited": [], //inventory Weapons for limited inventory(pre trade agreement (if applic))
-    "merchantInventoryItemsLimited": [],//inventory Items for limited inventory(pre trade agreement (if applic))
+    ],
+    // Inventory Weapons for limited inventory (pre-trade agreement (if applicable))
+    "merchantInventoryLimited": [],
+    // Inventory Items for limited inventory (pre-trade agreement (if applicable))
+    "merchantInventoryItemsLimited": [],
+    // Limits the amount of an item that can be sold per run
     "merchantInventoryItemLimits": [
       {
         "MerchantInventory": "WS_40K_MEDICAE_BAG",
-        "Amount" : 1
+        "Amount": 1
       },
       {
         "MerchantInventory": "WS_40K_PROMETHIUM_CANISTER",
         "Amount": 1
       }
-    ], // Limits the amount of an item that can be sold per run
+    ],
     "materialType": "Wilson_EnemyOutline",
     "customMaterialProps": {
       "outline": {
@@ -46,11 +52,11 @@
     "staticSpriteTexture": "character_techpriest_manipulus",
     "textLocKey": "lang/ws_40K_merchant2_title",
     "merchantInventory": [],
-	"merchantInventoryItems": [
-      "DUMMY_SKIP",       // WS_DUMMY_SKIP is override type
-      "DUMMY_BANISH",     // WS_DUMMY_BANISH is override type
-      "DUMMY_REROLL",     // WS_DUMMY_REROLL is override type
-      "DUMMY_ARC",        // WS_40K_DUMMY_ARCANA is override type
+    "merchantInventoryItems": [
+      "DUMMY_SKIP", // WS_DUMMY_SKIP is override type
+      "DUMMY_BANISH", // WS_DUMMY_BANISH is override type
+      "DUMMY_REROLL", // WS_DUMMY_REROLL is override type
+      "DUMMY_ARC", // WS_40K_DUMMY_ARCANA is override type
 //      "RELIC_GOLDENEGG",  // WS_40K_MUTAGEN is override type
       "WS_RELIC_BROKEN_SWORD",
       "WS_RELIC_HUNTING_TRAP"
@@ -60,7 +66,7 @@
     "merchantInventoryItemLimits": [
       {
         "MerchantInventory": "DUMMY_SKIP",
-        "Amount" : 3
+        "Amount": 3
       },
       {
         "MerchantInventory": "DUMMY_BANISH",
@@ -73,12 +79,13 @@
       {
         "MerchantInventory": "DUMMY_ARC",
         "Amount": 1
-      },
+      }
 //      {
 //        "MerchantInventory": "RELIC_GOLDENEGG",
 //        "Amount": 3
 //      }
-    ], // Limits the amount of an item that can be sold per run
+    ],
+    // Limits the amount of an item that can be sold per run
     "materialType": "Wilson_EnemyOutline",
     "customMaterialProps": {
       "outline": {
@@ -88,6 +95,8 @@
       }
     }
   },
+  
+  // AOS
   
   "WS_AOS_BROKK": {
     "merchantCharacter": "WS_AOS_BROKK",
@@ -113,7 +122,7 @@
     "merchantInventoryItemLimits": [
       {
         "MerchantInventory": "WS_AOS_AQUA_GHYRANIS_VESSEL",
-        "Amount" : 1
+        "Amount": 1
       }
     ],
     "materialType": "Wilson_EnemyOutline",
@@ -135,22 +144,22 @@
     "merchantInventory": [],
     "merchantInventoryItems": [
       "WS_AOS_RELIC_TRADE_AGREEMENT_BARAK_MHORNAR",
-      "DUMMY_SKIP",       // WS_DUMMY_SKIP is override type
-      "DUMMY_BANISH",     // WS_DUMMY_BANISH is override type
-      "DUMMY_REROLL",     // WS_DUMMY_REROLL is override type
-      "DUMMY_ARC",        // WS_AOS_DUMMY_ARCANA is override type
+      "DUMMY_SKIP", // WS_DUMMY_SKIP is override type
+      "DUMMY_BANISH", // WS_DUMMY_BANISH is override type
+      "DUMMY_REROLL", // WS_DUMMY_REROLL is override type
+      "DUMMY_ARC", // WS_AOS_DUMMY_ARCANA is override type
 //      "RELIC_GOLDENEGG",  // WS_AOS_VARANITE is override type
       "WS_RELIC_BROKEN_SWORD",
       "WS_RELIC_HUNTING_TRAP"
     ],
     "merchantInventoryLimited": [],
     "merchantInventoryItemsLimited": [
-        "WS_AOS_RELIC_TRADE_AGREEMENT_BARAK_MHORNAR"
+      "WS_AOS_RELIC_TRADE_AGREEMENT_BARAK_MHORNAR"
     ],
     "merchantInventoryItemLimits": [
       {
         "MerchantInventory": "DUMMY_SKIP",
-        "Amount" : 3
+        "Amount": 3
       },
       {
         "MerchantInventory": "DUMMY_BANISH",
@@ -163,7 +172,7 @@
       {
         "MerchantInventory": "DUMMY_ARC",
         "Amount": 1
-      },
+      }
 //      {
 //        "MerchantInventory": "RELIC_GOLDENEGG",
 //        "Amount": 3

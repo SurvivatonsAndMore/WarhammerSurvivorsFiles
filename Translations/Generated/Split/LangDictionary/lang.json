@@ -2056,23 +2056,6 @@
       "uk": "#N/A"
     }
   },
-  "musicpanel_lockSelected": {
-    "_value": {
-      "en": "Lock Selected",
-      "fr": "#N/A",
-      "it": "#N/A",
-      "de": "#N/A",
-      "es": "#N/A",
-      "ja": "#N/A",
-      "ko": "#N/A",
-      "pl": "#N/A",
-      "pt-BR": "#N/A",
-      "ru": "#N/A",
-      "zh-CN": "#N/A",
-      "tr": "#N/A",
-      "uk": "#N/A"
-    }
-  },
   "musicpanel_modifier": {
     "_value": {
       "en": "Modifier",
@@ -13769,6 +13752,482 @@
       "zh-CN": "关闭动态背景",
       "tr": "Hareketli Arka Planı Devre Dışı Bırak",
       "uk": "Вимкнути рухомий фон"
+    }
+  },
+  "ws_full_equipment_evolvedWeapons": {
+    "_value": {
+      "en": "Evolved Weapons",
+      "fr": "Armes améliorées",
+      "it": "Armi evolute",
+      "de": "Weiterentwickelte Waffen",
+      "es": "Armas evolucionadas",
+      "ja": "進化済みの武器",
+      "ko": "진화한 무기",
+      "pl": "Ulepszone bronie",
+      "pt-BR": "Armas Evoluídas",
+      "ru": "Усовершенствованное оружие",
+      "zh-CN": "进阶版武器",
+      "tr": "Gelişmiş Silahlar",
+      "uk": "Удосконалена зброя"
+    }
+  },
+  "stageSelection_anomalies": {
+    "_value": {
+      "en": "Anomalies:",
+      "fr": "Anomalies:",
+      "it": "Anomalie:",
+      "de": "Anomalien:",
+      "es": "Anomalías:",
+      "ja": "異常現象：",
+      "ko": "이상 현상 :",
+      "pl": "Anomalie:",
+      "pt-BR": "Anomalias:",
+      "ru": "Аномалии:",
+      "zh-CN": "异常：",
+      "tr": "Anomaliler:",
+      "uk": "Аномалії:"
+    }
+  },
+  "ws_collection_info": {
+    "_value": {
+      "en": "Information",
+      "fr": "Informations",
+      "it": "Informazioni",
+      "de": "Informationen",
+      "es": "Información",
+      "ja": "情報",
+      "ko": "정보",
+      "pl": "Informacje",
+      "pt-BR": "Informação",
+      "ru": "Информация",
+      "zh-CN": "信息",
+      "tr": "Bilgi",
+      "uk": "Інформація"
+    }
+  },
+  "weaponLevelUp_critChance": {
+    "_value": {
+      "en": "Critical chance increases by +%0%",
+      "fr": "Chance de coup critique augmentée de %0%.",
+      "it": "La probabilità di critico aumenta del +%0%",
+      "de": "Kritische Trefferchance steigt um +%0 %.",
+      "es": "Probabilidad de crítico aumentada en +%0%.",
+      "ja": "クリティカル率+%0%",
+      "ko": "치명타 확률이 +%0% 증가합니다.",
+      "pl": "Szansa na trafienie krytyczne wzrasta o %0%.",
+      "pt-BR": "A chance de acerto crítico aumenta em %0%.",
+      "ru": "Шанс критического удара: +%0%",
+      "zh-CN": "暴击几率提升+%0%。",
+      "tr": "Kritik vuruş şansı +%0% artar.",
+      "uk": "Крит. шанс збільшено +%0%"
+    }
+  },
+  "secrets_popup_incantationFailed": {
+    "_value": {
+      "en": "Incantation Failed",
+      "fr": "Incantation échouée",
+      "it": "Incantesimo non riuscito",
+      "de": "Anrufung fehlgeschlagen",
+      "es": "Conjuro fallido",
+      "ja": "詠唱失敗",
+      "ko": "주문 실패",
+      "pl": "Nieudana inkantacja",
+      "pt-BR": "Encantamento falhou",
+      "ru": "Не удалось применить заклинание",
+      "zh-CN": "咒文未能生效",
+      "tr": "Tılsımlı Sözler Başarısız Oldu",
+      "uk": "Не вдалося виконати замовляння"
+    }
+  },
+  "secrets_popup_incantationAlreadyCompleted": {
+    "_value": {
+      "en": "This incantation has already been revealed!",
+      "fr": "Cette incantation a déjà été révélée !",
+      "it": "Questo incantesimo è stato già rivelato!",
+      "de": "Diese Anrufung wurde bereits enthüllt!",
+      "es": "¡Este conjuro ya ha sido revelado!",
+      "ja": "この詠唱はすでに解読済みです！",
+      "ko": "이 주문은 이미 밝혀졌습니다!",
+      "pl": "Ta inkantacja została już odkryta!",
+      "pt-BR": "Esse encantamento já foi revelado!",
+      "ru": "Это заклинание уже открыто!",
+      "zh-CN": "此咒文已被揭示！",
+      "tr": "Bu tılsımlı sözler zaten açığa çıkarıldı!",
+      "uk": "Це замовляння вже використане!"
+    }
+  },
+  "secrets_popup_incantationIncorrect": {
+    "_value": {
+      "en": "Your incantation was not accepted.",
+      "fr": "Votre incantation n'a pas été acceptée.",
+      "it": "Il tuo incantesimo non è stato accettato.",
+      "de": "Deine Anrufung wurde nicht angenommen.",
+      "es": "Tu conjuro no ha sido aceptado.",
+      "ja": "詠唱が受け付けられませんでした。",
+      "ko": "주문이 받아들여지지 않았습니다.",
+      "pl": "Twoja inkantacja nie została przyjęta.",
+      "pt-BR": "Seu encantamento não foi aceito.",
+      "ru": "Ваше заклинание не принято.",
+      "zh-CN": "你的咒文未获回应。",
+      "tr": "Tılsımlı sözlerin kabul edilmedi.",
+      "uk": "Ваше замовляння не прийняте."
+    }
+  },
+  "ws_splash_start_mobile": {
+    "_value": {
+      "en": "Touch to start",
+      "fr": "Appuyez pour démarrer",
+      "it": "Tocca per iniziare",
+      "de": "Zum Starten tippen",
+      "es": "Toca para empezar",
+      "ja": "タッチして開始",
+      "ko": "터치하여 시작",
+      "pl": "Dotknij, aby rozpocząć",
+      "pt-BR": "Toque para começar",
+      "ru": "Коснитесь, чтобы начать",
+      "zh-CN": "轻触屏幕开始",
+      "tr": "Başlamak için dokun",
+      "uk": "Натисніть, щоб розпочати"
+    }
+  },
+  "ws_infoModal_weaponInformation": {
+    "_value": {
+      "en": "Weapon Information",
+      "fr": "Informations sur l'arme",
+      "it": "Informazioni sull'arma",
+      "de": "Waffeninformationen",
+      "es": "Información del arma",
+      "ja": "武器情報",
+      "ko": "무기 정보",
+      "pl": "Informacje o broni",
+      "pt-BR": "Informações sobre a arma",
+      "ru": "Информация об оружии",
+      "zh-CN": "武器信息",
+      "tr": "Silah Bilgisi",
+      "uk": "Інформація про зброю"
+    }
+  },
+  "ws_infoModal_furtherInformation": {
+    "_value": {
+      "en": "Further Information",
+      "fr": "Informations détaillées",
+      "it": "Ulteriori informazioni",
+      "de": "Weitere Informationen",
+      "es": "Información adicional",
+      "ja": "詳細情報",
+      "ko": "추가 정보",
+      "pl": "Więcej informacji",
+      "pt-BR": "Mais informações",
+      "ru": "Дополнительная информация",
+      "zh-CN": "更多信息",
+      "tr": "Ek Bilgiler",
+      "uk": "Подальша інформація"
+    }
+  },
+  "ws_infoModal_damageType": {
+    "_value": {
+      "en": "Damage Type",
+      "fr": "Type de dégâts",
+      "it": "Tipo di danno",
+      "de": "Schadensart",
+      "es": "Tipo de daño",
+      "ja": "ダメージタイプ",
+      "ko": "피해 유형",
+      "pl": "Typ obrażeń",
+      "pt-BR": "Tipo de dano",
+      "ru": "Тип урона",
+      "zh-CN": "伤害类型",
+      "tr": "Hasar Tipi",
+      "uk": "Тип шкоди"
+    }
+  },
+  "ws_infoModal_statusEffects": {
+    "_value": {
+      "en": "Status Effects",
+      "fr": "Effets de statut",
+      "it": "Effetti di stato",
+      "de": "Statuseffekte",
+      "es": "Efectos de estado",
+      "ja": "状態異常",
+      "ko": "상태 효과",
+      "pl": "Efekty statusu",
+      "pt-BR": "Efeitos de estado",
+      "ru": "Статусные эффекты",
+      "zh-CN": "状态效果",
+      "tr": "Durum Etkileri",
+      "uk": "Ефекти станів"
+    }
+  },
+  "ws_infoModal_canEquip": {
+    "_value": {
+      "en": "Can Equip:",
+      "fr": "Peut équiper :",
+      "it": "Può equipaggiare:",
+      "de": "Geeignet für:",
+      "es": "Puede equipar:",
+      "ja": "装備可能：",
+      "ko": "장착 가능:",
+      "pl": "Może używać:",
+      "pt-BR": "Pode equipar:",
+      "ru": "Доступная экипировка:",
+      "zh-CN": "可装备：",
+      "tr": "Kuşanabilir:",
+      "uk": "Можуть спорядити:"
+    }
+  },
+  "ws_infoModal_weaponInfoPrompt": {
+    "_value": {
+      "en": "Weapon Info",
+      "fr": "Informations sur l'arme",
+      "it": "Info sull'arma",
+      "de": "Waffeninfos",
+      "es": "Información del arma",
+      "ja": "武器情報",
+      "ko": "무기 정보",
+      "pl": "Informacje o broni",
+      "pt-BR": "Informações sobre a arma",
+      "ru": "Сведения об оружии",
+      "zh-CN": "武器信息",
+      "tr": "Silah Bilgisi",
+      "uk": "Дані про зброю"
+    }
+  },
+  "ws_infoModal_moreInfoPrompt": {
+    "_value": {
+      "en": "More Info",
+      "fr": "Plus d'informations",
+      "it": "Altre info",
+      "de": "Weitere Infos",
+      "es": "Más información",
+      "ja": "詳細",
+      "ko": "추가 정보",
+      "pl": "Więcej informacji",
+      "pt-BR": "Mais informações",
+      "ru": "Подробнее",
+      "zh-CN": "更多信息",
+      "tr": "Daha Fazla Bilgi",
+      "uk": "Більше інформації"
+    }
+  },
+  "ws_infoModal_equippableBy": {
+    "_value": {
+      "en": "Equippable By:",
+      "fr": "Peut être équipée par :",
+      "it": "Equipaggiabile da:",
+      "de": "Kann verwendet werden von:",
+      "es": "Equipable por:",
+      "ja": "装備可能：",
+      "ko": "장착 가능 캐릭터:",
+      "pl": "Dostępne dla:",
+      "pt-BR": "Pode ser equipado por:",
+      "ru": "Доступно для:",
+      "zh-CN": "适用角色：",
+      "tr": "Kuşanabilenler:",
+      "uk": "Можуть спорядити:"
+    }
+  },
+  "ws_credit_senior_game_designer": {
+    "_value": {
+      "en": "Senior Game Designer",
+      "fr": "Designer du jeu senior",
+      "it": "Senior Game Designer",
+      "de": "Senior Game Designer",
+      "es": "Diseño sénior del juego",
+      "ja": "Senior Game Designer",
+      "ko": "시니어 게임 디자이너",
+      "pl": "Starszy projektant gier",
+      "pt-BR": "Designer de Jogo Sênior",
+      "ru": "Старший геймдизайнер",
+      "zh-CN": "高级游戏策划师",
+      "tr": "Kıdemli Oyun Tasarımcısı",
+      "uk": "Старший ігровий дизайнер"
+    }
+  },
+  "ws_credit_senior_technical_designer": {
+    "_value": {
+      "en": "Senior Technical Designer",
+      "fr": "Designer technique senior",
+      "it": "Senior Technical Designer",
+      "de": "Senior Technical Designer",
+      "es": "Diseño técnico sénior",
+      "ja": "Senior Technical Designer",
+      "ko": "시니어 테크니컬 디자이너",
+      "pl": "Starszy projektant techniczny",
+      "pt-BR": "Designer Técnico Sênior",
+      "ru": "Старший технический директор",
+      "zh-CN": "高级技术策划师",
+      "tr": "Kıdemli Teknik Tasarımcı",
+      "uk": "Старший технічний дизайнер"
+    }
+  },
+  "ws_credit_backup_producer": {
+    "_value": {
+      "en": "Backup Producer",
+      "fr": "Producteur suppléant",
+      "it": "Backup Producer",
+      "de": "Stellvertretende Produktionsleitung",
+      "es": "Producción backup",
+      "ja": "Backup Producer",
+      "ko": "백업 프로듀서",
+      "pl": "Producent wspierający",
+      "pt-BR": "Produtor Substituto",
+      "ru": "Резервный продюсер",
+      "zh-CN": "后备制作人",
+      "tr": "Yardımcı Yapımcı",
+      "uk": "Помічник продюсера"
+    }
+  },
+  "ws_credit_special_thanks_generic": {
+    "_value": {
+      "en": "Special Thanks",
+      "fr": "Remerciements particuliers",
+      "it": "Ringraziamenti speciali",
+      "de": "Besonderer Dank",
+      "es": "Agradecimientos especiales",
+      "ja": "Special Thanks",
+      "ko": "특별 감사",
+      "pl": "Szczególne podziękowania",
+      "pt-BR": "Agradecimentos Especiais",
+      "ru": "Особая благодарность",
+      "zh-CN": "特别鸣谢",
+      "tr": "Özel Teşekkürler",
+      "uk": "Особлива подяка"
+    }
+  },
+  "ws_credit_Daqa": {
+    "_value": {
+      "en": "DAQA",
+      "fr": "DAQA",
+      "it": "DAQA",
+      "de": "DAQA",
+      "es": "DAQA",
+      "ja": "DAQA",
+      "ko": "DAQA",
+      "pl": "DAQA",
+      "pt-BR": "DAQA",
+      "ru": "DAQA",
+      "zh-CN": "DAQA",
+      "tr": "DAQA",
+      "uk": "DAQA"
+    }
+  },
+  "ws_credit_Daqa_partners": {
+    "_value": {
+      "en": "DAQA Partners",
+      "fr": "Partenaires DAQA",
+      "it": "Partner DAQA",
+      "de": "DAQA-Partner",
+      "es": "Socios DAQA",
+      "ja": "DAQA Partners",
+      "ko": "DAQA 파트너",
+      "pl": "Partnerzy DAQA",
+      "pt-BR": "Parceiros DAQA",
+      "ru": "Партнёры DAQA",
+      "zh-CN": "DAQA合作伙伴",
+      "tr": "DAQA Ortaklar",
+      "uk": "Партнери DAQA"
+    }
+  },
+  "ws_credit_Daqa_senior_program_managers": {
+    "_value": {
+      "en": "DAQA Senior Program Managers",
+      "fr": "Responsables programmation seniors DAQA",
+      "it": "Senior Program Manager DAQA",
+      "de": "DAQA – Leitendes Programm-Management",
+      "es": "Dirección sénior de programas DAQA",
+      "ja": "DAQA Senior Program Managers",
+      "ko": "DAQA 시니어 프로그램 매니저",
+      "pl": "Starsi kierownicy programowi DAQA",
+      "pt-BR": "Gerentes Sêniores de Programa DAQA",
+      "ru": "Старшие программные менеджеры DAQA",
+      "zh-CN": "DAQA高级项目经理",
+      "tr": "DAQA Kıdemli Program Yöneticileri",
+      "uk": "Старші програмні менеджери DAQA"
+    }
+  },
+  "ws_credit_Daqa_program_managers": {
+    "_value": {
+      "en": "DAQA Program Managers",
+      "fr": "Responsables programmation DAQA",
+      "it": "Program Manager DAQA",
+      "de": "DAQA – Programm-Management",
+      "es": "Dirección de programa DAQA",
+      "ja": "DAQA Program Managers",
+      "ko": "DAQA 프로그램 매니저",
+      "pl": "Kierownicy programowi DAQA",
+      "pt-BR": "Gerentes de Programa DAQA",
+      "ru": "Программные менеджеры DAQA",
+      "zh-CN": "DAQA项目经理",
+      "tr": "DAQA Program Yöneticileri",
+      "uk": "Програмні менеджери DAQA"
+    }
+  },
+  "ws_credit_Daqa_associate_program_managers": {
+    "_value": {
+      "en": "DAQA Associate Program Managers",
+      "fr": "Responsables programmation associés DAQA",
+      "it": "Associate Program Managers DAQA",
+      "de": "DAQA – Assistenz im Programm-Management",
+      "es": "Dirección asociada de programa DAQA",
+      "ja": "DAQA Associate Program Managers",
+      "ko": "DAQA 어소시에이트 프로그램 매니저",
+      "pl": "Młodsi kierownicy programowi DAQA",
+      "pt-BR": "Gerentes Associados de Programa DAQA",
+      "ru": "Младшие программные менеджеры DAQA",
+      "zh-CN": "DAQA助理项目经理",
+      "tr": "DAQA Yardımcı Program Yöneticileri",
+      "uk": "Молодші програмні менеджери DAQA"
+    }
+  },
+  "ws_credit_Daqa_development_manager": {
+    "_value": {
+      "en": "DAQA Development Manager",
+      "fr": "Responsable du développement DAQA",
+      "it": "Development Manager DAQA",
+      "de": "DAQA – Entwicklungsleitung",
+      "es": "Dirección de desarrollo DAQA",
+      "ja": "DAQA Development Manager",
+      "ko": "DAQA 개발 매니저",
+      "pl": "Kierownik ds. rozwoju DAQA",
+      "pt-BR": "Gerente de Desenvolvimento DAQA",
+      "ru": "Менеджер по разработке DAQA",
+      "zh-CN": "DAQA开发经理",
+      "tr": "DAQA Geliştirme Müdürü",
+      "uk": "Менеджер з питань розробки DAQA"
+    }
+  },
+  "ws_credit_Daqa_core_team": {
+    "_value": {
+      "en": "DAQA Core Team",
+      "fr": "Équipe principale DAQA",
+      "it": "Team di sviluppo DAQA",
+      "de": "DAQA-Kernteam",
+      "es": "Equipo central de programación DAQA",
+      "ja": "DAQA Core Team",
+      "ko": "DAQA 코어 팀",
+      "pl": "Główny zespół DAQA",
+      "pt-BR": "Equipe Principal DAQA",
+      "ru": "Основная команда DAQA",
+      "zh-CN": "DAQA核心团队",
+      "tr": "DAQA Ana Ekip",
+      "uk": "Основна команда DAQA"
+    }
+  },
+  "ws_credit_qa_support": {
+    "_value": {
+      "en": "QA Support",
+      "fr": "Assistance assurance qualité",
+      "it": "QA Support",
+      "de": "QA-Unterstützung",
+      "es": "Apoyo de QA",
+      "ja": "QA Support",
+      "ko": "QA 지원",
+      "pl": "Wsparcie QA",
+      "pt-BR": "Suporte de QA",
+      "ru": "Поддержка QA",
+      "zh-CN": "QA支持",
+      "tr": "QA Destek",
+      "uk": "Підтримка команди з забезпечення якості"
     }
   }
 }

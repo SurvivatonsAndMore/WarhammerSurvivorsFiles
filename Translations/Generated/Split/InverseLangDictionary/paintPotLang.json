@@ -95,6 +95,9 @@
       "description": {
         "_value": "Collecting the required paint pots can unlock additional characters."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Collecting the required Warhammer Paint Pots can unlock additional characters."
     }
   },
   "fr": {
@@ -193,6 +196,9 @@
       "description": {
         "_value": "Récupérer les pots de peinture nécessaires peut permettre de débloquer des personnages supplémentaires."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Récupérer les pots de peinture Warhammer nécessaires permet de débloquer des personnages supplémentaires."
     }
   },
   "it": {
@@ -291,6 +297,9 @@
       "description": {
         "_value": "Collezionando i tubetti di vernice necessari è possibile sbloccare personaggi aggiuntivi."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Colleziona i Tubetti di Vernice Warhammer necessari per sbloccare personaggi aggiuntivi."
     }
   },
   "de": {
@@ -389,6 +398,9 @@
       "description": {
         "_value": "Das Sammeln der erforderlichen Farbtöpfe kann zusätzliche Charaktere freischalten."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Das Sammeln der erforderlichen Warhammer-Farbtöpfe kann zusätzliche Charaktere freischalten."
     }
   },
   "es": {
@@ -487,6 +499,9 @@
       "description": {
         "_value": "Recoger los botes de pintura necesarios puede desbloquear personajes adicionales."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Recoger los botes de pintura Warhammer necesarios puede desbloquear personajes adicionales."
     }
   },
   "ja": {
@@ -585,6 +600,9 @@
       "description": {
         "_value": "必要な数の塗料の小瓶を集めると、追加のキャラクターをアンロックできる。"
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "必要な数のウォーハンマー塗料の小瓶を集めると、追加のキャラクターをアンロックできる。"
     }
   },
   "ko": {
@@ -683,6 +701,9 @@
       "description": {
         "_value": "필요한 페인트 통을 수집하면 추가 캐릭터를 해금할 수 있습니다."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "필요한 Warhammer 페인트 통을 수집하면 추가 캐릭터를 해금할 수 있습니다."
     }
   },
   "pl": {
@@ -781,6 +802,9 @@
       "description": {
         "_value": "Zebranie wymaganych pojemników z farbą pozwala odblokować dodatkowe postacie."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Zebranie wymaganych pojemników z farbą Warhammer pozwala odblokować dodatkowe postacie."
     }
   },
   "pt-BR": {
@@ -879,6 +903,9 @@
       "description": {
         "_value": "Ao coletar os potes de tinta necessários, é possível desbloquear personagens adicionais."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Ao coletar os Potes de Tinta Warhammer necessários, é possível desbloquear personagens adicionais."
     }
   },
   "ru": {
@@ -977,6 +1004,9 @@
       "description": {
         "_value": "Собрав необходимые баночки с краской, можно разблокировать дополнительных персонажей."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Собрав необходимые баночки с краской Warhammer, можно разблокировать дополнительных персонажей."
     }
   },
   "zh-CN": {
@@ -1075,6 +1105,9 @@
       "description": {
         "_value": "集齐指定颜料罐，即可解锁更多角色。"
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "集齐指定战锤颜料罐，即可解锁更多角色。"
     }
   },
   "tr": {
@@ -1173,6 +1206,9 @@
       "description": {
         "_value": "Gerekli boya kutularını toplamak ek karakterlerin kilidini açabilir."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Gerekli Warhammer Boya Kutularını toplamak ek karakterlerin kilidini açabilir."
     }
   },
   "uk": {
@@ -1271,6 +1307,9 @@
       "description": {
         "_value": "Зібравши потрібні баночки з фарбою, можна розблокувати додаткових персонажів."
       }
+    },
+    "ItemDescriptionGeneric": {
+      "_value": "Зібравши потрібні баночки з фарбою Warhammer, можна розблокувати додаткових персонажів."
     }
   }
 }

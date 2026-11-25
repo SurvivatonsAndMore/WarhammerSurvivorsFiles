@@ -188,5 +188,43 @@
         "uk": "Свята сила"
       }
     }
+  },
+  "SONIC": {
+    "name": {
+      "_value": {
+        "en": "Sonic",
+        "fr": "Sonique",
+        "it": "Sonic",
+        "de": "Schall",
+        "es": "Sónico",
+        "ja": "音波",
+        "ko": "음파",
+        "pl": "Dźwiękowe",
+        "pt-BR": "Sônico",
+        "ru": "Звуковой урон",
+        "zh-CN": "音波",
+        "tr": "Sonik",
+        "uk": "Звукова"
+      }
+    }
+  },
+  "HEALING": {
+    "name": {
+      "_value": {
+        "en": "Healing",
+        "fr": "Guérison",
+        "it": "Guarigione",
+        "de": "Heilung",
+        "es": "Curación",
+        "ja": "回復",
+        "ko": "회복",
+        "pl": "Leczenie",
+        "pt-BR": "Cura",
+        "ru": "Исцеление",
+        "zh-CN": "治疗",
+        "tr": "İyileştirme",
+        "uk": "Зцілення"
+      }
+    }
   }
 }

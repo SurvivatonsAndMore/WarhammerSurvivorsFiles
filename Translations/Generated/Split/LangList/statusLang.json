@@ -321,5 +321,24 @@
         "Оберіг"
       ]
     }
+  },
+  "TAGGED": {
+    "name": {
+      "_value": [
+        "Tagged",
+        "Étiqueté",
+        "Contrassegnato",
+        "Markiert",
+        "Marcado",
+        "属性付き",
+        "표식",
+        "Oznaczenie",
+        "Marcado",
+        "Метка",
+        "被标记",
+        "Etiketlendi",
+        "Помічено"
+      ]
+    }
   }
 }

@@ -7964,5 +7964,24 @@
         "Удоскональте клинок Вищих Небес"
       ]
     }
+  },
+  "WS_40K_HaveUniqueFollowers_Med": {
+    "unlockName": {
+      "_value": [
+        "Have 5 unique Followers.",
+        "Ayez 5 disciples uniques.",
+        "Ottieni 5 seguaci unici.",
+        "Besorge dir 5 einzigartige Gefolgsleute.",
+        "Consigue 5 seguidores únicos.",
+        "異なる従者を5人持つ。",
+        "서로 다른 추종자 5명을 두세요.",
+        "Posiadaj 5 unikalnych towarzyszy.",
+        "Tenha 5 Seguidores únicos.",
+        "Привлеките 5 уникальных последователей.",
+        "拥有5名特殊随从。",
+        "5 özgün takipçiye sahip ol.",
+        "Знайдіть 5 унікальних послідовників."
+      ]
+    }
   }
 }

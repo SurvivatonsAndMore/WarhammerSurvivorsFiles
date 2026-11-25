@@ -1,5 +1,4 @@
 {
-
   "WS_40K_PLACEHOLDER_LEVEL": [
     {
       "hidden": true,
@@ -700,7 +699,7 @@
         "TimeLimit": 1500,
         "ClockSpeed": 1,
         "PlayerPxSpeed": 1.35,
-        "EnemySpeed": 1.25,
+        "EnemySpeed": 1.35,
         "ProjectileSpeed": 1,
         "GoldMultiplier": 1.3,
         "EnemyHealthMultiplier": 1,
@@ -1170,7 +1169,6 @@
         "WS_40K_TYR_TERMAGANT_IB_5PLUS"
       ],
       "events": [
-        
         {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": "11",
@@ -1205,7 +1203,11 @@
       "arcanaHolder": "WS_40K_TYR_TERMAGANT_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -1235,7 +1237,7 @@
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
-          "EVO_ARCANA",
+          "EXISTING_ANY",
           "EXISTING_WEAPON",
           "EXISTING_WEAPON"
         ]
@@ -1289,11 +1291,11 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
-          "EXISTING_ANY",
-          "EXISTING_ANY",
           "EXISTING_WEAPON",
-          "EXISTING_WEAPON"
+          "EXISTING_WEAPON",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
         ]
       },
       "events": [
@@ -1316,7 +1318,6 @@
         "WS_40K_TYR_HORMAGAUNT_IB_5PLUS",
         "WS_40K_TYR_HORMAGAUNT_IB_10PLUS"
       ],
-      
       "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -1354,8 +1355,8 @@
         "level": 1,
         "prizeTypes": [
           "EVOLUTION",
-          "EXISTING_ANY",
-          "EXISTING_ANY",
+          "EXISTING_WEAPON",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -1421,8 +1422,7 @@
           "EXISTING_ANY"
         ]
       },
-      "events":
-      [
+      "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 25,
@@ -1451,7 +1451,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -1608,7 +1608,11 @@
       "arcanaHolder": "WS_40K_TYR_TERMAGANT_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -1685,15 +1689,15 @@
           "duration": 120000,
           "repeat": 4
         },
-          {
-            "eventType": "WS_GENERIC_WALL_MEDUSA",
-            "moreX": 7,
-            "moreY": "WS_40K_TYR_SPOREMINE",
-            "moreZ": 2,
-            "delay": 2000,
-            "repeat": 9,
-            "duration": 60000
-          }
+        {
+          "eventType": "WS_GENERIC_WALL_MEDUSA",
+          "moreX": 7,
+          "moreY": "WS_40K_TYR_SPOREMINE",
+          "moreZ": 2,
+          "delay": 2000,
+          "repeat": 9,
+          "duration": 60000
+        }
       ]
     },
     {
@@ -1944,7 +1948,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
-          "moreY": "WS_40K_DEA_POXWALKER",
+          "moreY": "WS_40K_DEA_POXWALKER_SWARM",
           "delay": 500,
           "duration": 60000
         },
@@ -1962,7 +1966,7 @@
           "moreY": "WS_40K_DEA_NURGLING",
           "delay": 50000,
           "duration": 10000,
-          "angle":  115
+          "angle": 115
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -1970,7 +1974,7 @@
           "moreY": "WS_40K_DEA_NURGLING",
           "delay": 54000,
           "duration": 10000,
-          "angle":  25
+          "angle": 25
         }
       ]
     },
@@ -1979,12 +1983,10 @@
       "minimum": 30,
       "frequency": 1250,
       "enemies": [
-        "WS_40K_DEA_POXWALKER",
-        "WS_40K_DEA_POXWALKER_B",
-        "WS_40K_DEA_POXWALKER_C"
+        "WS_40K_DEA_POXWALKER"
       ],
       "bosses": [
-        "WS_40K_DEA_PLAGUE_DRONE_BOSS"
+        "WS_40K_DEA_NURGLING_SASSY_MINIBOSS"
       ],
       "treasure": {
         "chances": [
@@ -1994,14 +1996,14 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
           "EXISTING_WEAPON",
-          "EXISTING_ANY",
-          "EXISTING_ANY",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
       },
-      "events":[
+      "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
@@ -2032,7 +2034,6 @@
       "enemies": [
         "WS_40K_DEA_POXWALKER",
         "WS_40K_DEA_POXWALKER_B",
-        "WS_40K_DEA_POXWALKER_C",
         "WS_40K_DEA_PLAGUEBEARER_C"
       ],
       "events": [
@@ -2134,7 +2135,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -2153,7 +2154,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
-          "moreY": "WS_40K_DEA_POXWALKER_B",
+          "moreY": "WS_40K_DEA_POXWALKER_B_SWARM",
           "delay": 6000,
           "repeat": 5,
           "duration": 120000
@@ -2187,7 +2188,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
-          "moreY": "WS_40K_DEA_PLAGUEBEARER_B",
+          "moreY": "WS_40K_DEA_PLAGUEBEARER_B_SWARM",
           "delay": 10500,
           "repeat": 4,
           "duration": 120000
@@ -2204,8 +2205,8 @@
         ],
         "level": 2,
         "prizeTypes": [
+          "EVOLUTION",
           "EXISTING_WEAPON",
-          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
@@ -2258,7 +2259,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 3,
-          "moreY": "WS_40K_DEA_PLAGUEMARINE",
+          "moreY": "WS_40K_DEA_PLAGUEMARINE_SWARM",
           "delay": 31000,
           "duration": 120000
         }
@@ -2282,8 +2283,8 @@
     },
     {
       "minute": 10,
-      "minimum": 100,
-      "frequency": 500,
+      "minimum": 350,
+      "frequency": 6000,
       "enemies": [
         "WS_40K_DEA_POXWALKER",
         "WS_40K_DEA_POXWALKER_C_7PLUS"
@@ -2299,9 +2300,9 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
           "EXISTING_ANY",
-          "EVO_ARCANA",
+          "EXISTING_ANY",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_WEAPON"
         ]
@@ -2319,7 +2320,7 @@
     },
     {
       "minute": 11,
-      "minimum": 60,
+      "minimum": 70,
       "frequency": 1000,
       "enemies": [
         "WS_40K_DEA_POXWALKER_C",
@@ -2386,7 +2387,7 @@
     },
     {
       "minute": 13,
-      "minimum": 100,
+      "minimum": 110,
       "frequency": 1000,
       "enemies": [
         "WS_40K_DEA_POXWALKER",
@@ -2404,7 +2405,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -2414,7 +2415,7 @@
     },
     {
       "minute": 14,
-      "minimum": 20,
+      "minimum": 100,
       "frequency": 500,
       "enemies": [
         "WS_40K_DEA_POXWALKER_C_14PLUS",
@@ -2455,7 +2456,7 @@
     },
     {
       "minute": 15,
-      "minimum": 80,
+      "minimum": 175,
       "frequency": 500,
       "enemies": [
         "WS_40K_DEA_POXWALKER_14PLUS",
@@ -2484,7 +2485,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 3,
-          "moreY": "WS_40K_DEA_PLAGUEMARINE_MELEE",
+          "moreY": "WS_40K_DEA_PLAGUEMARINE_MELEE_SWARM",
           "delay": 25000,
           "repeat": 1,
           "duration": 120000
@@ -2492,7 +2493,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_PLAGUEMARINE",
+          "moreY": "WS_40K_DEA_PLAGUEMARINE_SWARM",
           "delay": 19000,
           "repeat": 2,
           "duration": 120000
@@ -2537,7 +2538,7 @@
     },
     {
       "minute": 17,
-      "minimum": 150,
+      "minimum": 200,
       "frequency": 700,
       "enemies": [
         "WS_40K_DEA_POXWALKER_14PLUS",
@@ -2548,28 +2549,28 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 7000,
           "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 27000,
           "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 47000,
           "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
-          "moreY": "WS_40K_DEA_POXWALKER_B",
+          "moreY": "WS_40K_DEA_POXWALKER_B_SWARM",
           "delay": 10000,
           "repeat": 4,
           "duration": 120000
@@ -2578,7 +2579,7 @@
     },
     {
       "minute": 18,
-      "minimum": 40,
+      "minimum": 80,
       "frequency": 550,
       "enemies": [
         "WS_40K_DEA_PLAGUEMARINE_MELEE"
@@ -2605,7 +2606,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 7000,
           "repeat": 5,
           "duration": 120000
@@ -2613,7 +2614,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 18000,
           "repeat": 1,
           "duration": 20000
@@ -2638,7 +2639,7 @@
     },
     {
       "minute": 19,
-      "minimum": 100,
+      "minimum": 200,
       "frequency": 500,
       "enemies": [
         "WS_40K_DEA_PLAGUEBEARER",
@@ -2662,7 +2663,7 @@
     },
     {
       "minute": 20,
-      "minimum": 150,
+      "minimum": 250,
       "frequency": 250,
       "enemies": [
         "WS_40K_DEA_PLAGUEBEARER",
@@ -2689,7 +2690,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVO_ARCANA",
+          "EVOLUTION",
           "EVOLUTION",
           "EVOLUTION",
           "EXISTING_ANY",
@@ -2709,7 +2710,7 @@
     },
     {
       "minute": 22,
-      "minimum": 200,
+      "minimum": 250,
       "frequency": 250,
       "enemies": [
         "WS_40K_DEA_POXWALKER",
@@ -2720,7 +2721,7 @@
         {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 2,
-          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE",
+          "moreY": "WS_40K_DEA_BEAST_OF_NURGLE_SWARM",
           "delay": 10000,
           "repeat": 4
         }
@@ -2746,7 +2747,7 @@
     },
     {
       "minute": 23,
-      "minimum": 200,
+      "minimum": 300,
       "frequency": 250,
       "enemies": [
         "WS_40K_DEA_PLAGUEBEARER_7PLUS",
@@ -2764,7 +2765,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -2775,7 +2776,7 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 14,
-          "moreY": "WS_40K_DEA_POXWALKER_B",
+          "moreY": "WS_40K_DEA_POXWALKER_B_SWARM",
           "delay": 21000,
           "repeat": 1,
           "duration": 120000
@@ -2784,7 +2785,7 @@
     },
     {
       "minute": 24,
-      "minimum": 250,
+      "minimum": 350,
       "frequency": 250,
       "enemies": [
         "WS_40K_DEA_POXWALKER_B_14PLUS",
@@ -2855,7 +2856,6 @@
           "angle": 90
         }
       ],
-      "cff": "",
       "validForCharcaterData": true,
       "mods": {
         "TimeLimit": 1500,
@@ -2914,13 +2914,12 @@
         "WS_40K_ORK_GRETCHIN"
       ],
       "events": [
-	{
+        {
           "eventType": "WS_40K_ORK_GRETCHIN_SWARM",
           "moreX": 10,
           "delay": 100,
           "duration": 60000
         }
-
       ],
       "silos": [
         "WH_40K"
@@ -2950,7 +2949,7 @@
         }
       ],
       "bosses": [
-        "WS_40K_ORK_NOB_BOSS"
+        "WS_40K_ORK_BOY_BOSS"
       ],
       "treasure": {
         "chances": [
@@ -2976,7 +2975,7 @@
       "minimum": 100,
       "frequency": 1800,
       "enemies": [
-        "WS_40K_ORK_GRETCHIN", 
+        "WS_40K_ORK_GRETCHIN",
         "WS_40K_ORK_GRETCHIN_NOXP"
       ],
       "events": [
@@ -2986,7 +2985,7 @@
           "delay": 13000,
           "repeat": 2,
           "duration": 60000
-	},
+        },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 8,
@@ -3015,9 +3014,10 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3030,7 +3030,7 @@
           "delay": 10000,
           "repeat": 5,
           "duration": 60000
-        } 
+        }
       ]
     },
     {
@@ -3120,9 +3120,9 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3136,21 +3136,6 @@
         "WS_40K_ORK_BOY_5PLUS",
         "WS_40K_ORK_NOB_A"
       ],
-      "treasure": {
-        "chances": [
-          1,
-          5,
-          100
-        ],
-        "level": 1,
-        "prizeTypes": [
-          "EXISTING_WEAPON",
-          "EXISTING_ANY",
-          "EVOLUTION",
-          "EXISTING_ANY",
-          "EXISTING_ANY"
-        ]
-      },
       "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -3198,7 +3183,7 @@
       "minimum": 60,
       "frequency": 2000,
       "enemies": [
-  	    "WS_40K_ORK_BOY_5PLUS"
+        "WS_40K_ORK_BOY_5PLUS"
       ],
       "bosses": [
         "WS_40K_ORK_WEIRD_BOY"
@@ -3211,9 +3196,10 @@
         ],
         "level": 2,
         "prizeTypes": [
+          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3268,7 +3254,7 @@
       "frequency": 1200,
       "enemies": [
         "WS_40K_ORK_BOY_5PLUS",
-	    "WS_40K_ORK_BOY_A"
+        "WS_40K_ORK_BOY_A"
       ],
       "bosses": [
         "WS_40K_ORK_MEGA_NOBZ_BOSS"
@@ -3281,9 +3267,9 @@
         ],
         "level": 2,
         "prizeTypes": [
+          "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3331,7 +3317,7 @@
         "WS_40K_ORK_GRETCHIN",
         "WS_40K_ORK_GRETCHIN",
         "WS_40K_ORK_BOY_5PLUS",
-	    "WS_40K_ORK_BOY_10PLUS"
+        "WS_40K_ORK_BOY_10PLUS"
       ],
       "bosses": [
         "WS_40K_ORK_MEGA_NOBZ_BOSS"
@@ -3491,7 +3477,7 @@
       "frequency": 750,
       "enemies": [
         "WS_40K_ORK_BOY_5PLUS",
-	    "WS_40K_ORK_BOY_10PLUS"
+        "WS_40K_ORK_BOY_10PLUS"
       ],
       "bosses": [
         "WS_40K_ORK_WARBIKER_BOSS"
@@ -3508,7 +3494,7 @@
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 5,
           "moreY": "WS_40K_ORK_BOMB_SQUIG",
-	  "repeat": 2,
+          "repeat": 2,
           "delay": 37000,
           "duration": 60000
         },
@@ -3568,11 +3554,11 @@
       "minimum": 60,
       "frequency": 800,
       "enemies": [
-	    "WS_40K_ORK_BOY_15PLUS",
-	    "WS_40K_ORK_GRETCHIN"	
+        "WS_40K_ORK_BOY_15PLUS",
+        "WS_40K_ORK_GRETCHIN"
       ],
       "bosses": [
-	    "WS_40K_ORK_GRUKK_FACE_RIPPA"
+        "WS_40K_ORK_GRUKK_FACE_RIPPA"
       ],
       "treasure": {
         "chances": [
@@ -3596,7 +3582,7 @@
           "moreY": "WS_40K_ORK_BOY_A",
           "delay": 36000,
           "duration": 60000
-        }, 
+        },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 40,
@@ -3619,7 +3605,7 @@
       "frequency": 2000,
       "enemies": [
         "WS_40K_ORK_BOY_15PLUS",
-	    "WS_40K_ORK_BOY_5PLUS"        
+        "WS_40K_ORK_BOY_5PLUS"
       ],
       "bosses": [
         "WS_40K_ORK_BIG_MEK_BOSS"
@@ -3667,7 +3653,7 @@
       "frequency": 1250,
       "enemies": [
         "WS_40K_ORK_BOY_5PLUS",
-	    "WS_40K_ORK_BOY_15PLUS"
+        "WS_40K_ORK_BOY_15PLUS"
       ],
       "events": [
         {
@@ -3689,9 +3675,9 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_WEAPON",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3719,7 +3705,7 @@
       "frequency": 2000,
       "enemies": [
         "WS_40K_ORK_BOY_10PLUS",
-	    "WS_40K_ORK_BOY_15PLUS"
+        "WS_40K_ORK_BOY_15PLUS"
       ],
       "events": [
         {
@@ -3815,8 +3801,8 @@
       "frequency": 1000,
       "enemies": [
         "WS_40K_ORK_BOY_15PLUS",
-	    "WS_40K_ORK_BOY_5PLUS",
-	    "WS_40K_ORK_BOY_A"
+        "WS_40K_ORK_BOY_5PLUS",
+        "WS_40K_ORK_BOY_A"
       ],
       "events": [
         {
@@ -3828,7 +3814,7 @@
           "duration": 60000
         }
       ],
-      "bosses":      [
+      "bosses": [
         "WS_40K_ORK_KILLA_KAN"
       ],
       "treasure": {
@@ -3839,9 +3825,9 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3890,7 +3876,7 @@
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -3941,7 +3927,7 @@
       "texture": "40K_UI_New",
       "frameName": "StageIcon_ImperialShipyard.png",
       "frameNameUnlock": "StageIcon_ImperialShipyard.png",
-	  "bestiaryTexture": "40K_UI_Bestiarium",
+      "bestiaryTexture": "40K_UI_Bestiarium",
       "bestiaryBG": "40K_Gallowdark.png",
       "stageNumber": "Stage 4",
       "BGM": "WS_40K_ImperialShipyard",
@@ -4215,9 +4201,10 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4229,7 +4216,7 @@
           "moreY": "WS_40K_DEA_POXWALKER_IS_B_0PLUS",
           "delay": 2000,
           "duration": 60000
-      }
+        }
       ]
     },
     {
@@ -4254,9 +4241,9 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4342,9 +4329,9 @@
         ],
         "level": 2,
         "prizeTypes": [
-          "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4433,9 +4420,9 @@
         ],
         "level": 2,
         "prizeTypes": [
-          "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4466,7 +4453,7 @@
         "WS_40K_DEA_POXWALKER_IS_B_8PLUS",
         "WS_40K_DEA_NURGLING_IS_NOXP"
       ],
-        "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_WALL_CIRCLE_SAFE",
           "moreX": 25,
@@ -4559,7 +4546,7 @@
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4588,8 +4575,8 @@
         "level": 1,
         "prizeTypes": [
           "EVOLUTION",
-          "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_WEAPON",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4614,7 +4601,7 @@
         "WS_40K_DEA_BEAST_OF_NURGLE",
         "WS_40K_DEA_PLAGUE_DRONE_IS_LATE"
       ],
-        "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 4,
@@ -4678,8 +4665,8 @@
         "level": 1,
         "prizeTypes": [
           "EVOLUTION",
-          "EVOLUTION",
-          "EVOLUTION",
+          "EXISTING_WEAPON",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4733,7 +4720,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -4893,7 +4880,7 @@
         "WS_40K_DEA_BLIGHTLORD_TERMINATOR_IS_LATE",
         "WS_40K_DEA_PLAGUE_DRONE_IS_LATE"
       ],
-      "bosses":      [
+      "bosses": [
         "WS_40K_DEA_HELBRUTE_IS_BOSS"
       ],
       "treasure": {
@@ -4911,7 +4898,7 @@
           "EXISTING_ANY"
         ]
       },
-        "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_WALL_CIRCLE_SAFE",
           "moreX": 25,
@@ -4971,7 +4958,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -5181,7 +5168,6 @@
           "duration": 60000
         }
       ],
-
       "silos": [
         "WH_40K"
       ]
@@ -5204,7 +5190,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -5500,9 +5486,9 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -5603,7 +5589,6 @@
       "frequency": 1500,
       "enemies": [
         "WS_40K_TYR_WARPBULLET"
-
       ],
       "events": [
         {
@@ -5708,7 +5693,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -5799,7 +5784,7 @@
       "treasure": {
         "chances": [
           0,
-          0,
+          3,
           100
         ],
         "level": 1,
@@ -5808,7 +5793,7 @@
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
-          "EXISTING_WEAPON"
+          "EXISTING_ANY"
         ]
       },
       "events": [
@@ -6026,102 +6011,102 @@
       ]
     },
     {
-        "minute": 20,
-        "minimum": 200,
-        "frequency": 500,
+      "minute": 20,
+      "minimum": 200,
+      "frequency": 500,
       "enemies": [
         "WS_40K_TYR_TERMAGANT_DI",
         "WS_40K_TYR_TERMAGANT_DI_15PLUS",
         "WS_40K_TYR_HORMAGAUNT_DI",
         "WS_40K_TYR_HORMAGAUNT_DI_15PLUS"
       ],
-        "events": [
-          {
-            "eventType": "WS_GENERIC_SWARM",
-            "moreX": 18,
-            "moreY": "WS_40K_TYR_SPOREMINE_SWARM",
-            "delay": 45000,
-            "repeat": 0,
-            "duration": 30000
-          },
-          {
-            "eventType": "WS_GENERIC_SWARM",
-            "moreX": 14,
-            "moreY": "WS_40K_TYR_SPOREMINE_SWARM",
-            "delay": 49000,
-            "repeat": 0,
-            "duration": 30000
-          },
-          {
-            "eventType": "WS_GENERIC_SWARM",
-            "moreX": 20,
-            "moreY": "WS_40K_TYR_SPOREMINE",
-            "delay": 55000,
-            "repeat": 0,
-            "duration": 30000
-          }
-        ],
-        "bosses": [
-          "WS_40K_TYR_TYRANID_PRIME"
-        ],
-        "treasure": {
-          "chances": [
-            20,
-            50,
-            100
-          ],
-          "level": 1,
-          "prizeTypes": [
-            "EVOLUTION",
-            "EXISTING_ANY",
-            "EXISTING_ANY",
-            "EXISTING_ANY",
-            "EXISTING_ANY"
-          ]
+      "events": [
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 18,
+          "moreY": "WS_40K_TYR_SPOREMINE_SWARM",
+          "delay": 45000,
+          "repeat": 0,
+          "duration": 30000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 14,
+          "moreY": "WS_40K_TYR_SPOREMINE_SWARM",
+          "delay": 49000,
+          "repeat": 0,
+          "duration": 30000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 20,
+          "moreY": "WS_40K_TYR_SPOREMINE",
+          "delay": 55000,
+          "repeat": 0,
+          "duration": 30000
         }
-      },
-      {
-        "minute": 21,
-        "minimum": 80,
-        "frequency": 500,
-        "enemies": [
-          "WS_40K_TYR_SPOREMINE",
-          "WS_40K_TYR_SPOREMINE_B",
-          "WS_40K_TYR_SPOREMINE_C",
-          "WS_40K_TYR_SPOREMINE_C",
-          "WS_40K_TYR_SPOREMINE_C"
+      ],
+      "bosses": [
+        "WS_40K_TYR_TYRANID_PRIME"
+      ],
+      "treasure": {
+        "chances": [
+          20,
+          50,
+          100
         ],
-        "bosses": [
-          "WS_40K_TYR_HIVETYRANT"
-        ],
-        "treasure": {
-          "chances": [
-            1,
-            5,
-            100
-          ],
-          "level": 1,
-          "prizeTypes": [
-            "EVOLUTION",
-            "EXISTING_ANY",
-            "EXISTING_ANY",
-            "EXISTING_ANY",
-            "EXISTING_ANY"
-          ]
-        }
-      },
-      {
-        "minute": 22,
-        "minimum": 100,
-        "frequency": 250,
-        "enemies": [
-          "WS_40K_TYR_HORMAGAUNT_DI",
-          "WS_40K_TYR_HORMAGAUNT_DI_5PLUS",
-          "WS_40K_TYR_HORMAGAUNT_DI_10PLUS",
-          "WS_40K_TYR_HORMAGAUNT_DI_15PLUS",
-          "WS_40K_TYR_LEAPER_TOUGH"
+        "level": 1,
+        "prizeTypes": [
+          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
         ]
-      },
+      }
+    },
+    {
+      "minute": 21,
+      "minimum": 80,
+      "frequency": 500,
+      "enemies": [
+        "WS_40K_TYR_SPOREMINE",
+        "WS_40K_TYR_SPOREMINE_B",
+        "WS_40K_TYR_SPOREMINE_C",
+        "WS_40K_TYR_SPOREMINE_C",
+        "WS_40K_TYR_SPOREMINE_C"
+      ],
+      "bosses": [
+        "WS_40K_TYR_HIVETYRANT"
+      ],
+      "treasure": {
+        "chances": [
+          1,
+          5,
+          100
+        ],
+        "level": 1,
+        "prizeTypes": [
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
+        ]
+      }
+    },
+    {
+      "minute": 22,
+      "minimum": 100,
+      "frequency": 250,
+      "enemies": [
+        "WS_40K_TYR_HORMAGAUNT_DI",
+        "WS_40K_TYR_HORMAGAUNT_DI_5PLUS",
+        "WS_40K_TYR_HORMAGAUNT_DI_10PLUS",
+        "WS_40K_TYR_HORMAGAUNT_DI_15PLUS",
+        "WS_40K_TYR_LEAPER_TOUGH"
+      ]
+    },
     {
       "minute": 23,
       "minimum": 250,
@@ -6219,20 +6204,20 @@
         }
       ]
     },
-      {
-        "minute": 25,
-        "minimum": 1,
-        "frequency": 10000,
-        "enemies": [],
-        "bosses": [
-          "WS_40K_TYR_BOSS_NORN_EMISSARY"
-        ],
-        "events": [
-          {
-            "eventType": "CYCLE_COMPLETE"
-          }
-        ]
-      }
+    {
+      "minute": 25,
+      "minimum": 1,
+      "frequency": 10000,
+      "enemies": [],
+      "bosses": [
+        "WS_40K_TYR_BOSS_NORN_EMISSARY"
+      ],
+      "events": [
+        {
+          "eventType": "CYCLE_COMPLETE"
+        }
+      ]
+    }
   ],
   "WS_40K_DESERT_WASTELAND": [
     {
@@ -6534,13 +6519,13 @@
       ],
       "treasure": {
         "chances": [
-          0,
-          0,
+          1,
+          1,
           100
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -6701,7 +6686,6 @@
         "WS_40K_TYR_SPOREMINE_AMBUSH",
         "WS_40K_TYR_SPOREMINE",
         "WS_40K_TYR_SPOREMINE"
-
       ],
       "bosses": [
         "WS_40K_TYR_LEAPER_BOSS"
@@ -6779,11 +6763,11 @@
         ],
         "level": 1,
         "prizeTypes": [
+          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EXISTING_ANY",
-          "EXISTING_WEAPON",
-          "EXISTING_WEAPON"
+          "EXISTING_ANY"
         ]
       },
       "events": [
@@ -6861,11 +6845,11 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
-          "EVO_ARCANA",
           "EXISTING_ANY",
-          "EXISTING_WEAPON",
-          "EXISTING_WEAPON"
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
         ]
       },
       "events": [
@@ -6945,7 +6929,7 @@
       ],
       "treasure": {
         "chances": [
-          1,
+          10,
           5,
           100
         ],
@@ -6981,8 +6965,8 @@
       ],
       "treasure": {
         "chances": [
-          1,
-          5,
+          20,
+          50,
           100
         ],
         "level": 1,
@@ -7027,7 +7011,7 @@
       ],
       "treasure": {
         "chances": [
-          1,
+          5,
           5,
           100
         ],
@@ -7124,9 +7108,9 @@
         ],
         "level": 2,
         "prizeTypes": [
-          "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -7217,7 +7201,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -7755,6 +7739,7 @@
       ]
     }
   ],
+  
   "WS_AOS_PLACEHOLDER_LEVEL": [
     {
       "hidden": true,
@@ -8402,7 +8387,6 @@
       ]
     }
   ],
-  
   "WS_AOS_GREAT_PARCH": [
     {
       "hidden": false,
@@ -8500,7 +8484,6 @@
       "enemies": [
         "WS_AOS_SKA_VERMINTIDE_GP_VSLOW_NOXP",
         "WS_AOS_SKA_VERMINTIDE_GP_VSLOW"
-
       ],
       "events": [
         {
@@ -8510,7 +8493,7 @@
           "moreZ": 20,
           "delay": 0,
           "angle": 180,
-          "duration" : 120000
+          "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8519,7 +8502,7 @@
           "moreZ": 20,
           "delay": 100,
           "angle": 0,
-          "duration" : 120000
+          "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8528,7 +8511,7 @@
           "moreZ": 20,
           "delay": 20000,
           "angle": 220,
-          "duration" : 120000
+          "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8537,7 +8520,7 @@
           "moreZ": 20,
           "delay": 25000,
           "angle": 140,
-          "duration" : 120000
+          "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8590,16 +8573,16 @@
           "moreZ": 20,
           "delay": 25000,
           "angle": 220,
-          "duration" : 10000
+          "duration": 10000
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_HOMING",
           "moreZ": 20,
           "delay": 26000,
           "angle": 220,
-          "duration" : 10000
+          "duration": 10000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8608,17 +8591,17 @@
           "moreZ": 20,
           "delay": 26000,
           "angle": 140,
-          "duration" : 10000,
+          "duration": 10000,
           "repeat": 2
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_HOMING",
           "moreZ": 20,
           "delay": 29000,
           "angle": 140,
-          "duration" : 10000
+          "duration": 10000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8627,7 +8610,7 @@
           "moreZ": 20,
           "delay": 30000,
           "angle": 30,
-          "duration" : 10000
+          "duration": 10000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8636,7 +8619,7 @@
           "moreZ": 20,
           "delay": 35000,
           "angle": 30,
-          "duration" : 10000
+          "duration": 10000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -8651,7 +8634,7 @@
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_VSLOW",
           "moreZ": 20,
           "delay": 50000,
-          "duration" : 120000
+          "duration": 120000
         },
         {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
@@ -8688,8 +8671,7 @@
       "minimum": 10,
       "frequency": 3000,
       "enemies": [
-          "WS_AOS_SKA_VERMINTIDE_GP_SLOW"
-
+        "WS_AOS_SKA_VERMINTIDE_GP_SLOW"
       ],
       "events": [
         {
@@ -8761,12 +8743,9 @@
         "WS_AOS_SKA_CLANRAT_GP_B",
         "WS_AOS_SKA_CLANRAT_GP_C",
         "WS_AOS_SKA_CLANRAT_GP_D"
-
-
       ],
       "events": [
         {
-
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 8,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_MIX",
@@ -8802,7 +8781,6 @@
           "delay": 58000,
           "duration": 60000
         }
-        
       ],
       "bosses": [
         "WS_AOS_SKA_CLANRAT_GP_A_BOSS"
@@ -8831,12 +8809,11 @@
       "minimum": 10,
       "frequency": 2000,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_GP_C",
-          "WS_AOS_SKA_CLANRAT_GP_A"
+        "WS_AOS_SKA_CLANRAT_GP_C",
+        "WS_AOS_SKA_CLANRAT_GP_A"
       ],
       "events": [
-
-          {
+        {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
           "moreX": 4,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -8845,8 +8822,7 @@
           "delay": 500,
           "duration": 20000
         },
-        
-         {
+        {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
           "moreX": 5,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -8855,7 +8831,7 @@
           "delay": 600,
           "duration": 20000
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA_XP",
@@ -8864,7 +8840,7 @@
           "duration": 120000,
           "repeat": 1
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA_XP",
@@ -8873,7 +8849,7 @@
           "duration": 120000,
           "repeat": 1
         },
-                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA_XP",
@@ -8881,7 +8857,7 @@
           "delay": 15000,
           "duration": 120000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA_XP",
@@ -8889,7 +8865,7 @@
           "delay": 28000,
           "duration": 120000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA_XP",
@@ -8904,8 +8880,8 @@
           "angle": 280,
           "delay": 28000,
           "duration": 120000
-         },
-                 {
+        },
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8914,8 +8890,7 @@
           "repeat": 2,
           "angle": 75
         },
-        
-         {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8932,7 +8907,7 @@
           "repeat": 2,
           "angle": 275
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8940,7 +8915,7 @@
           "duration": 120000,
           "angle": 275
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8948,7 +8923,7 @@
           "duration": 120000,
           "angle": 75
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8956,7 +8931,7 @@
           "duration": 120000,
           "angle": 275
         },
-                                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8964,7 +8939,7 @@
           "duration": 120000,
           "angle": 150
         },
-                                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -8972,7 +8947,7 @@
           "duration": 120000,
           "angle": 10
         },
-                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -9005,16 +8980,16 @@
           "duration": 120000
         }
       ]
-     },
-     {
+    },
+    {
       "minute": 5,
       "minimum": 50,
       "frequency": 1600,
       "enemies": [
         "WS_AOS_SKA_VERMINTIDE_GP"
       ],
-      "events": [  
-       {
+      "events": [
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP",
@@ -9032,10 +9007,9 @@
       "enemies": [
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_A",
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_D"
-
       ],
-           "bosses": [
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
+      "bosses": [
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "treasure": {
         "chances": [
@@ -9065,13 +9039,13 @@
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_FAST_B"
       ],
       "events": [
-       {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_START",
           "moreZ": 20,
           "angle": 145,
-          "duration" : 120000,
+          "duration": 120000,
           "delay": 0,
           "repeat": 2
         },
@@ -9082,7 +9056,7 @@
           "moreZ": 20,
           "delay": 1000,
           "angle": 220,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 2
         },
         {
@@ -9092,7 +9066,7 @@
           "moreZ": 20,
           "delay": 3000,
           "angle": 140,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 2
         },
         {
@@ -9102,7 +9076,7 @@
           "moreZ": 20,
           "delay": 5000,
           "angle": 30,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 2
         },
         {
@@ -9112,8 +9086,7 @@
           "moreZ": 20,
           "delay": 15000,
           "angle": 220,
-          "duration" : 120000,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 5
         },
         {
@@ -9123,7 +9096,7 @@
           "moreZ": 20,
           "delay": 18000,
           "angle": 140,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 5
         },
         {
@@ -9133,7 +9106,7 @@
           "moreZ": 20,
           "delay": 20000,
           "angle": 30,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 5
         },
         {
@@ -9143,7 +9116,7 @@
           "moreZ": 20,
           "delay": 35000,
           "angle": 220,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 5
         },
         {
@@ -9153,7 +9126,7 @@
           "moreZ": 20,
           "delay": 450000,
           "angle": 220,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 1
         },
         {
@@ -9163,7 +9136,7 @@
           "moreZ": 20,
           "delay": 460000,
           "angle": 220,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 1
         },
         {
@@ -9173,12 +9146,12 @@
           "moreZ": 20,
           "delay": 470000,
           "angle": 220,
-          "duration" : 120000,
+          "duration": 120000,
           "repeat": 1
         }
       ],
-           "bosses": [
-          "WS_AOS_SKA_GREYSEER_GP_BOSS"
+      "bosses": [
+        "WS_AOS_SKA_GREYSEER_GP_BOSS"
       ],
       "treasure": {
         "chances": [
@@ -9204,12 +9177,12 @@
       "minimum": 10,
       "frequency": 2000,
       "enemies": [
-          "WS_AOS_SKA_VERMINTIDE_GP",
-          "WS_AOS_SKA_VERMINTIDE_GP",
+        "WS_AOS_SKA_VERMINTIDE_GP",
+        "WS_AOS_SKA_VERMINTIDE_GP",
         "WS_AOS_SKA_STORMVERMIN_GP_SLOW"
       ],
       "events": [
-                                  {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 22,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -9217,7 +9190,7 @@
           "duration": 120000,
           "angle": 75
         },
-                                          {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 22,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -9225,7 +9198,7 @@
           "duration": 120000,
           "angle": 275
         },
-                                                  {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 22,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -9233,7 +9206,7 @@
           "duration": 120000,
           "angle": 125
         },
-                                                          {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 22,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_5PLUS_MIX",
@@ -9241,38 +9214,38 @@
           "duration": 120000,
           "angle": 10
         },
-                            {
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 5,
           "moreY": "WS_AOS_SKA_GREYSEER_GP",
           "moreZ": 0.4,
           "delay": 20000,
           "duration": 20000
-          },
-                           {
+        },
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 100,
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_PLUS",
           "moreZ": 0.9,
           "delay": 20000,
           "duration": 120000
-          },
-                                     {
+        },
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 100,
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_PLUS",
           "moreZ": 0.9,
           "delay": 24000,
           "duration": 120000
-          },
-                                               {
+        },
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 100,
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_PLUS",
           "moreZ": 0.9,
           "delay": 28000,
           "duration": 120000
-          }
+        }
       ]
     },
     {
@@ -9283,32 +9256,34 @@
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_A",
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_B",
         "WS_AOS_SKA_CLANRAT_GP_5PLUS_C"
-
       ],
       "arcanaHolder": "WS_AOS_SKA_STORMVERMIN_GP_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
-         ]
-       }
+        ]
+      }
     },
     {
       "minute": 10,
       "minimum": 50,
       "frequency": 1800,
       "enemies": [
-          "WS_AOS_SKA_STORMVERMIN_GP_PLUS",
-          "WS_AOS_SKA_CLANRAT_GP_10PLUS_D"
-
+        "WS_AOS_SKA_STORMVERMIN_GP_PLUS",
+        "WS_AOS_SKA_CLANRAT_GP_10PLUS_D"
       ],
       "events": [
-                  {
+        {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
           "moreX": 3,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9327,9 +9302,9 @@
           "duration": 60000
         }
       ],
-        "bosses": [
-    "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS"
-  ],
+      "bosses": [
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS"
+      ],
       "treasure": {
         "chances": [
           3,
@@ -9344,7 +9319,7 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
-    }
+      }
     },
     {
       "minute": 11,
@@ -9354,7 +9329,7 @@
         "WS_AOS_SKA_STORMVERMIN_GP_PLUS"
       ],
       "events": [
-    {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9363,7 +9338,7 @@
           "delay": 2000,
           "duration": 120000
         },
-            {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9372,7 +9347,7 @@
           "delay": 44000,
           "duration": 120000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9381,7 +9356,7 @@
           "duration": 120000,
           "repeat": 1
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9390,7 +9365,7 @@
           "duration": 120000,
           "repeat": 1
         },
-                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_GP_MEDUSA",
@@ -9410,13 +9385,13 @@
         "WS_AOS_SKA_CLANRAT_GP_10PLUS_B"
       ],
       "events": [
-    {
-      "eventType": "GENERIC_BOSS_SPAWN",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_WARLOCKENGINEER_GP",
-      "delay": 5000,
-      "repeat": 10
-    }
+        {
+          "eventType": "GENERIC_BOSS_SPAWN",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_WARLOCKENGINEER_GP",
+          "delay": 5000,
+          "repeat": 10
+        }
       ]
     },
     {
@@ -9424,54 +9399,54 @@
       "minimum": 110,
       "frequency": 1000,
       "enemies": [
-     "WS_AOS_SKA_CLANRAT_GP_10PLUS_C",
-     "WS_AOS_SKA_CLANRAT_GP_10PLUS_D"
+        "WS_AOS_SKA_CLANRAT_GP_10PLUS_C",
+        "WS_AOS_SKA_CLANRAT_GP_10PLUS_D"
       ],
       "events": [
-               {
-       "eventType": "WS_GENERIC_SWARM",
-       "moreX": 25,
-       "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
-       "moreZ": 10,
-       "angle": 45,
-       "duration": 15000
-     },
-     {
-       "eventType": "WS_GENERIC_SWARM",
-       "moreX": 25,
-       "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
-       "moreZ": 10,
-       "angle": 135,
-       "duration": 17000
-     },
-     {
-       "eventType": "WS_GENERIC_SWARM",
-       "moreX": 25,
-       "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
-       "moreZ": 10,
-       "angle": 215,
-       "duration": 16000
-     },
-     {
-       "eventType": "WS_GENERIC_SWARM",
-       "moreX": 25,
-       "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
-       "moreZ": 10,
-       "angle": 315,
-       "duration": 14000
-     },
-                          {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_WARLOCKENGINEER_GP",
-      "delay": 1000,
-      "duration": 60000,
-      "repeat": 10
-    }
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 25,
+          "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
+          "moreZ": 10,
+          "angle": 45,
+          "duration": 15000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 25,
+          "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
+          "moreZ": 10,
+          "angle": 135,
+          "duration": 17000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 25,
+          "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
+          "moreZ": 10,
+          "angle": 215,
+          "duration": 16000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 25,
+          "moreY": "WS_AOS_SKA_STORMVERMIN_GP_CHARGE",
+          "moreZ": 10,
+          "angle": 315,
+          "duration": 14000
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_WARLOCKENGINEER_GP",
+          "delay": 1000,
+          "duration": 60000,
+          "repeat": 10
+        }
       ],
-    "bosses": [
-    "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS"
-  ],
+      "bosses": [
+        "WS_AOS_SKA_ACOLYTE_GLOBADIER_GP_BOSS"
+      ],
       "treasure": {
         "chances": [
           3,
@@ -9480,13 +9455,13 @@
         ],
         "level": 1,
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
-    }
+      }
     },
     {
       "minute": 14,
@@ -9504,13 +9479,13 @@
       "minimum": 250,
       "frequency": 400,
       "enemies": [
-          "WS_AOS_SKA_WARLOCKENGINEER_GP_FAST",
-          "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX_FAST",
-          "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX_FAST",
-          "WS_AOS_SKA_STORMVERMIN_GP_15PLUS_FAST"
+        "WS_AOS_SKA_WARLOCKENGINEER_GP_FAST",
+        "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX_FAST",
+        "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX_FAST",
+        "WS_AOS_SKA_STORMVERMIN_GP_15PLUS_FAST"
       ],
       "events": [
-                                               {
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 100,
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_15PLUS_FAST",
@@ -9518,7 +9493,7 @@
           "delay": 20000,
           "duration": 60000,
           "repeat": 2
-          }
+        }
       ],
       "bosses": [
         "WS_AOS_SKA_PLAGUEFURNACE_GP"
@@ -9527,7 +9502,7 @@
         "chances": [
           60,
           100,
-          100
+          0
         ],
         "level": 1,
         "prizeTypes": [
@@ -9544,8 +9519,8 @@
       "minimum": 70,
       "frequency": 2000,
       "enemies": [
-         "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX",
-         "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_GP_15PLUS_MIX",
         "WS_AOS_SKA_VERMINTIDE_GP"
       ]
     },
@@ -9558,8 +9533,7 @@
         "WS_AOS_SKA_STORMVERMIN_GP_15PLUS_MIDFAST"
       ],
       "events": [
-
-                  {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 30,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_15PLUS_D",
@@ -9568,7 +9542,7 @@
           "repeat": 2,
           "angle": 165
         },
-                          {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 30,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_15PLUS_A",
@@ -9579,7 +9553,7 @@
         }
       ],
       "bosses": [
-      "WS_AOS_SKA_BELLOFDOOM_GP_BOSS"
+        "WS_AOS_SKA_BELLOFDOOM_GP_BOSS"
       ],
       "treasure": {
         "chances": [
@@ -9611,8 +9585,8 @@
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_15PLUS",
           "moreZ": 10,
           "delay": 10000,
-           "duration": 120000,
-           "repeat": 3
+          "duration": 120000,
+          "repeat": 3
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -9659,7 +9633,11 @@
       "arcanaHolder": "WS_AOS_SKA_STORMVERMIN_GP_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -9674,10 +9652,10 @@
       "minimum": 100,
       "frequency": 800,
       "enemies": [
-           "WS_AOS_SKA_STORMVERMIN_GP_15PLUS"
+        "WS_AOS_SKA_STORMVERMIN_GP_15PLUS"
       ],
       "events": [
-               {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_CLAWLORD_GP_20PLUS",
@@ -9695,9 +9673,8 @@
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX"
-
       ],
-        "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 50,
@@ -9705,7 +9682,7 @@
           "delay": 15000,
           "repeat": 2
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 50,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
@@ -9713,7 +9690,7 @@
           "repeat": 2
         }
       ],
-        "bosses": [
+      "bosses": [
         "WS_AOS_SKA_RATOGOR_GP_BOSS"
       ],
       "treasure": {
@@ -9750,7 +9727,7 @@
           "duration": 120000
         },
         {
-                  "eventType": "WS_GENERIC_SWARM",
+          "eventType": "WS_GENERIC_SWARM",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_CLAWLORD_GP_20PLUS",
           "delay": 1000,
@@ -9765,7 +9742,7 @@
         }
       ],
       "bosses": [
-       "WS_AOS_SKA_RATOGOR_GP_BOSS"
+        "WS_AOS_SKA_RATOGOR_GP_BOSS"
       ],
       "treasure": {
         "chances": [
@@ -9775,7 +9752,7 @@
         ],
         "level": 1,
         "prizeTypes": [
-         "EVOLUTION",
+          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -9788,9 +9765,9 @@
       "minimum": 500,
       "frequency": 300,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX"
+        "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX"
       ],
-        "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 5,
@@ -9798,7 +9775,7 @@
           "moreZ": 0.9,
           "delay": 15000
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 60,
           "moreY": "WS_AOS_SKA_STORMVERMIN_GP_20PLUS",
@@ -9813,7 +9790,7 @@
           "delay": 1000,
           "repeat": 50
         }
-        ]
+      ]
     },
     {
       "minute": 23,
@@ -9825,24 +9802,23 @@
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
         "WS_AOS_SKA_STORMVERMIN_GP_20PLUS",
         "WS_AOS_SKA_STORMVERMIN_GP_20PLUS"
-
       ],
       "events": [
-                        {
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_BELLOFDOOM_GP",
           "moreZ": 0.9,
           "delay": 15000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_WALL_CIRCLE",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_BELLOFDOOM_GP",
           "moreZ": 0.9,
           "delay": 35000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 60,
           "moreY": "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
@@ -9851,7 +9827,7 @@
           "duration": 120000
         },
         {
-        "eventType": "WS_GENERIC_SWARM",
+          "eventType": "WS_GENERIC_SWARM",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_CLAWLORD_GP_20PLUS",
           "delay": 1000,
@@ -9888,8 +9864,7 @@
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX",
         "WS_AOS_SKA_CLAWLORD_GP_20PLUS",
         "WS_AOS_SKA_CLANRAT_GP_20PLUS_MIX"
-
-      ]     
+      ]
     },
     {
       "minute": 25,
@@ -10092,8 +10067,8 @@
       "destructibleChance": 7.5,
       "destructibleChanceMax": 40,
       "maxDestructibles": 10,
-      "minimum": 3,
-      "frequency": 800,
+      "minimum": 7,
+      "frequency": 500,
       "enemies": [
         "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP"
       ],
@@ -10101,92 +10076,92 @@
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 12,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A",
           "moreZ": -1,
           "delay": 0,
           "repeat": 0,
           "angle": 88,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B",
           "moreZ": -1,
           "delay": 0,
           "repeat": 0,
           "angle": 265,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 8,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D",
           "moreZ": -1,
           "delay": 5000,
           "repeat": 0,
           "angle": 95,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 9,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C",
           "moreZ": -1,
           "delay": 15000,
-          "repeat": 0,
+          "repeat": 3,
           "angle": 270,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 5,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A",
           "moreZ": -1,
           "delay": 25000,
-          "repeat": 0,
-          "angle": 275,
-          "duration" : 60000
+          "repeat": 2,
+          "angle": 95,
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 6,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_B",
           "moreZ": -1,
           "delay": 40000,
           "repeat": 0,
           "angle": 265,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D",
           "moreZ": -1,
           "delay": 45000,
           "repeat": 0,
           "angle": 95,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 8,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C",
           "moreZ": -1,
           "delay": 55000,
           "repeat": 0,
           "angle": 270,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 3,
-          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A_FAST",
+          "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A",
           "moreZ": -1,
           "delay": 58000,
           "repeat": 0,
           "angle": 275,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "silos": [
@@ -10195,10 +10170,10 @@
     },
     {
       "minute": 1,
-      "minimum": 15,
-      "frequency": 800,
+      "minimum": 17,
+      "frequency": 500,
       "enemies": [
-        "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP"
+        "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP_2PLUS"
       ],
       "events": [
         {
@@ -10209,7 +10184,7 @@
           "delay": 0,
           "repeat": 0,
           "angle": 265,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10217,19 +10192,19 @@
           "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST",
           "moreZ": -1,
           "delay": 10000,
-          "repeat": 0,
+          "repeat": 5,
           "angle": 95,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST",
           "moreZ": -1,
-          "delay": 45000,
-          "repeat": 0,
+          "delay": 15000,
+          "repeat": 3,
           "angle": 270,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10239,7 +10214,7 @@
           "delay": 55000,
           "repeat": 0,
           "angle": 275,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10247,9 +10222,13 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -10259,13 +10238,13 @@
     },
     {
       "minute": 2,
-      "minimum": 22,
-      "frequency": 700,
+      "minimum": 28,
+      "frequency": 500,
       "enemies": [
-        "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP"
+        "WS_AOS_GLO_MOONCLANSTABBAS_SS_LOWXP_2PLUS"
       ],
       "events": [
-         {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 13,
           "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_D_FAST",
@@ -10273,7 +10252,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10281,9 +10260,9 @@
           "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_A_FAST",
           "moreZ": -1,
           "delay": 15000,
-          "repeat": 4,
+          "repeat": 5,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10291,9 +10270,9 @@
           "moreY": "WS_AOS_GLO_MOONCLANSTABBAS_LOWXP_C_FAST",
           "moreZ": -1,
           "delay": 25000,
-          "repeat": 2,
+          "repeat": 3,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10301,7 +10280,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -10316,14 +10299,18 @@
       "minimum": 25,
       "frequency": 500,
       "enemies": [
-          "WS_AOS_GLO_SQUIGHOPPER_SS"
+        "WS_AOS_GLO_SQUIGHOPPER_SS"
       ],
       "bosses": [
         "WS_AOS_GLO_LOON_BOSS_ON_GIANT_CAVE_SQUIG_SS_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -10358,7 +10345,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10368,7 +10355,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10378,13 +10365,13 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ]
     },
     {
       "minute": 5,
-      "minimum": 55,
+      "minimum": 50,
       "frequency": 500,
       "enemies": [
         "WS_AOS_GLO_SQUIGHOPPER_FAST"
@@ -10416,7 +10403,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10426,7 +10413,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10436,7 +10423,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10444,7 +10431,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -10516,7 +10507,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10526,7 +10517,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10536,7 +10527,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ]
     },
@@ -10556,7 +10547,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10566,7 +10557,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10574,7 +10565,7 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [ 0, 15, 100 ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -10600,7 +10591,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10610,7 +10601,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ]
     },
@@ -10630,7 +10621,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10640,7 +10631,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10648,7 +10639,7 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [ 3, 20, 100 ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -10720,11 +10711,15 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
-          "EVOLUTION",
-          "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -10750,7 +10745,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -10804,7 +10803,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10814,7 +10813,7 @@
           "delay": 10000,
           "repeat": 5,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10824,7 +10823,7 @@
           "delay": 25000,
           "repeat": 1,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10832,10 +10831,13 @@
       ],
       "treasure": {
         "level": 1,
-
-        "chances": [ 20, 50, 100 ],
+        "chances": [
+          20,
+          50,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -10859,7 +10861,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10869,7 +10871,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10879,7 +10881,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -10887,7 +10889,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -10913,7 +10919,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10923,7 +10929,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10933,7 +10939,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -10959,10 +10965,14 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
-          "EXISTING_WEAPON",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
@@ -10994,7 +11004,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -11004,7 +11014,7 @@
           "delay": 15000,
           "repeat": 4,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -11014,7 +11024,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -11040,7 +11050,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -11051,7 +11065,11 @@
       },
       "arcanaHolder": "WS_AOS_GLO_MORKS_MIGHTY_MUSHROOM_ARCANA",
       "arcanaTreasure": {
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "level": 1,
         "prizeTypes": [
           "EVO_ARCANA",
@@ -11087,7 +11105,7 @@
           "delay": 5000,
           "repeat": 0,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -11097,7 +11115,7 @@
           "delay": 15000,
           "repeat": 3,
           "angle": 268,
-          "duration" : 60000
+          "duration": 60000
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -11107,7 +11125,7 @@
           "delay": 25000,
           "repeat": 2,
           "angle": 92,
-          "duration" : 60000
+          "duration": 60000
         }
       ],
       "bosses": [
@@ -11115,7 +11133,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -11153,7 +11175,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [10,15,100],
+        "chances": [
+          10,
+          15,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -11182,9 +11208,13 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [3,10,100],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -11204,13 +11234,16 @@
         "WS_AOS_GLO_SQUIGHOPPER_SS_15PLUS",
         "WS_AOS_GLO_LOON_BOSS_ON_GIANT_CAVE_SQUIG"
       ],
-
       "bosses": [
         "WS_AOS_GLO_MANGLER_SQUIG_SS_BOSS_20PLUS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 10, 15, 100 ],
+        "chances": [
+          10,
+          15,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -11360,15 +11393,21 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
-          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": [ "AMOUNT" ]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       },
       "events": [
         {
@@ -11440,10 +11479,14 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
-          "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
@@ -11491,7 +11534,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -11514,10 +11561,14 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EXISTING_WEAPON",
           "EVOLUTION",
+          "EXISTING_WEAPON",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
@@ -11564,7 +11615,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -11606,7 +11661,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -11618,7 +11677,11 @@
       "arcanaHolder": "WS_AOS_BOK_BLOODLETTER_BS_A_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -11700,7 +11763,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 50, 100 ],
+        "chances": [
+          3,
+          50,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -11766,7 +11833,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -11844,7 +11915,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -11883,7 +11958,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -11895,7 +11974,11 @@
       "arcanaHolder": "WS_AOS_BOK_BLOODLETTER_BS_A_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -11970,7 +12053,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 50, 50, 0 ],
+        "chances": [
+          50,
+          50,
+          0
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -11994,7 +12081,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -12050,7 +12141,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -12082,7 +12177,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 100, 0, 0 ],
+        "chances": [
+          100,
+          0,
+          0
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -12115,7 +12214,6 @@
         "WS_AOS_BOK_MIGHTYSKULLCRUSHER_BS_A2",
         "WS_AOS_BOK_BLOODSTOKER_BS_A1",
         "WS_AOS_BOK_SKULLGRINDER_BS_A1"
-
       ],
       "events": [
         {
@@ -12191,7 +12289,6 @@
       "events": [
         {
           "eventType": "CYCLE_COMPLETE"
-          
         }
       ]
     }
@@ -12270,7 +12367,7 @@
         "texture": ""
       },
       "spawnType": "STANDARD",
-      "BGTextureName": "bg_ws_white",
+      "BGTextureName": "bg_null",
       "startingSpawns": 10,
       "minute": 0,
       "destructibleType": "WS_AOS_SKAVEN_TORCH",
@@ -12281,10 +12378,10 @@
       "minimum": 7,
       "frequency": 3000,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_UE_START_A",
-          "WS_AOS_SKA_CLANRAT_UE_START_B",
-          "WS_AOS_SKA_CLANRAT_UE_START_C",
-          "WS_AOS_SKA_CLANRAT_UE_START_D"
+        "WS_AOS_SKA_CLANRAT_UE_START_A",
+        "WS_AOS_SKA_CLANRAT_UE_START_B",
+        "WS_AOS_SKA_CLANRAT_UE_START_C",
+        "WS_AOS_SKA_CLANRAT_UE_START_D"
       ],
       "events": [
         {
@@ -12295,7 +12392,7 @@
           "duration": 60000,
           "angle": 10
         },
-         {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_START_B",
@@ -12311,7 +12408,7 @@
           "duration": 60000,
           "angle": 170
         },
-                      {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_START_C",
@@ -12319,7 +12416,7 @@
           "duration": 60000,
           "angle": 170
         },
-                              {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_START_D",
@@ -12340,7 +12437,7 @@
         "WS_AOS_SKA_CLANRAT_UE_A"
       ],
       "events": [
-          {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_SKA_VERMINTIDE_UE",
@@ -12349,7 +12446,7 @@
           "repeat": 2,
           "angle": 340
         },
-                 {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_MIX",
@@ -12357,7 +12454,7 @@
           "duration": 60000,
           "angle": 160
         },
-                         {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_MIX",
@@ -12365,7 +12462,7 @@
           "duration": 60000,
           "angle": 340
         },
-                                      {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 7,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_MIX",
@@ -12373,7 +12470,7 @@
           "duration": 60000,
           "angle": 190
         },
-                                             {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 10,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_MIX",
@@ -12387,15 +12484,17 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 30, 70],
+        "chances": [0, 30, 100],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -12403,12 +12502,11 @@
       "minimum": 30,
       "frequency": 2800,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_UE_C",
-          "WS_AOS_SKA_CLANRAT_UE_C_NOXP"
-          
+        "WS_AOS_SKA_CLANRAT_UE_C",
+        "WS_AOS_SKA_CLANRAT_UE_C_NOXP"
       ],
       "events": [
-         {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_MIX",
@@ -12482,14 +12580,14 @@
           "duration": 60000,
           "repeat": 1
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE",
           "delay": 15000,
           "duration": 60000,
           "repeat": 1,
-           "angle": 40
+          "angle": 40
         },
         {
           "eventType": "WS_GENERIC_SWARM",
@@ -12500,7 +12598,7 @@
           "repeat": 1,
           "angle": 90
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 15,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE",
@@ -12520,11 +12618,14 @@
       ],
       "bosses": [
         "WS_AOS_SKA_STORMVERMIN_UE_BOSS"
-       
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -12532,7 +12633,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -12540,18 +12643,18 @@
       "minimum": 50,
       "frequency": 1800,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_UE_C",
-          "WS_AOS_SKA_STORMVERMIN_UE"
+        "WS_AOS_SKA_CLANRAT_UE_C",
+        "WS_AOS_SKA_STORMVERMIN_UE"
       ],
       "events": [
         {
-        "eventType": "MONSTER_DANCE",
+          "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
           "delay": 17000,
           "duration": 25000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE",
@@ -12567,16 +12670,16 @@
           "delay": 23000,
           "duration": 25000
         },
-                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE",
           "delay": 30000,
           "duration": 60000,
           "repeat": 1,
-           "angle": 90
+          "angle": 90
         }
-       ]
+      ]
     },
     {
       "minute": 5,
@@ -12595,22 +12698,26 @@
           "duration": 5000,
           "repeat": 4
         },
-                                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
           "delay": 30000,
           "duration": 60000,
           "repeat": 2,
-           "angle": 90
+          "angle": 90
         }
-       ],
+      ],
       "bosses": [
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -12618,7 +12725,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -12628,10 +12737,9 @@
       "enemies": [
         "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
         "WS_AOS_SKA_CLANRAT_UE_5PLUS_B"
-
       ],
       "events": [
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
@@ -12645,7 +12753,7 @@
           "delay": 4000,
           "duration": 60000
         },
-                   {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
@@ -12659,7 +12767,7 @@
           "delay": 30000,
           "duration": 60000
         },
-                             {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 30,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
@@ -12676,28 +12784,28 @@
         "WS_AOS_SKA_STORMVERMIN_UE_5PLUS"
       ],
       "events": [
-                  {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
           "delay": 2000,
           "duration": 40000
         },
-                          {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
           "delay": 11000,
           "duration": 40000
         },
-                                  {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
           "delay": 17000,
           "duration": 40000
         },
-                                     {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 30,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
@@ -12707,12 +12815,12 @@
           "angle": 40
         }
       ],
-       "bosses": [
+      "bosses": [
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_BOSS"
       ],
-        "treasure": {
+      "treasure": {
         "level": 1,
-        "chances": [0, 30, 70],
+        "chances": [20, 20, 100],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -12720,7 +12828,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -12730,9 +12840,8 @@
       "enemies": [
         "WS_AOS_SKA_CLANRAT_UE_5PLUS_A"
       ],
-     
-         "events": [
-              {
+      "events": [
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_VERMINTIDE_UE",
@@ -12740,7 +12849,7 @@
           "duration": 5000,
           "repeat": 4
         }
-       ]
+      ]
     },
     {
       "minute": 9,
@@ -12750,7 +12859,7 @@
         "WS_AOS_SKA_STORMVERMIN_UE_5PLUS"
       ],
       "events": [
-               {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
@@ -12758,14 +12867,14 @@
           "duration": 20000,
           "repeat": 3
         },
-             {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
           "delay": 40000,
           "duration": 30000
         },
-                                  {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 20,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_5PLUS",
@@ -12778,7 +12887,11 @@
       "arcanaHolder": "WS_AOS_SKA_STORMVERMIN_UE_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -12790,9 +12903,9 @@
       "bosses": [
         "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_BOSS"
       ],
-            "treasure": {
+      "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [3, 30, 100],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -12800,9 +12913,10 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
-
     },
     {
       "minute": 10,
@@ -12821,20 +12935,22 @@
           "duration": 5000
         }
       ],
-             "bosses": [
+      "bosses": [
         "WS_AOS_SKA_RATOGOR_UE_BOSS"
       ],
-            "treasure": {
+      "treasure": {
         "level": 1,
-        "chances": [10, 20, 70],
+        "chances": [20, 20, 100],
         "prizeTypes": [
-           "EVOLUTION",
+          "EVOLUTION",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -12842,10 +12958,8 @@
       "minimum": 90,
       "frequency": 2200,
       "enemies": [
-          "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
-          "WS_AOS_SKA_CLANRAT_UE_10PLUS_C"
-
-     
+        "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
+        "WS_AOS_SKA_CLANRAT_UE_10PLUS_C"
       ],
       "events": [
         {
@@ -12856,7 +12970,7 @@
           "moreZ": 0,
           "duration": 60000
         },
-           {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "10",
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
@@ -12901,7 +13015,7 @@
           "repeat": 5,
           "duration": 30000
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 50,
           "moreY": "WS_AOS_SKA_CLANRAT_UE_10PLUS_D",
@@ -12909,7 +13023,7 @@
           "repeat": 5,
           "duration": 60000
         },
-                        {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 50,
           "moreY": "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
@@ -12917,7 +13031,7 @@
           "repeat": 3,
           "duration": 60000
         },
-                       {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
@@ -12925,7 +13039,7 @@
           "duration": 25000,
           "repeat": 3
         },
-             {
+        {
           "eventType": "MONSTER_DANCE",
           "moreX": 2,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_UE",
@@ -12940,10 +13054,9 @@
       "frequency": 2000,
       "enemies": [
         "WS_AOS_SKA_CLANRAT_UE_10PLUS_MIX"
-
       ],
-        "events": [
-          {
+      "events": [
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": "1",
           "moreY": "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_10PLUS",
@@ -12952,27 +13065,29 @@
           "repeat": 6,
           "duration": 30000
         }
-        ],
+      ],
       "bosses": [
-          "WS_AOS_SKA_RATOGOR_UE_BOSS"
+        "WS_AOS_SKA_RATOGOR_UE_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [10, 20, 70],
+        "chances": [3, 30, 100],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
       "minute": 14,
       "minimum": 60,
-      "frequency":3000,
+      "frequency": 3000,
       "enemies": [
         "WS_AOS_SKA_CLANRAT_UE_10PLUS_MIX"
       ]
@@ -12982,13 +13097,13 @@
       "minimum": 150,
       "frequency": 1500,
       "enemies": [
-       "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
-       "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
-       "WS_AOS_SKA_CLANRAT_UE_15PLUS_MIX",
-       "WS_AOS_SKA_CLANRAT_UE_10PLUS_MIX"
+        "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
+        "WS_AOS_SKA_STORMVERMIN_UE_10PLUS",
+        "WS_AOS_SKA_CLANRAT_UE_15PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_UE_10PLUS_MIX"
       ],
       "events": [
-                  {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "3",
           "moreY": "WS_AOS_SKA_RATOGOR_UE",
@@ -12996,7 +13111,7 @@
           "repeat": 40,
           "duration": 30000
         },
-                {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "3",
           "moreY": "WS_AOS_SKA_BELLOFDOOM_UE_MIDWEAK",
@@ -13020,7 +13135,7 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [70, 30, 0],
+        "chances": [70, 100, 0],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13028,7 +13143,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13039,7 +13156,7 @@
         "WS_AOS_SKA_CLANRAT_UE_15PLUS_MIX"
       ],
       "events": [
-                   {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "5",
           "moreY": "WS_AOS_SKA_ACOLYTE_GLOBADIER_UE_15PLUS",
@@ -13058,12 +13175,12 @@
         "WS_AOS_SKA_CLANRAT_UE_15PLUS_C",
         "WS_AOS_SKA_RATOGOR_UE"
       ],
-       "bosses": [
+      "bosses": [
         "WS_AOS_SKA_CLAWLORD_UE_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [3, 10, 100],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13071,7 +13188,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13084,7 +13203,11 @@
       "arcanaHolder": "WS_AOS_SKA_STORMVERMIN_UE_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -13102,7 +13225,7 @@
         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
-         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
+        "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_15PLUS",
         "WS_AOS_SKA_RATOGOR_UE"
@@ -13123,7 +13246,7 @@
           "delay": 5000,
           "duration": 30000,
           "repeat": 3
-        }, 
+        },
         {
           "eventType": "MONSTER_DANCE",
           "moreX": "2",
@@ -13141,10 +13264,9 @@
       "enemies": [
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX"
-
       ],
-         "events": [
-                                {
+      "events": [
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "2",
           "moreY": "WS_AOS_SKA_BELLOFDOOM",
@@ -13152,7 +13274,7 @@
           "duration": 60000,
           "repeat": 2
         },
-                                      {
+        {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": "2",
           "moreY": "WS_AOS_SKA_BELLOFDOOM",
@@ -13160,13 +13282,13 @@
           "duration": 60000,
           "repeat": 2
         }
-         ],
+      ],
       "bosses": [
         "WS_AOS_SKA_CLAWLORD_UE_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [20, 50, 100],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13174,7 +13296,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13185,12 +13309,16 @@
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX"
       ],
-            "bosses": [
+      "bosses": [
         "WS_AOS_SKA_CLAWLORD_UE_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13198,7 +13326,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13212,7 +13342,7 @@
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX"
       ],
       "events": [
-                                                {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": "1",
           "moreY": "WS_AOS_SKA_CLAWLORD_UE",
@@ -13226,15 +13356,14 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [5, 10, 100],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
-          "EXISTING_ANY",
-          "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13246,7 +13375,6 @@
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS"
-
       ]
     },
     {
@@ -13258,11 +13386,10 @@
         "WS_AOS_SKA_CLAWLORD_UE",
         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX",
-         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
+        "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX",
-         "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
+        "WS_AOS_SKA_STORMVERMIN_UE_20PLUS",
         "WS_AOS_SKA_CLANRAT_UE_20PLUS_MIX"
-
       ]
     },
     {
@@ -13388,16 +13515,20 @@
       "minimum": 80,
       "frequency": 3000,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_HH_B",
-          "WS_AOS_SKA_CLANRAT_HH_C",
-          "WS_AOS_SKA_CLANRAT_HH_C_NOXP"
+        "WS_AOS_SKA_CLANRAT_HH_B",
+        "WS_AOS_SKA_CLANRAT_HH_C",
+        "WS_AOS_SKA_CLANRAT_HH_C_NOXP"
       ],
-                  "bosses": [
+      "bosses": [
         "WS_AOS_SKA_GREYSEER_HH_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13419,7 +13550,6 @@
         "WS_AOS_SKA_CLANRAT_HH_MIX_NOXP"
       ],
       "events": [
-                                               
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 17,
@@ -13447,7 +13577,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 30, 100],
+        "chances": [
+          0,
+          30,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -13455,7 +13589,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13476,38 +13612,38 @@
           "repeat": 3,
           "duration": 30000
         },
-                           {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 90000,
-      "angle": 10
-    },
-            {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 120000,
-      "angle": 100
-    },
-                    {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 60000,
-      "angle": 190
-    },
-                            {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 1,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 60000,
-      "angle": 280
-    }
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 90000,
+          "angle": 10
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 120000,
+          "angle": 100
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 60000,
+          "angle": 190
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 1,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 60000,
+          "angle": 280
+        }
       ]
     },
     {
@@ -13528,7 +13664,7 @@
           "repeat": 3,
           "duration": 30000
         },
-            {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_WARLOCKENGINEER_HH",
@@ -13558,12 +13694,16 @@
           "duration": 30000
         }
       ],
-            "bosses": [
+      "bosses": [
         "WS_AOS_SKA_RATTLING_GUN_HH_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -13571,7 +13711,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13593,7 +13735,7 @@
           "repeat": 3,
           "duration": 30000
         },
-                             {
+        {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
           "delay": 12000,
           "moreX": 1,
@@ -13601,7 +13743,7 @@
           "moreZ": 1,
           "duration": 60000
         },
-                                                       {
+        {
           "eventType": "WS_GENERIC_WALL_MEDUSA",
           "delay": 12000,
           "moreX": 1,
@@ -13619,8 +13761,8 @@
       "enemies": [
         "WS_AOS_SKA_STORMVERMIN_HH_5PLUS"
       ],
-       "events": [
-                  {
+      "events": [
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_WARLOCKENGINEER_HH",
@@ -13628,41 +13770,39 @@
           "repeat": 10,
           "duration": 30000
         },
-                   {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 3,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 90000,
-      "angle": 10
-    },
-            {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 3,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 120000,
-      "angle": 100
-    },
-                    {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 3,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 60000,
-      "angle": 190
-    },
-                            {
-      "eventType": "WS_GENERIC_SWARM",
-      "moreX": 3,
-      "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
-      "delay": 32000,
-      "duration": 60000,
-      "angle": 280
-    }
-
-
-       ]
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 3,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 90000,
+          "angle": 10
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 3,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 120000,
+          "angle": 100
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 3,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 60000,
+          "angle": 190
+        },
+        {
+          "eventType": "WS_GENERIC_SWARM",
+          "moreX": 3,
+          "moreY": "WS_AOS_SKA_RATOGOR_HH_5PLUS",
+          "delay": 32000,
+          "duration": 60000,
+          "angle": 280
+        }
+      ]
     },
     {
       "biome": "Aqshan",
@@ -13684,12 +13824,16 @@
           "duration": 30000
         }
       ],
-                  "bosses": [
+      "bosses": [
         "WS_AOS_SKA_RATOGOR_HH_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 30, 100],
+        "chances": [
+          3,
+          30,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13697,12 +13841,18 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       },
-           "arcanaHolder": "WS_AOS_SKA_CLAWLORD_HH_ARCANA",
+      "arcanaHolder": "WS_AOS_SKA_CLAWLORD_HH_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EVOLUTION",
@@ -13710,7 +13860,7 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
-       }
+      }
     },
     {
       "biome": "Aqshan",
@@ -13748,7 +13898,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -13756,7 +13910,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13812,13 +13968,13 @@
           "delay": 6000,
           "repeat": 10,
           "duration": 30000
-        }, 
+        },
         {
-          "eventType": "WS_GENERIC_WALL_MEDUSA", 
-          "delay": 20000, 
-          "moreX": 3, 
-          "moreY": "WS_AOS_SKA_GREYSEER_HH", 
-          "moreZ": 1, 
+          "eventType": "WS_GENERIC_WALL_MEDUSA",
+          "delay": 20000,
+          "moreX": 3,
+          "moreY": "WS_AOS_SKA_GREYSEER_HH",
+          "moreZ": 1,
           "duration": 60000
         },
         {
@@ -13829,23 +13985,23 @@
           "moreZ": 2,
           "duration": 60000,
           "repeat": 2
-        }, 
+        },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 3,
           "moreY": "WS_AOS_SKA_RATOGOR_HH_10PLUS",
           "delay": 18000,
           "duration": 120000,
-          "angle": 10, 
+          "angle": 10,
           "repeat": 2
-        }, 
+        },
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 3,
           "moreY": "WS_AOS_SKA_RATOGOR_HH_10PLUS",
           "delay": 18000,
           "duration": 120000,
-          "angle": 100, 
+          "angle": 100,
           "repeat": 2
         },
         {
@@ -13879,17 +14035,15 @@
         "WS_AOS_SKA_STORMVERMIN_HH_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_HH_15PLUS",
         "WS_AOS_SKA_STORMVERMIN_HH_15PLUS",
-          "WS_AOS_SKA_CLANRAT_HH_15PLUS_MIX"
+        "WS_AOS_SKA_CLANRAT_HH_15PLUS_MIX"
       ],
       "events": [
-
       ],
       "bosses": [
         "WS_AOS_SKA_PLAGUEFURNACE"
       ],
       "treasure": {
         "level": 1,
-        "chances": [30, 100, 100],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -13897,7 +14051,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13918,7 +14074,7 @@
           "repeat": 3,
           "duration": 30000
         },
-                   {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_ACOLYTE_GLOBADIER_HH_15PLUS",
@@ -13934,10 +14090,10 @@
       "minimum": 500,
       "frequency": 400,
       "enemies": [
-          "WS_AOS_SKA_CLANRAT_HH_15PLUS_D",
-          "WS_AOS_SKA_STORMVERMIN_HH_15PLUS"
+        "WS_AOS_SKA_CLANRAT_HH_15PLUS_D",
+        "WS_AOS_SKA_STORMVERMIN_HH_15PLUS"
       ],
-            "events": [
+      "events": [
         {
           "eventType": "WS_GENERIC_SWARM",
           "moreX": 17,
@@ -13948,12 +14104,16 @@
           "duration": 30000
         }
       ],
-            "bosses": [
+      "bosses": [
         "WS_AOS_SKA_CLAWLORD_HH_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -13961,7 +14121,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -13972,8 +14134,8 @@
       "enemies": [
         "WS_AOS_SKA_CLANRAT_HH_15PLUS_MIX"
       ],
-       "events": [                 
-           {
+      "events": [
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_ACOLYTE_GLOBADIER_HH_15PLUS",
@@ -13981,7 +14143,7 @@
           "repeat": 10,
           "duration": 30000
         },
-                   {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 3,
           "moreY": "WS_AOS_SKA_RATOGOR_HH_15PLUS",
@@ -13989,13 +14151,17 @@
           "repeat": 60,
           "duration": 60000
         }
-  ],
-           "bosses": [
+      ],
+      "bosses": [
         "WS_AOS_SKA_RATTLING_GUN_HH_BOSS_PLUS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 30, 100],
+        "chances": [
+          0,
+          30,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -14003,12 +14169,18 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       },
       "arcanaHolder": "WS_AOS_SKA_CLAWLORD_HH_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EVOLUTION",
@@ -14016,7 +14188,7 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
-       }
+      }
     },
     {
       "biome": "Aqshan",
@@ -14043,7 +14215,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -14051,7 +14227,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -14082,7 +14260,7 @@
         "WS_AOS_SKA_RATOGOR_HH_20PLUS"
       ],
       "events": [
-           {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_ACOLYTE_GLOBADIER_HH_15PLUS",
@@ -14090,7 +14268,7 @@
           "repeat": 10,
           "duration": 30000
         },
-                   {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_SKA_GREYSEER_HH_20PLUS",
@@ -14100,12 +14278,15 @@
         }
       ],
       "bosses": [
-      " WS_AOS_SKA_CLAWLORD_HH_BOSS"
-         
+        " WS_AOS_SKA_CLAWLORD_HH_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [3, 10, 100],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_WEAPON",
@@ -14113,7 +14294,9 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
-        "fixedPrizes": ["AMOUNT"]
+        "fixedPrizes": [
+          "AMOUNT"
+        ]
       }
     },
     {
@@ -14125,7 +14308,7 @@
         "WS_AOS_SKA_STORMVERMIN_HH_20PLUS"
       ],
       "events": [
-          {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 3,
           "moreY": "WS_AOS_SKA_RATTLING_GUN_HH_20PLUS",
@@ -14142,9 +14325,9 @@
       "frequency": 50,
       "enemies": [
         "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
-       "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
-       "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
-       "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
+        "WS_AOS_SKA_CLANRAT_HH_20PLUS_MIX",
         "WS_AOS_SKA_WARLOCKENGINEER_HH_20PLUS",
         "WS_AOS_SKA_RATOGOR_HH_20PLUS"
       ],
@@ -14204,7 +14387,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -14237,7 +14424,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -14273,7 +14464,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -14298,7 +14493,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -14331,7 +14530,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -14366,7 +14569,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -14378,7 +14585,11 @@
       "arcanaHolder": "WS_AOS_BOK_BLOODLETTER_HH_A_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -14386,7 +14597,7 @@
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
-    },
+      },
       "events": [
         {
           "eventType": "GENERIC_BOSS_SPAWN",
@@ -14412,7 +14623,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 100, 100, 100 ],
+        "chances": [
+          100,
+          100,
+          100
+        ],
         "prizeTypes": [
           "FIXED",
           "EVOLUTION",
@@ -14442,13 +14657,17 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_WEAPON",
-          "EXISTING_WEAPON",
-          "EXISTING_WEAPON"
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
         ]
       }
     },
@@ -14465,7 +14684,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -14489,7 +14712,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -14537,9 +14764,13 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -14554,7 +14785,7 @@
           "delay": 6000,
           "repeat": 10,
           "duration": 60000
-      }
+        }
       ]
     },
     {
@@ -14586,7 +14817,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -14594,9 +14829,9 @@
           "EXISTING_WEAPON",
           "EXISTING_WEAPON"
         ]
-    },
+      },
       "events": [
-    {
+        {
           "eventType": "GENERIC_BOSS_SPAWN",
           "moreX": 1,
           "moreY": "WS_AOS_BOK_MIGHTYSKULLCRUSHER_HH_A1",
@@ -14619,9 +14854,13 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
@@ -14631,7 +14870,11 @@
       "arcanaHolder": "WS_AOS_BOK_BLOODLETTER_HH_A_ARCANA",
       "arcanaTreasure": {
         "level": 1,
-        "chances": [0, 0, 100],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVO_ARCANA",
           "EXISTING_ANY",
@@ -14654,7 +14897,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -14694,7 +14941,6 @@
         "WS_AOS_BOK_BLOODLETTER_HH_A6",
         "WS_AOS_BOK_BLOODLETTER_HH_A6",
         "WS_AOS_BOK_FLESHHOUND_HH_A4"
-
       ],
       "bosses": [
         "WS_AOS_BOK_SKULLCANNON_HH_BOSS",
@@ -14702,7 +14948,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 25, 50, 100 ],
+        "chances": [
+          25,
+          50,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -14719,7 +14969,7 @@
           "delay": 20000,
           "repeat": 3,
           "duration": 60000
-      }
+        }
       ]
     },
     {
@@ -14736,7 +14986,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 20, 100 ],
+        "chances": [
+          3,
+          20,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -14775,8 +15029,7 @@
         "WS_AOS_BOK_FLESHHOUND_HH_A4",
         "WS_AOS_BOK_FLESHHOUND_HH_A4",
         "WS_AOS_BOK_FLESHHOUND_HH_A4"
-
-        ],
+      ],
       "bosses": [
         "WS_AOS_BOK_WRATHAXE_HH_A_BOSS"
       ]
@@ -14794,7 +15047,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [1, 10, 100],
+        "chances": [
+          1,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -14811,7 +15068,7 @@
           "delay": 6000,
           "repeat": 10,
           "duration": 60000
-      }
+        }
       ]
     },
     {
@@ -14827,7 +15084,6 @@
         "WS_AOS_BOK_FLESHHOUND_HH_A4",
         "WS_AOS_BOK_FLESHHOUND_HH_A4",
         "WS_AOS_BOK_BLOODLETTER_HH_A6"
-
       ],
       "events": [
         {
@@ -15016,10 +15272,14 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
-          "EXISTING_WEAPON",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
@@ -15049,7 +15309,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15071,7 +15335,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15122,7 +15390,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15152,7 +15424,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15225,7 +15501,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15269,7 +15549,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 0, 5, 100 ],
+        "chances": [
+          0,
+          5,
+          100
+        ],
         "prizeTypes": [
           "EXISTING_WEAPON",
           "EXISTING_ANY",
@@ -15280,7 +15564,11 @@
       },
       "arcanaHolder": "WS_AOS_GLO_MORKS_MIGHTY_MUSHROOM_ARCANA",
       "arcanaTreasure": {
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "level": 1,
         "prizeTypes": [
           "EVO_ARCANA",
@@ -15311,7 +15599,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 10, 15, 100 ],
+        "chances": [
+          10,
+          15,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -15393,13 +15685,18 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
-          "EVOLUTION",
-          "EXISTING_ANY",
-          "EXISTING_ANY",
           "EXISTING_WEAPON",
-          "EXISTING_WEAPON"
+          "EXISTING_WEAPON",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
+          "EXISTING_ANY"
+
         ]
       }
     },
@@ -15442,7 +15739,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 20, 50, 100 ],
+        "chances": [
+          20,
+          50,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -15476,17 +15777,17 @@
         "WS_AOS_GLO_SQUIGHOPPER_10PLUS"
       ],
       "events": [
-        {
-          "eventType": "GENERIC_CARDINAL_SPAWN",
-          "moreX": 16,
-          "moreY": "WS_AOS_GLO_BOINGROT_BOUNDERZ_SWARM_10PLUS",
-          "moreZ": 1,
-          "repeat": 3,
-          "delay": 20000,
-          "duration": 20000
-        }
-      ],
-      "events": [
+        // NOTE: The commented out Event below was a conflicting duplicate collection.
+        // The second one would be taken in its place anyway, so I've moved it here for now:
+//        {
+//          "eventType": "GENERIC_CARDINAL_SPAWN",
+//          "moreX": 16,
+//          "moreY": "WS_AOS_GLO_BOINGROT_BOUNDERZ_SWARM_10PLUS",
+//          "moreZ": 1,
+//          "repeat": 3,
+//          "delay": 20000,
+//          "duration": 20000
+//        },
         {
           "eventType": "GENERIC_BOSS_SPAWN",
           "delay": 2000,
@@ -15499,7 +15800,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -15532,7 +15837,11 @@
       ],
       "arcanaHolder": "WS_AOS_GLO_MORKS_MIGHTY_MUSHROOM_ARCANA",
       "arcanaTreasure": {
-        "chances": [ 0, 0, 100 ],
+        "chances": [
+          0,
+          0,
+          100
+        ],
         "level": 1,
         "prizeTypes": [
           "EVO_ARCANA",
@@ -15560,7 +15869,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 10, 15, 100 ],
+        "chances": [
+          10,
+          15,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -15599,13 +15912,17 @@
       "frequency": 1000,
       "enemies": [
         "WS_AOS_GLO_ROCKGUTTROGGOTH_HPXLEVEL"
-      ]  ,
+      ],
       "bosses": [
         "WS_AOS_GLO_MORKS_MIGHTY_MUSHROOM_BOSS"
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EVOLUTION",
@@ -15643,7 +15960,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -15682,7 +16003,11 @@
       ],
       "treasure": {
         "level": 1,
-        "chances": [ 3, 10, 100 ],
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
@@ -15720,7 +16045,7 @@
       "frequency": 10000,
       "enemies": [],
       "bosses": [
-        "WS_AOS_GLO_TRUGG_THE_TROGGOTH_KING"
+        "WS_AOS_GLO_TRUGG_THE_TROGGOTH_KING_GW"
       ],
       "events": [
         {
@@ -15729,7 +16054,6 @@
       ]
     }
   ],
-
   "WS_AOS_HOBBY_TABLE": [
     {
       "placeholder": true,

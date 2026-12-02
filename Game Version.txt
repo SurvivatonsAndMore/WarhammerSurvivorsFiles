@@ -1,10 +1,10 @@
-Warhammer Survivors - 2.1.8
-24/11/2026 17:30:35 [716-179239R]
+Warhammer Survivors - 2.1.9
+01/12/2026 09:58:42 [740-179430R]
 
 
 appid - 3669620
-buildid - 26901269
+buildid - 27057741
 
 
 InstalledDepots:
-3669622 - manifest: 1463543916236791524
+3669622 - manifest: 8879750435459543973

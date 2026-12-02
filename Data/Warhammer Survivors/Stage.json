@@ -3018,7 +3018,6 @@
           "EXISTING_WEAPON",
           "EXISTING_WEAPON",
           "EXISTING_ANY",
-          "EXISTING_ANY",
           "EXISTING_ANY"
         ]
       },
@@ -3199,7 +3198,6 @@
           "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_WEAPON",
-          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -4204,7 +4202,6 @@
           "EVOLUTION",
           "EXISTING_WEAPON",
           "EXISTING_WEAPON",
-          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ]
@@ -13356,8 +13353,15 @@
       ],
       "treasure": {
         "level": 1,
+        "chances": [
+          3,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
+          "EXISTING_ANY",
+          "EXISTING_ANY",
           "EXISTING_ANY",
           "EXISTING_ANY"
         ],
@@ -14044,6 +14048,11 @@
       ],
       "treasure": {
         "level": 1,
+        "chances": [
+          15,
+          10,
+          100
+        ],
         "prizeTypes": [
           "EVOLUTION",
           "EXISTING_ANY",
